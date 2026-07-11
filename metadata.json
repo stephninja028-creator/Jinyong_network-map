@@ -1,0 +1,6 @@
+{
+  "name": "金庸武侠人物关系图谱",
+  "description": "《天龙八部》《射雕英雄传》《神雕侠侣》《笑傲江湖》《倚天屠龙记》人物关系交互图谱，包含经典水墨风格、背景武侠配乐，支持书目印章筛选、人物深度搜索、生平因缘详情展示以及动态力导向关系布局。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
