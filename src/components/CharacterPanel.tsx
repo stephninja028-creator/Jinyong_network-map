@@ -55,17 +55,16 @@ export default function CharacterPanel({ character, onClose, onNavigate }: Props
                 <span className="mt-1">{character.name[1]}</span>
               </div>
             ) : character.name.length === 3 ? (
-              <div className="grid grid-cols-2 gap-x-1.5 gap-y-1 font-brush text-lg leading-none text-center text-primary-foreground">
-                <span>{character.name[2]}</span>
+              <div className="flex flex-col items-center justify-center font-brush text-[18px] leading-none gap-0.5 text-primary-foreground">
                 <span>{character.name[0]}</span>
-                <span>印</span>
                 <span>{character.name[1]}</span>
+                <span>{character.name[2]}</span>
               </div>
             ) : (
               <div className="grid grid-cols-2 gap-x-1.5 gap-y-1 font-brush text-lg leading-none text-center text-primary-foreground">
                 <span>{character.name[2]}</span>
                 <span>{character.name[0]}</span>
-                <span>{character.name[3] || "印"}</span>
+                <span>{character.name[3]}</span>
                 <span>{character.name[1]}</span>
               </div>
             )}

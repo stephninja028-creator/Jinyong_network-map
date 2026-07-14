@@ -156,8 +156,9 @@ export default function MusicPlayer() {
           setIsUsingFallback(true);
           // 保持 isPlaying 为 true。当 audioUrl 状态更新后，此 useEffect 重新运行，会自动触发播放 fallbackUrl
         } else {
-          // 如果线上降级音频也播放失败（可能是因为缺少用户交互等），则重置状态
-          setIsPlaying(false);
+          // 线上降级音频也播放失败时，仅在控制台记录，不再重置 isPlaying 状态。
+          // 这样能避免播放状态瞬间自动回弹至暂停（导致用户觉得点击无效），并允许后续用户继续交互。
+          console.log("线上降级音频播放失败，等待用户再次交互。");
         }
       });
     } else {
@@ -173,7 +174,17 @@ export default function MusicPlayer() {
   }, [volume, isMuted]);
 
   const handlePlayPause = () => {
-    setIsPlaying(!isPlaying);
+    const nextPlaying = !isPlaying;
+    setIsPlaying(nextPlaying);
+    if (audioRef.current) {
+      if (nextPlaying) {
+        audioRef.current.play().catch((err) => {
+          console.log("Play failed inside synchronous click stream:", err);
+        });
+      } else {
+        audioRef.current.pause();
+      }
+    }
   };
 
   const handleProgressChange = (e: ChangeEvent<HTMLInputElement>) => {
@@ -289,7 +300,16 @@ export default function MusicPlayer() {
       {/* ============ 收缩状态：古琴朱泥印章 ============ */}
       {!isOpen && (
         <button
-          onClick={() => setIsOpen(true)}
+          onClick={() => {
+            setIsOpen(true);
+            setIsPlaying(true);
+            // 同步触发以满足浏览器对用户手势（User Gesture）的安全策略要求，确保播放立即生效
+            if (audioRef.current) {
+              audioRef.current.play().catch((err) => {
+                console.log("Play triggered on click failed (ignorable during transition):", err);
+              });
+            }
+          }}
           className="relative flex h-14 w-14 items-center justify-center bg-[#a63a2e] rounded-sm shadow-[0_4px_16px_rgba(166,58,46,0.35)] transition-all duration-300 hover:scale-105 active:scale-95 group"
           style={{ filter: "url(#seal-rough)" }}
           aria-label="展开江湖琴阁"

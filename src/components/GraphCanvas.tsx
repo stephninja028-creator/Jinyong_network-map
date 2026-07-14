@@ -6,7 +6,7 @@
  * - 关系线 = 毛笔行线：以两段不同宽度的路径叠加模拟提按笔意，浓淡虚实有别
  * - 姓名标签 = 纸上批注：衬线字 + 宣纸描边
  */
-import { useEffect, useMemo, useRef, useState, useCallback } from "react";
+import React, { useEffect, useMemo, useRef, useState, useCallback } from "react";
 import {
   forceSimulation,
   forceLink,
@@ -19,10 +19,10 @@ import {
   type SimulationNodeDatum,
 } from "d3-force";
 import { select } from "d3-selection";
-import { zoom, zoomIdentity, type ZoomBehavior } from "d3-zoom";
+import { zoom, zoomIdentity, zoomTransform, type ZoomBehavior } from "d3-zoom";
 import { drag } from "d3-drag";
 import type { BookId, Character, Relation } from "@/data";
-import { RELATION_STYLES } from "@/data";
+import { RELATION_STYLES, BOOKS } from "@/data";
 
 interface GraphNode extends SimulationNodeDatum {
   id: string;
@@ -59,6 +59,24 @@ const INK_MID = "#57534a";
 const CINNABAR = "#a63a2e";
 const PAPER = "#f2ede2";
 
+// 国画浅色水粉色系，让每部小说背后的背景云浮现淡雅且高辨识度的色彩
+const BOOK_BG_COLORS: Record<BookId, { color: string; text: string }> = {
+  tianlong: { color: "#dbeaf7", text: "天龙八部" },       // 碧落蓝 / 浅青蓝 (天空蓝)
+  shediao: { color: "#fdf0c2", text: "射雕英雄传" },     // 秋香黄 / 黄栌 (温暖沙金黄)
+  shendiao: { color: "#ffdbe3", text: "神雕侠侣" },       // 桃花红 / 妃色 (柔美桃花粉)
+  xiaoao: { color: "#dcf5d4", text: "笑傲江湖" },       // 竹叶青 / 竹绿 (清爽竹叶绿)
+  yitian: { color: "#ffe1ce", text: "倚天屠龙记" },     // 朱砂橘 / 浅绯 (柔和杏橙橘)
+  ludingji: { color: "#ebdbf7", text: "鹿鼎记" },       // 帝王紫 / 紫藤 (淡雅紫罗兰)
+  feihuwaizhuan: { color: "#e1e8e0", text: "飞狐外传" },   // 寒霜灰 / 浅黛 (苍松浅黛绿)
+  xueshanfeihu: { color: "#daf0f7", text: "雪山飞狐" },   // 雪山白 / 冰川青 (剔透冰川青)
+  lianchengjue: { color: "#d4dfe8", text: "连城诀" },     // 沧海灰 / 浅黛 (深邃淡蓝灰)
+  baimaxiaoxifeng: { color: "#fcf1d4", text: "白马啸西风" }, // 大漠沙 / 浅驼 (西域风沙金)
+  shujianenchoulu: { color: "#dbe0f5", text: "书剑恩仇录" }, // 藏青灰 / 绛紫灰 (绛紫淡青灰)
+  xiakexing: { color: "#ebdccb", text: "侠客行" },       // 玄墨灰 / 浅烟 (古朴茶褐灰)
+  bixuejian: { color: "#ffdcd4", text: "碧血剑" },       // 铜锈红 / 浅赭 (浅赭朱砂红)
+  yuanyangdao: { color: "#cafae9", text: "鸳鸯刀" },     // 翡翠绿 / 浅碧 (晶莹浅翡翠)
+};
+
 export default function GraphCanvas({
   characters,
   relations,
@@ -70,7 +88,47 @@ export default function GraphCanvas({
   const gRef = useRef<SVGGElement>(null);
   const simRef = useRef<Simulation<GraphNode, undefined> | null>(null);
   const zoomRef = useRef<ZoomBehavior<SVGSVGElement, unknown> | null>(null);
-  const [, forceRender] = useState(0);
+  
+  // Minimap interactions and viewport tracking refs
+  const minimapSvgRef = useRef<SVGSVGElement>(null);
+  const viewfinderRef = useRef<SVGRectElement>(null);
+  const [isDraggingMinimap, setIsDraggingMinimap] = useState(false);
+
+  // Card dragging states for moving the minimap panel itself
+  const [dragOffset, setDragOffset] = useState({ x: 0, y: 0 });
+  const [isDraggingCard, setIsDraggingCard] = useState(false);
+  const cardDragStartRef = useRef({ x: 0, y: 0, offsetX: 0, offsetY: 0 });
+
+  const handleCardDragStart = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.button !== 0) return;
+    e.currentTarget.setPointerCapture(e.pointerId);
+    setIsDraggingCard(true);
+    cardDragStartRef.current = {
+      x: e.clientX,
+      y: e.clientY,
+      offsetX: dragOffset.x,
+      offsetY: dragOffset.y,
+    };
+  };
+
+  const handleCardDragMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (!isDraggingCard) return;
+    const dx = e.clientX - cardDragStartRef.current.x;
+    const dy = e.clientY - cardDragStartRef.current.y;
+    setDragOffset({
+      x: cardDragStartRef.current.offsetX + dx,
+      y: cardDragStartRef.current.offsetY + dy,
+    });
+  };
+
+  const handleCardDragEnd = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (isDraggingCard) {
+      e.currentTarget.releasePointerCapture(e.pointerId);
+      setIsDraggingCard(false);
+    }
+  };
+
+  const [forceRenderVal, forceRender] = useState(0);
   const [hoverId, setHoverId] = useState<string | null>(null);
 
   const { nodes, links } = useMemo(() => {
@@ -94,6 +152,39 @@ export default function GraphCanvas({
     }
     return map;
   }, [links]);
+
+  // Compute graph boundaries dynamically to fit the mini-map exactly
+  const bounds = useMemo(() => {
+    if (nodes.length === 0) return { x: -200, y: -200, width: 400, height: 400 };
+    let minX = Infinity, maxX = -Infinity;
+    let minY = Infinity, maxY = -Infinity;
+    for (const n of nodes) {
+      const nx = n.x ?? 0;
+      const ny = n.y ?? 0;
+      if (nx < minX) minX = nx;
+      if (nx > maxX) maxX = nx;
+      if (ny < minY) minY = ny;
+      if (ny > maxY) maxY = ny;
+    }
+    // Add layout padding
+    const padding = 160;
+    minX -= padding;
+    maxX += padding;
+    minY -= padding;
+    maxY += padding;
+    return {
+      x: minX,
+      y: minY,
+      width: Math.max(200, maxX - minX),
+      height: Math.max(200, maxY - minY),
+    };
+  }, [nodes, forceRenderVal]);
+
+  // Keep a stable ref to boundaries to avoid stale closures in d3 callbacks
+  const boundsRef = useRef(bounds);
+  useEffect(() => {
+    boundsRef.current = bounds;
+  }, [bounds]);
 
   const focusId = hoverId ?? selectedId;
 
@@ -140,6 +231,26 @@ export default function GraphCanvas({
       .filter((event) => !event.button)
       .on("zoom", (event) => {
         g.setAttribute("transform", event.transform.toString());
+        
+        // Directly update the viewfinder position on the mini-map without triggering a full re-render
+        const rect = viewfinderRef.current;
+        if (svg && rect) {
+          const { width: vW, height: vH } = svg.getBoundingClientRect();
+          const k = event.transform.k;
+          const tx = event.transform.x;
+          const ty = event.transform.y;
+
+          const x = -tx / k;
+          const y = -ty / k;
+          const width = vW / k;
+          const height = vH / k;
+
+          rect.setAttribute("x", String(x));
+          rect.setAttribute("y", String(y));
+          rect.setAttribute("width", String(width));
+          rect.setAttribute("height", String(height));
+          rect.setAttribute("stroke-width", String(boundsRef.current.width / 130));
+        }
       });
     zoomRef.current = zoomBehavior;
     const sel = select(svg);
@@ -155,6 +266,65 @@ export default function GraphCanvas({
     if (!svg || !zoomRef.current) return;
     select(svg).call(zoomRef.current.transform, zoomIdentity);
   }, [bookFilter]);
+
+  // Sync viewfinder overlay when bounds resize or during simulation cool-down
+  useEffect(() => {
+    const svg = svgRef.current;
+    const rect = viewfinderRef.current;
+    if (!svg || !rect) return;
+    try {
+      const t = zoomTransform(svg);
+      const { width: vW, height: vH } = svg.getBoundingClientRect();
+      const k = t.k;
+      const tx = t.x;
+      const ty = t.y;
+
+      const x = -tx / k;
+      const y = -ty / k;
+      const width = vW / k;
+      const height = vH / k;
+
+      rect.setAttribute("x", String(x));
+      rect.setAttribute("y", String(y));
+      rect.setAttribute("width", String(width));
+      rect.setAttribute("height", String(height));
+      rect.setAttribute("stroke-width", String(bounds.width / 130));
+    } catch (e) {
+      // Zoom transform might be uninitialized initially
+    }
+  }, [bounds, forceRenderVal]);
+
+  // Center viewport relative to clicked / dragged minimap location
+  const handleMinimapPointer = useCallback((e: React.PointerEvent<SVGSVGElement>) => {
+    const minimapSvg = minimapSvgRef.current;
+    const mainSvg = svgRef.current;
+    if (!minimapSvg || !mainSvg || !zoomRef.current) return;
+
+    const rect = minimapSvg.getBoundingClientRect();
+    const mx = e.clientX - rect.left;
+    const my = e.clientY - rect.top;
+
+    const pctX = Math.max(0, Math.min(1, mx / rect.width));
+    const pctY = Math.max(0, Math.min(1, my / rect.height));
+
+    const gX = bounds.x + pctX * bounds.width;
+    const gY = bounds.y + pctY * bounds.height;
+
+    const { width: vW, height: vH } = mainSvg.getBoundingClientRect();
+    let k = 1;
+    try {
+      const currentTransform = zoomTransform(mainSvg);
+      k = currentTransform.k;
+    } catch (err) {
+      // Use fallback zoom scale if d3 transform throws
+    }
+
+    const tx = vW / 2 - k * gX;
+    const ty = vH / 2 - k * gY;
+
+    const newTransform = zoomIdentity.translate(tx, ty).scale(k);
+    select(mainSvg).call(zoomRef.current.transform, newTransform);
+  }, [bounds]);
 
   const attachDrag = useCallback((el: SVGGElement | null, node: GraphNode) => {
     if (!el) return;
@@ -203,15 +373,16 @@ export default function GraphCanvas({
   };
 
   return (
-    <svg
-      ref={svgRef}
-      className="h-full w-full touch-none select-none"
-      onClick={(e) => {
-        if (e.target === svgRef.current) onSelect(null);
-      }}
-      role="img"
-      aria-label="金庸武侠人物关系图谱"
-    >
+    <div className="relative w-full h-full overflow-hidden">
+      <svg
+        ref={svgRef}
+        className="h-full w-full touch-none select-none"
+        onClick={(e) => {
+          if (e.target === svgRef.current) onSelect(null);
+        }}
+        role="img"
+        aria-label="金庸武侠人物关系图谱"
+      >
       <defs>
         {/* 墨点径向渐变：中心浓、边缘晕开 */}
         <radialGradient id="ink-major" cx="42%" cy="40%" r="65%">
@@ -244,8 +415,79 @@ export default function GraphCanvas({
           <feTurbulence type="fractalNoise" baseFrequency="0.35" numOctaves="1" seed="11" result="n" />
           <feDisplacementMap in="SourceGraphic" in2="n" scale="1.6" />
         </filter>
+        {/* 小说背景水彩晕开滤镜 */}
+        <filter id="bg-blur" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="38" />
+        </filter>
       </defs>
       <g ref={gRef}>
+        {/* ===== 最底层：小说水墨烟云背景 ===== */}
+        <g filter="url(#bg-blur)" style={{ pointerEvents: "none" }}>
+          {BOOKS.map((book) => {
+            const bookNodes = nodes.filter((n) => n.char.books.includes(book.id));
+            if (bookNodes.length === 0) return null;
+
+            const config = BOOK_BG_COLORS[book.id];
+            if (!config) return null;
+
+            return (
+              <g key={`bg-cloud-${book.id}`}>
+                {bookNodes.map((n) => {
+                  if (n.x == null || n.y == null) return null;
+                  return (
+                    <circle
+                      key={`bg-circle-${book.id}-${n.id}`}
+                      cx={n.x}
+                      cy={n.y}
+                      r={105}
+                      fill={config.color}
+                      opacity={0.52}
+                    />
+                  );
+                })}
+              </g>
+            );
+          })}
+        </g>
+
+        {/* ===== 中层：书名宣纸大字题字（大字、极淡） ===== */}
+        <g style={{ pointerEvents: "none" }}>
+          {BOOKS.map((book) => {
+            const bookNodes = nodes.filter((n) => n.char.books.includes(book.id));
+            if (bookNodes.length === 0) return null;
+
+            const config = BOOK_BG_COLORS[book.id];
+            if (!config) return null;
+
+            // 计算该小说所有节点的几何重心
+            const avgX = bookNodes.reduce((sum, n) => sum + (n.x ?? 0), 0) / bookNodes.length;
+            const avgY = bookNodes.reduce((sum, n) => sum + (n.y ?? 0), 0) / bookNodes.length;
+
+            // 如果节点特别少，大字题字向下稍微偏移，避免正好被单个圆圆心处的节点挡住
+            const offsetY = bookNodes.length <= 2 ? 65 : 0;
+
+            return (
+              <g key={`bg-text-${book.id}`} opacity={0.14}>
+                <text
+                  x={avgX}
+                  y={avgY + offsetY}
+                  textAnchor="middle"
+                  dominantBaseline="central"
+                  fill={INK_DARK}
+                  fontSize={26}
+                  fontWeight={700}
+                  style={{
+                    fontFamily: "'Ma Shan Zheng', 'Noto Serif SC', serif",
+                    letterSpacing: "4px",
+                  }}
+                >
+                  {config.text}
+                </text>
+              </g>
+            );
+          })}
+        </g>
+
         {/* ===== 连线层：毛笔行线（两层叠加模拟提按） ===== */}
         <g filter="url(#brush-soft)">
           {links.map((l, i) => {
@@ -386,17 +628,16 @@ export default function GraphCanvas({
                         </>
                       ) : n.char.name.length === 3 ? (
                         <>
-                          <tspan x="0.45em" y="-0.4em" fontSize={r * 0.46}>{n.char.name[0]}</tspan>
-                          <tspan x="0.45em" y="0.6em" fontSize={r * 0.46}>{n.char.name[1]}</tspan>
-                          <tspan x="-0.45em" y="-0.4em" fontSize={r * 0.46}>{n.char.name[2]}</tspan>
-                          <tspan x="-0.45em" y="0.6em" fontSize={r * 0.46}>印</tspan>
+                          <tspan x="0" y="-0.72em" fontSize={r * 0.56}>{n.char.name[0]}</tspan>
+                          <tspan x="0" y="0.08em" fontSize={r * 0.56}>{n.char.name[1]}</tspan>
+                          <tspan x="0" y="0.88em" fontSize={r * 0.56}>{n.char.name[2]}</tspan>
                         </>
                       ) : (
                         <>
                           <tspan x="0.45em" y="-0.4em" fontSize={r * 0.46}>{n.char.name[0]}</tspan>
                           <tspan x="0.45em" y="0.6em" fontSize={r * 0.46}>{n.char.name[1]}</tspan>
                           <tspan x="-0.45em" y="-0.4em" fontSize={r * 0.46}>{n.char.name[2]}</tspan>
-                          <tspan x="-0.45em" y="0.6em" fontSize={r * 0.46}>{n.char.name[3] || "印"}</tspan>
+                          <tspan x="-0.45em" y="0.6em" fontSize={r * 0.46}>{n.char.name[3]}</tspan>
                         </>
                       )}
                     </text>
@@ -501,5 +742,143 @@ export default function GraphCanvas({
         </g>
       </g>
     </svg>
+
+    {/* ===== 右上角：水墨微缩导航图 (舆图) - 不起眼、不影响，且支持拖拽 ===== */}
+    <div
+      className="absolute top-[120px] right-5 z-20 flex flex-col items-end gap-1.5"
+      style={{
+        transform: `translate(${dragOffset.x}px, ${dragOffset.y}px)`,
+        pointerEvents: "auto",
+      }}
+      onClick={(e) => e.stopPropagation()}
+    >
+      <div
+        className="flex flex-col overflow-hidden border border-border/70 bg-[#f7f3e9]/95 backdrop-blur-sm shadow-lg transition-shadow duration-300"
+        style={{
+          boxShadow:
+            "2px 3px 12px -4px oklch(0.28 0.012 75 / 0.25), inset 0 0 24px oklch(0.9 0.02 85 / 0.5)",
+          width: "180px",
+        }}
+      >
+        {/* 舆图标题栏 (作为拖拽手柄) */}
+        <div
+          onPointerDown={handleCardDragStart}
+          onPointerMove={handleCardDragMove}
+          onPointerUp={handleCardDragEnd}
+          onPointerCancel={handleCardDragEnd}
+          className="flex items-center justify-between border-b border-[#847d6e]/20 px-2.5 py-1.5 bg-[#ebdccb]/30 select-none cursor-move active:bg-[#ebdccb]/50 transition-colors"
+          title="鼠标按下拖拽可移动地图位置"
+        >
+          <div className="flex items-center gap-1.5">
+            <span className="inline-block h-3 w-0.5 bg-primary/70" />
+            <span className="font-brush text-sm tracking-wider text-foreground/80">江湖舆图</span>
+          </div>
+          <span className="font-mono text-[9px] text-muted-foreground/60 select-none">MINIMAP</span>
+        </div>
+
+        {/* 舆图画布 */}
+        <div className="relative h-[135px] w-full p-1 bg-[#fcf9f2] overflow-hidden">
+          <svg
+            ref={minimapSvgRef}
+            className="h-full w-full select-none touch-none animate-fade-in"
+            style={{ cursor: isDraggingMinimap ? "grabbing" : "grab" }}
+            viewBox={`${bounds.x} ${bounds.y} ${bounds.width} ${bounds.height}`}
+            onPointerDown={(e) => {
+              e.stopPropagation();
+              const minimapSvg = minimapSvgRef.current;
+              if (minimapSvg) {
+                minimapSvg.setPointerCapture(e.pointerId);
+              }
+              setIsDraggingMinimap(true);
+              handleMinimapPointer(e);
+            }}
+            onPointerMove={(e) => {
+              if (isDraggingMinimap) {
+                e.stopPropagation();
+                handleMinimapPointer(e);
+              }
+            }}
+            onPointerUp={(e) => {
+              e.stopPropagation();
+              const minimapSvg = minimapSvgRef.current;
+              if (minimapSvg) {
+                minimapSvg.releasePointerCapture(e.pointerId);
+              }
+              setIsDraggingMinimap(false);
+            }}
+            onPointerCancel={(e) => {
+              e.stopPropagation();
+              const minimapSvg = minimapSvgRef.current;
+              if (minimapSvg) {
+                minimapSvg.releasePointerCapture(e.pointerId);
+              }
+              setIsDraggingMinimap(false);
+            }}
+          >
+            {/* 舆图中的连线 */}
+            <g>
+              {links.map((l, i) => {
+                const s = l.source as GraphNode;
+                const t = l.target as GraphNode;
+                if (typeof s === "string" || typeof t === "string") return null;
+                if (s.x == null || t.x == null) return null;
+                return (
+                  <line
+                    key={`mini-link-${i}`}
+                    x1={s.x}
+                    y1={s.y}
+                    x2={t.x}
+                    y2={t.y}
+                    stroke={INK_DARK}
+                    strokeWidth={bounds.width / 320}
+                    opacity={0.12}
+                  />
+                );
+              })}
+            </g>
+
+            {/* 舆图中的节点：微小的水墨圆点，与各部小说背景色呼应 */}
+            <g>
+              {nodes.map((n) => {
+                if (n.x == null || n.y == null) return null;
+                const r = nodeRadius(n.char);
+                const bookId = n.char.books[0];
+                const bgConfig = BOOK_BG_COLORS[bookId];
+                const dotColor = bgConfig ? bgConfig.color : INK_DARK;
+                const isSelected = n.id === selectedId;
+                
+                return (
+                  <circle
+                    key={`mini-node-${n.id}`}
+                    cx={n.x}
+                    cy={n.y}
+                    r={r * 0.7}
+                    fill={isSelected ? CINNABAR : dotColor}
+                    stroke={INK_DARK}
+                    strokeWidth={bounds.width / 500}
+                    opacity={0.8}
+                  />
+                );
+              })}
+            </g>
+
+            {/* 视口指示器 */}
+            <rect
+              ref={viewfinderRef}
+              fill="rgba(166, 58, 46, 0.04)"
+              stroke={CINNABAR}
+              strokeWidth={bounds.width / 130}
+              strokeDasharray={`${bounds.width / 150} ${bounds.width / 220}`}
+            />
+          </svg>
+        </div>
+      </div>
+
+      {/* 舆图小注释 */}
+      <span className="font-brush text-[11px] tracking-wider text-foreground/50 pointer-events-none mr-1 select-none hidden md:inline">
+        按住标题栏拖移 · 舆图内拖动定睛
+      </span>
+    </div>
+  </div>
   );
 }

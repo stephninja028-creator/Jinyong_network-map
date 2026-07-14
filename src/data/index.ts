@@ -12,6 +12,8 @@ import {
 } from "./shendiao";
 import { xiaoaoCharacters, xiaoaoRelations } from "./xiaoao";
 import { yitianCharacters, yitianRelations } from "./yitian";
+import { ludingjiCharacters, ludingjiRelations } from "./ludingji";
+import { remainingCharacters, remainingRelations } from "./remaining_books";
 
 export * from "./types";
 
@@ -44,6 +46,8 @@ addCharacters(shediaoCharacters);
 addCharacters(shendiaoCharacters);
 addCharacters(xiaoaoCharacters);
 addCharacters(yitianCharacters);
+addCharacters(ludingjiCharacters);
+addCharacters(remainingCharacters);
 
 export const allCharacters: Character[] = Array.from(mergedCharactersMap.values());
 
@@ -68,6 +72,8 @@ addRelations(shediaoRelations);
 addRelations(shendiaoRelations);
 addRelations(xiaoaoRelations);
 addRelations(yitianRelations);
+addRelations(ludingjiRelations);
+addRelations(remainingRelations);
 addRelations(crossBookRelations);
 
 export const allRelations: Relation[] = Array.from(uniqueRelationsMap.values());

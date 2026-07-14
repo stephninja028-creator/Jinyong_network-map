@@ -3,7 +3,21 @@
  * 设计风格：宣纸底 + 墨色五阶 + 朱砂红强调
  */
 
-export type BookId = "tianlong" | "shediao" | "shendiao" | "xiaoao" | "yitian";
+export type BookId =
+  | "tianlong"
+  | "shediao"
+  | "shendiao"
+  | "xiaoao"
+  | "yitian"
+  | "ludingji"
+  | "feihuwaizhuan"
+  | "xueshanfeihu"
+  | "lianchengjue"
+  | "baimaxiaoxifeng"
+  | "shujianenchoulu"
+  | "xiakexing"
+  | "bixuejian"
+  | "yuanyangdao";
 
 export type Importance = "protagonist" | "major" | "secondary";
 
@@ -83,6 +97,78 @@ export const BOOKS: BookMeta[] = [
     era: "元末明初",
     description:
       "以倚天剑与屠龙刀的争夺为引，张无忌在各大门派与明教中崛起。张三丰、赵敏、周芷若恩怨交织，驱除鞑虏，恢复中华。",
+  },
+  {
+    id: "ludingji",
+    title: "鹿鼎记",
+    shortTitle: "鹿鼎",
+    era: "清康熙年间",
+    description:
+      "扬州妓院出身的少年韦小宝在清廷、天地会、神龙教等多重矛盾势力中游走。康熙之英名、陈近南之气节、鳌拜之凶狠，写尽江湖朝堂之百态与人性之荒诞，金庸小说收官巅峰之作。",
+  },
+  {
+    id: "feihuwaizhuan",
+    title: "飞狐外传",
+    shortTitle: "飞狐",
+    era: "清乾隆年间",
+    description:
+      "少年胡斐成长与复仇传奇。其间结识毒手药王弟子程灵素与豪迈女侠袁紫衣。写尽红尘恩怨之悲凉，探讨情爱与道义之纠结。",
+  },
+  {
+    id: "xueshanfeihu",
+    title: "雪山飞狐",
+    shortTitle: "雪山",
+    era: "清乾隆年间",
+    description:
+      "雪山之巅，群雄围绕一桩十八年前的宿怨旧案展开抽丝剥茧。胡斐与苗人凤决战于峭壁绝崖，悬念扣人心弦，艺术结构精妙。",
+  },
+  {
+    id: "lianchengjue",
+    title: "连城诀",
+    shortTitle: "连城",
+    era: "清代（拟）",
+    description:
+      "憨厚农家少年狄云历经师门陷害、牢狱折磨、夺爱之痛。在《连城诀》藏宝谜团下，写尽人性贪婪之极致与纯真之光辉。",
+  },
+  {
+    id: "baimaxiaoxifeng",
+    title: "白马啸西风",
+    shortTitle: "白马",
+    era: "清代（拟）",
+    description:
+      "江南少女李文秀在哈萨克草原上的汉胡纠葛与凄美情路。「如果你深深爱着的人，她却深深爱着别人，那该如何？」写尽孤独与落寞。",
+  },
+  {
+    id: "shujianenchoulu",
+    title: "书剑恩仇录",
+    shortTitle: "书剑",
+    era: "清乾隆年间",
+    description:
+      "红花会总舵主陈家洛统领群雄与清廷抗争，牵出乾隆皇帝身世秘闻。翠羽黄衫霍青桐之智、香香公主之纯，谱写一曲悲壮大歌。",
+  },
+  {
+    id: "xiakexing",
+    title: "侠客行",
+    shortTitle: "侠客",
+    era: "明代（拟）",
+    description:
+      "懵懂流浪儿石破天因相貌与孪生哥哥极似而陷入纷争，最终在侠客岛上凭借赤子真心悟透《太玄经》，写尽大道至简与赤子无暇之禅意。",
+  },
+  {
+    id: "bixuejian",
+    title: "碧血剑",
+    shortTitle: "碧血",
+    era: "明崇祯年间",
+    description:
+      "袁崇焕之子袁承志拜师华山，得金蛇郎君绝技，统领江湖志士抗击清兵。长平公主阿九之凄恋、金蛇郎君之悲情，烘托国破家亡之浩劫。",
+  },
+  {
+    id: "yuanyangdao",
+    title: "鸳鸯刀",
+    shortTitle: "鸳鸯",
+    era: "清代（拟）",
+    description:
+      "武林群豪争夺藏有「天下无敌」秘密之鸳鸯宝刀。袁冠南、萧中慧并肩抗暴，揭开谜底竟为「仁者无敌」，金庸最风趣诙谐之武侠短篇。",
   },
 ];
 

@@ -25,8 +25,17 @@ const FILTERS: { id: Filter; label: string }[] = [
   { id: "tianlong", label: "天龙" },
   { id: "shediao", label: "射雕" },
   { id: "shendiao", label: "神雕" },
-  { id: "xiaoao", label: "笑傲" },
   { id: "yitian", label: "倚天" },
+  { id: "xiaoao", label: "笑傲" },
+  { id: "ludingji", label: "鹿鼎" },
+  { id: "feihuwaizhuan", label: "飞狐" },
+  { id: "xueshanfeihu", label: "雪山" },
+  { id: "lianchengjue", label: "连城" },
+  { id: "baimaxiaoxifeng", label: "白马" },
+  { id: "shujianenchoulu", label: "书剑" },
+  { id: "xiakexing", label: "侠客" },
+  { id: "bixuejian", label: "碧血" },
+  { id: "yuanyangdao", label: "鸳鸯" },
 ];
 
 // 矢量朱砂印章组件
@@ -121,7 +130,7 @@ export default function Home() {
               </p>
             </div>
           </div>
-          <nav className="hidden items-center gap-6 text-sm tracking-widest text-foreground/70 sm:flex">
+          <nav className="hidden md:flex flex-wrap items-center justify-end gap-x-4 gap-y-1.5 text-xs xl:text-sm tracking-widest text-foreground/70 max-w-2xl xl:max-w-4xl">
             {BOOKS.map((b) => (
               <button
                 key={b.id}
@@ -143,7 +152,7 @@ export default function Home() {
             <div className="mb-6 flex items-center gap-4">
               <span className="h-px w-14 bg-primary/70" />
               <span className="text-xs tracking-[0.5em] text-primary font-semibold">
-                五部巨著 · 众生因缘
+                十四部经典 · 众生因缘
               </span>
             </div>
             <h1 className="font-brush text-6xl leading-[1.15] sm:text-7xl lg:text-8xl">
@@ -209,7 +218,7 @@ export default function Home() {
         {/* 图谱工具栏 */}
         <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex flex-col gap-3 p-5 sm:flex-row sm:items-start sm:justify-between">
           {/* 书目印章切换：古籍题签 + 朱印 */}
-          <div className="pointer-events-auto flex items-end gap-2.5">
+          <div className="pointer-events-auto flex flex-wrap items-center gap-x-2 gap-y-2.5 max-w-[95vw] md:max-w-[70vw] lg:max-w-[75vw]">
             {FILTERS.map((f, idx) => {
               const active = bookFilter === f.id;
               return (
@@ -320,7 +329,7 @@ export default function Home() {
             <div className="animate-ink-drop mt-2">
               <p className="font-brush text-3xl text-foreground/85">江湖全览</p>
               <p className="mt-2 text-xs leading-relaxed text-muted-foreground text-justify">
-                三部曲人物同卷呈现，郭靖、黄药师等跨书人物以「跨」字朱印标记，串联两个时代的江湖。
+                多部经典人物同卷呈现，郭靖、黄药师等跨书人物以「跨」字朱印标记，串联不同时代的江湖。
               </p>
             </div>
           )}
@@ -364,8 +373,8 @@ export default function Home() {
             飞雪连天射白鹿，笑书神侠倚碧鸳
           </p>
           <p className="max-w-xl text-xs leading-relaxed tracking-wider text-muted-foreground">
-            本站人物与关系资料整理自金庸先生《天龙八部》《射雕英雄传》《神雕侠侣》三部作品，
-            特对《射雕》中不显山不露水、却至关紧要的草莽群雄和赵王府密谋高手进行了数据完备，致敬查良镛先生笔下波澜壮阔的侠义江湖。
+            本站人物与关系资料整理自金庸先生《天龙八部》《射雕英雄传》《神雕侠侣》《倚天屠龙记》《笑傲江湖》《鹿鼎记》等十四部经典作品，
+            特对各书中不显山不露水、却至关紧要的草莽群雄与世外高手进行了数据完备，致敬查良镛先生笔下波澜壮阔的侠义江湖。
           </p>
         </div>
       </footer>
