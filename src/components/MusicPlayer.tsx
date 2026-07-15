@@ -176,13 +176,23 @@ export default function MusicPlayer() {
   const handlePlayPause = () => {
     const nextPlaying = !isPlaying;
     setIsPlaying(nextPlaying);
-    if (audioRef.current) {
+    const audio = audioRef.current;
+    if (audio) {
       if (nextPlaying) {
-        audioRef.current.play().catch((err) => {
-          console.log("Play failed inside synchronous click stream:", err);
+        audio.play().catch((err) => {
+          console.log("Play failed inside synchronous click stream, trying fallback:", err);
+          if (audioUrl === JINYONG_BGM.url) {
+            // 同步切换 source 并播放，从而保留用户手势！
+            audio.src = JINYONG_BGM.fallbackUrl;
+            setAudioUrl(JINYONG_BGM.fallbackUrl);
+            setIsUsingFallback(true);
+            audio.play().catch((fallbackErr) => {
+              console.log("Fallback play also failed:", fallbackErr);
+            });
+          }
         });
       } else {
-        audioRef.current.pause();
+        audio.pause();
       }
     }
   };
@@ -238,6 +248,15 @@ export default function MusicPlayer() {
     setIsCustomBgm(true);
     setIsUsingFallback(false);
     setIsPlaying(true); // 自动播放
+
+    // 强行同步播放以克服浏览器对文件上传触发异步播放的限制
+    const audio = audioRef.current;
+    if (audio) {
+      audio.src = fileUrl;
+      audio.play().catch(err => {
+        console.log("Direct play after file upload failed:", err);
+      });
+    }
 
     // 保存到 IndexedDB 以实现持久化
     saveBgm(file, title, artist, desc).catch(err =>
@@ -304,9 +323,19 @@ export default function MusicPlayer() {
             setIsOpen(true);
             setIsPlaying(true);
             // 同步触发以满足浏览器对用户手势（User Gesture）的安全策略要求，确保播放立即生效
-            if (audioRef.current) {
-              audioRef.current.play().catch((err) => {
-                console.log("Play triggered on click failed (ignorable during transition):", err);
+            const audio = audioRef.current;
+            if (audio) {
+              audio.play().catch((err) => {
+                console.log("Seal click play failed, trying fallback:", err);
+                if (audioUrl === JINYONG_BGM.url) {
+                  // 同步切换 source 并播放，从而保留用户手势！
+                  audio.src = JINYONG_BGM.fallbackUrl;
+                  setAudioUrl(JINYONG_BGM.fallbackUrl);
+                  setIsUsingFallback(true);
+                  audio.play().catch((fallbackErr) => {
+                    console.log("Seal fallback play also failed:", fallbackErr);
+                  });
+                }
               });
             }
           }}
@@ -435,44 +464,8 @@ export default function MusicPlayer() {
               </div>
             </div>
 
-            {/* 歌曲详情 */}
-            <div className="text-center w-full px-2 mb-3">
-              <h4 className="font-bold text-base tracking-wide text-foreground leading-tight truncate" title={trackTitle}>
-                《{trackTitle}》
-              </h4>
-              <p className="text-xs text-muted-foreground mt-1 tracking-wider">
-                {trackArtist} · {isCustomBgm ? "江湖私房乐" : "经典背景音乐"}
-              </p>
-              <p className="text-[11px] text-primary/70 mt-2 bg-primary/5 px-3 py-1.5 rounded-sm border border-primary/5 line-clamp-2 italic" title={trackDesc}>
-                “ {trackDesc} ”
-              </p>
-            </div>
-
-            {/* 导入附件/本地背景音乐组件 */}
-            <div className="w-full flex items-center justify-center gap-2 mb-4 px-2">
-              <label className="flex-1 flex items-center justify-center gap-1.5 py-1 px-3 border border-dashed border-primary/30 hover:border-primary/50 bg-primary/5 hover:bg-primary/10 rounded text-[11px] text-primary font-medium cursor-pointer transition-all duration-200">
-                <Music size={12} />
-                <span>导入附件/本地背景乐</span>
-                <input
-                  type="file"
-                  accept="audio/*,video/*"
-                  onChange={handleFileUpload}
-                  className="hidden"
-                />
-              </label>
-              {isCustomBgm && (
-                <button
-                  onClick={handleResetBgm}
-                  className="py-1 px-2.5 border border-border bg-background hover:bg-secondary rounded text-[11px] text-muted-foreground hover:text-foreground transition-all duration-200"
-                  title="恢复经典琴韵"
-                >
-                  恢复
-                </button>
-              )}
-            </div>
-
             {/* 进度条 */}
-            <div className="w-full flex items-center gap-2 text-[10px] text-muted-foreground mb-4">
+            <div className="w-full flex items-center gap-2 text-[10px] text-muted-foreground mb-4 mt-2">
               <span>{formatTime(currentTime)}</span>
               <input
                 type="range"
@@ -544,19 +537,9 @@ export default function MusicPlayer() {
           <div className="flex items-start gap-1.5 border-t border-border/40 bg-secondary/30 px-4 py-2.5 text-[10px] leading-normal text-muted-foreground">
             <Info size={12} className="shrink-0 text-primary mt-0.5" />
             <div>
-              {isCustomBgm ? (
-                <span>
-                  当前正在播放<b>您上传的背景音乐</b>。支持拖拽或选择音视频文件，一键奏响您自备的江湖豪情。
-                </span>
-              ) : isUsingFallback ? (
-                <span>
-                  当前正在播放线上<b>古典降级雅音</b>。您可以直接<b>点击上方按钮导入或拖拽上传</b>您保存的附件视频/音频文件，播放器将完美为您播放！
-                </span>
-              ) : (
-                <span>
-                  正在加载本地背景音乐 <code className="bg-primary/5 text-primary px-0.5 rounded">/bgm.mp3</code>。您也可以直接<b>导入或拖入</b>任何附件配乐。
-                </span>
-              )}
+              <span>
+                正在加载琴阁雅音《沧海一声笑》。您可在此自如掌控音量与播放状态，伴您共赏金庸江湖。
+              </span>
             </div>
           </div>
         </div>
