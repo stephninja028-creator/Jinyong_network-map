@@ -21,6 +21,13 @@ export type BookId =
 
 export type Importance = "protagonist" | "major" | "secondary";
 
+export interface CharacterProfile {
+  faction: string;
+  role: string;
+  skills?: string[];
+  bio: string;
+}
+
 export type RelationType =
   | "family" // 亲属 - 墨色实线
   | "master" // 师徒 - 墨色虚线
@@ -40,6 +47,7 @@ export interface Character {
   bio: string; // 生平简介
   books: BookId[]; // 出现书目
   importance: Importance;
+  profiles?: Partial<Record<BookId, CharacterProfile>>; // 分作品档案，避免跨书剧透
 }
 
 export interface Relation {
@@ -47,6 +55,10 @@ export interface Relation {
   target: string;
   type: RelationType;
   label: string; // 关系描述，如「父子」「师徒」
+  books?: BookId[]; // 关系发生或被重点呈现的作品
+  stage?: string; // 关系所处阶段，如「蒙古少年时期」
+  detail?: string; // 对关系变化的补充说明
+  spoiler?: boolean;
 }
 
 export interface BookMeta {

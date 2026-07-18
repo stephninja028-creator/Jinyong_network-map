@@ -1,0 +1,21 @@
+{
+  "work": "射雕英雄传",
+  "creator": "金庸",
+  "edition": "2002年第三次修订文本（世纪新修版体系，以文件内新序为准）",
+  "corpusAccess": "user-supplied-full-text",
+  "sourceFileName": "金庸-射雕英雄传txt精校版.txt",
+  "sourceEncoding": "GB18030",
+  "sourceSha256": "bed85657394265e01db47fd64375c43af2e73ce6a7fedeb16d1c57c394c2a1a3",
+  "sourceBytes": 1952980,
+  "rawTextStoredInRepository": false,
+  "unitName": "回",
+  "unitsTotal": 40,
+  "unitsAudited": 0,
+  "appendices": [
+    "成吉思汗家族",
+    "关于全真教"
+  ],
+  "inclusionRule": "在所选版本正文中进入场景、具有行动/对白或可被独立区分的人物。",
+  "exclusionRule": "仅被引用而未进入场景的人物、不可区分人群及作者评论不计入出场分母。",
+  "generatedAt": "2026-07-17T17:16:33.590Z"
+}

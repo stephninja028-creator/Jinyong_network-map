@@ -4,7 +4,7 @@
  */
 import { useMemo } from "react";
 import { X, Swords, Landmark, ScrollText, Link2 } from "lucide-react";
-import type { Character } from "@/data";
+import type { BookId, Character } from "@/data";
 import {
   BOOKS,
   RELATION_STYLES,
@@ -14,6 +14,7 @@ import {
 
 interface Props {
   character: Character | null;
+  bookFilter?: BookId | "all";
   onClose: () => void;
   onNavigate: (id: string) => void;
 }
@@ -24,17 +25,22 @@ const IMPORTANCE_LABEL = {
   secondary: "配角",
 };
 
-export default function CharacterPanel({ character, onClose, onNavigate }: Props) {
+export default function CharacterPanel({
+  character,
+  bookFilter = "all",
+  onClose,
+  onNavigate,
+}: Props) {
   const relations = useMemo(
-    () => (character ? getRelationsOfCharacter(character.id) : []),
-    [character],
+    () => (character ? getRelationsOfCharacter(character.id, bookFilter) : []),
+    [bookFilter, character],
   );
 
   if (!character) return null;
 
   return (
     <aside
-      className="scroll-panel-shadow animate-ink-drop absolute inset-y-0 right-0 z-20 flex w-full max-w-md flex-col border-l border-border/80 bg-card/95 backdrop-blur-sm"
+      className="scroll-panel-shadow animate-ink-drop fixed inset-x-0 bottom-0 z-30 flex max-h-[82dvh] w-full flex-col rounded-t-2xl border-t border-border/80 bg-card/98 backdrop-blur-sm md:absolute md:inset-y-0 md:left-auto md:right-0 md:max-h-none md:max-w-md md:rounded-none md:border-l md:border-t-0"
       aria-label={`${character.name}的人物详情`}
     >
       {/* 顶部：姓名区 */}

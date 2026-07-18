@@ -2,7 +2,7 @@
  * 水墨江湖 · 数据聚合
  * 合并五部小说人物，处理跨书人物去重
  */
-import type { BookId, Character, Relation } from "./types";
+import type { BookId, Character, CharacterProfile, Relation } from "./types";
 import { tianlongCharacters, tianlongRelations } from "./tianlong";
 import { shediaoCharacters, shediaoRelations } from "./shediao";
 import {
@@ -34,6 +34,7 @@ const addCharacters = (chars: Character[]) => {
       if (c.bio.length > existing.bio.length) {
         existing.bio = c.bio;
       }
+      existing.profiles = { ...existing.profiles, ...c.profiles };
     } else {
       // 浅拷贝以防修改原始数据文件
       mergedCharactersMap.set(c.id, { ...c, books: [...c.books] });
@@ -54,46 +55,100 @@ export const allCharacters: Character[] = Array.from(mergedCharactersMap.values(
 // 去重关系线
 const relationKey = (r: Relation) => {
   const [a, b] = [r.source, r.target].sort();
-  return `${a}_${b}_${r.type}`;
+  return `${a}_${b}_${r.type}_${[...(r.books ?? [])].sort().join("-")}`;
 };
 
 const uniqueRelationsMap = new Map<string, Relation>();
-const addRelations = (rels: Relation[]) => {
+const addRelations = (rels: Relation[], books: BookId[]) => {
   for (const r of rels) {
-    const key = relationKey(r);
+    const source = mergedCharactersMap.get(r.source);
+    const target = mergedCharactersMap.get(r.target);
+    const inferredBooks = books.filter(
+      (book) => source?.books.includes(book) && target?.books.includes(book),
+    );
+    const relation = {
+      ...r,
+      books: r.books ?? (books.length === 1 ? books : inferredBooks),
+    };
+    const key = relationKey(relation);
     if (!uniqueRelationsMap.has(key)) {
-      uniqueRelationsMap.set(key, r);
+      uniqueRelationsMap.set(key, relation);
     }
   }
 };
 
-addRelations(tianlongRelations);
-addRelations(shediaoRelations);
-addRelations(shendiaoRelations);
-addRelations(xiaoaoRelations);
-addRelations(yitianRelations);
-addRelations(ludingjiRelations);
-addRelations(remainingRelations);
-addRelations(crossBookRelations);
+addRelations(tianlongRelations, ["tianlong"]);
+addRelations(shediaoRelations, ["shediao"]);
+addRelations(shendiaoRelations, ["shendiao"]);
+addRelations(xiaoaoRelations, ["xiaoao"]);
+addRelations(yitianRelations, ["yitian"]);
+addRelations(ludingjiRelations, ["ludingji"]);
+addRelations(remainingRelations, [
+  "feihuwaizhuan",
+  "xueshanfeihu",
+  "lianchengjue",
+  "baimaxiaoxifeng",
+  "shujianenchoulu",
+  "xiakexing",
+  "bixuejian",
+  "yuanyangdao",
+]);
+addRelations(crossBookRelations, ["shendiao"]);
 
 export const allRelations: Relation[] = Array.from(uniqueRelationsMap.values());
 
 export const characterMap = mergedCharactersMap;
 
+export function getCharacterProfile(
+  character: Character,
+  book?: BookId | "all",
+): CharacterProfile {
+  if (book && book !== "all" && character.profiles?.[book]) {
+    return character.profiles[book]!;
+  }
+  return {
+    faction: character.faction,
+    role: character.role,
+    skills: character.skills,
+    bio: character.bio,
+  };
+}
+
+export function getCharacterForBook(
+  character: Character,
+  book?: BookId | "all",
+): Character {
+  const profile = getCharacterProfile(character, book);
+  return {
+    ...character,
+    ...profile,
+    books: book && book !== "all" ? [book] : character.books,
+  };
+}
+
 /** 按书目筛选人物 */
 export function getCharactersByBook(book: BookId | "all"): Character[] {
   if (book === "all") return allCharacters;
-  return allCharacters.filter((c) => c.books.includes(book));
+  return allCharacters
+    .filter((c) => c.books.includes(book))
+    .map((c) => getCharacterForBook(c, book));
 }
 
 /** 按书目筛选关系（两端人物都在该书中才保留） */
 export function getRelationsByBook(book: BookId | "all"): Relation[] {
   if (book === "all") return allRelations;
   const ids = new Set(getCharactersByBook(book).map((c) => c.id));
-  return allRelations.filter((r) => ids.has(r.source) && ids.has(r.target));
+  return allRelations.filter(
+    (r) => r.books?.includes(book) && ids.has(r.source) && ids.has(r.target),
+  );
 }
 
 /** 获取某人物的所有关系 */
-export function getRelationsOfCharacter(id: string): Relation[] {
-  return allRelations.filter((r) => r.source === id || r.target === id);
+export function getRelationsOfCharacter(
+  id: string,
+  book: BookId | "all" = "all",
+): Relation[] {
+  return getRelationsByBook(book).filter(
+    (r) => r.source === id || r.target === id,
+  );
 }

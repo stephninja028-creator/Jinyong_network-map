@@ -1,0 +1,1734 @@
+{
+  "status": "machine-candidates-extracted",
+  "candidates": [
+    {
+      "observedName": "郭靖",
+      "proposedId": "guojing",
+      "canonicalName": "郭靖",
+      "aliases": [
+        "北侠"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第一回",
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "黄蓉",
+      "proposedId": "huangrong",
+      "canonicalName": "黄蓉",
+      "aliases": [
+        "女中诸葛"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "杨康",
+      "proposedId": "yangkang",
+      "canonicalName": "杨康",
+      "aliases": [
+        "完颜康",
+        "小王爷"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第一回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十八回",
+        "第二十一回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第三十一回",
+        "第三十二回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "穆念慈",
+      "proposedId": "munianci",
+      "canonicalName": "穆念慈",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十六回",
+        "第十八回",
+        "第二十一回",
+        "第二十二回",
+        "第二十五回",
+        "第二十六回",
+        "第二十八回",
+        "第三十一回",
+        "第三十二回",
+        "第三十五回",
+        "第三十六回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "黄药师",
+      "proposedId": "huangyaoshi",
+      "canonicalName": "黄药师",
+      "aliases": [
+        "东邪"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第六回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "欧阳锋",
+      "proposedId": "ouyangfeng",
+      "canonicalName": "欧阳锋",
+      "aliases": [
+        "西毒"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "洪七公",
+      "proposedId": "hongqigong",
+      "canonicalName": "洪七公",
+      "aliases": [
+        "北丐",
+        "九指神丐"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "一灯大师",
+      "proposedId": "yideng",
+      "canonicalName": "一灯大师",
+      "aliases": [
+        "南帝",
+        "段智兴"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十二回",
+        "第二十六回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十三回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回"
+      ]
+    },
+    {
+      "observedName": "王重阳",
+      "proposedId": "wangchongyang",
+      "canonicalName": "王重阳",
+      "aliases": [
+        "中神通"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第二回",
+        "第六回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十五回",
+        "第二十八回",
+        "第三十回",
+        "第三十一回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回"
+      ]
+    },
+    {
+      "observedName": "周伯通",
+      "proposedId": "zhoubotong",
+      "canonicalName": "周伯通",
+      "aliases": [
+        "老顽童"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "丘处机",
+      "proposedId": "qiuchuji",
+      "canonicalName": "丘处机",
+      "aliases": [
+        "长春子"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十六回",
+        "第十七回",
+        "第二十一回",
+        "第二十二回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十九回",
+        "第三十一回",
+        "第三十二回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "马钰",
+      "proposedId": "mayu",
+      "canonicalName": "马钰",
+      "aliases": [
+        "丹阳子"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第六回",
+        "第七回",
+        "第八回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十四回",
+        "第十六回",
+        "第十七回",
+        "第二十回",
+        "第二十五回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十一回",
+        "第三十四回",
+        "第三十五回",
+        "第三十七回",
+        "第三十九回"
+      ]
+    },
+    {
+      "observedName": "王处一",
+      "proposedId": "wangchuyi",
+      "canonicalName": "王处一",
+      "aliases": [
+        "玉阳子",
+        "铁脚仙"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第六回",
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十四回",
+        "第十六回",
+        "第二十回",
+        "第二十二回",
+        "第二十四回",
+        "第二十五回",
+        "第二十七回",
+        "第三十一回",
+        "第三十四回",
+        "第三十五回"
+      ]
+    },
+    {
+      "observedName": "谭处端",
+      "proposedId": "tan-chuduan",
+      "canonicalName": "谭处端",
+      "aliases": [
+        "长真子"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第六回",
+        "第二十五回",
+        "第二十六回",
+        "第三十四回",
+        "第三十五回",
+        "第三十七回"
+      ]
+    },
+    {
+      "observedName": "刘处玄",
+      "proposedId": "liu-chuxuan",
+      "canonicalName": "刘处玄",
+      "aliases": [
+        "长生子"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第六回",
+        "第二十五回",
+        "第三十四回",
+        "第三十五回"
+      ]
+    },
+    {
+      "observedName": "郝大通",
+      "proposedId": "haodatong",
+      "canonicalName": "郝大通",
+      "aliases": [
+        "广宁子"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第六回",
+        "第二十五回",
+        "第三十四回",
+        "第三十五回"
+      ]
+    },
+    {
+      "observedName": "柯镇恶",
+      "proposedId": "kezhene",
+      "canonicalName": "柯镇恶",
+      "aliases": [
+        "飞天蝙蝠"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第二回",
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第十回",
+        "第十一回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第二十五回",
+        "第二十六回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "朱聪",
+      "proposedId": "zhucong",
+      "canonicalName": "朱聪",
+      "aliases": [
+        "妙手书生"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第二回",
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第二十四回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十四回",
+        "第三十五回"
+      ]
+    },
+    {
+      "observedName": "韩宝驹",
+      "proposedId": "hanbaoju",
+      "canonicalName": "韩宝驹",
+      "aliases": [
+        "马王神"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第二回",
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第十一回",
+        "第十四回",
+        "第十五回",
+        "第二十六回",
+        "第二十七回",
+        "第三十四回",
+        "第三十五回"
+      ]
+    },
+    {
+      "observedName": "南希仁",
+      "proposedId": "nanxiren",
+      "canonicalName": "南希仁",
+      "aliases": [
+        "南山樵子"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第二回",
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第十一回",
+        "第十二回",
+        "第十四回",
+        "第十七回",
+        "第二十六回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回"
+      ]
+    },
+    {
+      "observedName": "张阿生",
+      "proposedId": "zhangasheng",
+      "canonicalName": "张阿生",
+      "aliases": [
+        "笑弥陀"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第二回",
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第十一回",
+        "第三十五回"
+      ]
+    },
+    {
+      "observedName": "全金发",
+      "proposedId": "quanjinfa",
+      "canonicalName": "全金发",
+      "aliases": [
+        "闹市侠隐"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第二回",
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第十一回",
+        "第十四回",
+        "第十五回",
+        "第二十六回",
+        "第三十四回",
+        "第三十五回"
+      ]
+    },
+    {
+      "observedName": "韩小莹",
+      "proposedId": "hanxiaoying",
+      "canonicalName": "韩小莹",
+      "aliases": [
+        "越女剑"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第二回",
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第十一回",
+        "第十四回",
+        "第十五回",
+        "第十七回",
+        "第二十六回",
+        "第三十四回",
+        "第三十五回"
+      ]
+    },
+    {
+      "observedName": "完颜洪烈",
+      "proposedId": "wanyanhonglie",
+      "canonicalName": "完颜洪烈",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第二回",
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十五回",
+        "第十六回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第三十二回",
+        "第三十三回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "欧阳克",
+      "proposedId": "ouyangke",
+      "canonicalName": "欧阳克",
+      "aliases": [
+        "小毒物"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十五回",
+        "第十六回",
+        "第十八回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十三回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "梅超风",
+      "proposedId": "meichaofeng",
+      "canonicalName": "梅超风",
+      "aliases": [
+        "铁尸"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第八回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第三十回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回"
+      ]
+    },
+    {
+      "observedName": "陈玄风",
+      "proposedId": "chenxuanfeng",
+      "canonicalName": "陈玄风",
+      "aliases": [
+        "铜尸"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第四回",
+        "第五回",
+        "第六回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十五回",
+        "第三十回"
+      ]
+    },
+    {
+      "observedName": "裘千仞",
+      "proposedId": "qiuqianren",
+      "canonicalName": "裘千仞",
+      "aliases": [
+        "铁掌水上飘"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第十三回",
+        "第十四回",
+        "第十六回",
+        "第十七回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十五回",
+        "第三十八回",
+        "第三十九回"
+      ]
+    },
+    {
+      "observedName": "瑛姑",
+      "proposedId": "yinggu",
+      "canonicalName": "瑛姑",
+      "aliases": [
+        "神算子"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十三回",
+        "第三十七回",
+        "第三十九回"
+      ]
+    },
+    {
+      "observedName": "郭啸天",
+      "proposedId": "guoxiaotian",
+      "canonicalName": "郭啸天",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第三回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十五回"
+      ]
+    },
+    {
+      "observedName": "李萍",
+      "proposedId": "liping",
+      "canonicalName": "李萍",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第三十六回",
+        "第三十八回"
+      ]
+    },
+    {
+      "observedName": "杨铁心",
+      "proposedId": "yangtiexin",
+      "canonicalName": "杨铁心",
+      "aliases": [
+        "穆易"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十五回",
+        "第十六回",
+        "第二十五回",
+        "第二十六回"
+      ]
+    },
+    {
+      "observedName": "包惜弱",
+      "proposedId": "baoxiruo",
+      "canonicalName": "包惜弱",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第四回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第二十四回",
+        "第三十六回"
+      ]
+    },
+    {
+      "observedName": "成吉思汗",
+      "proposedId": "chengjisihan",
+      "canonicalName": "成吉思汗",
+      "aliases": [
+        "铁木真"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第九回",
+        "第十一回",
+        "第十六回",
+        "第十七回",
+        "第二十二回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十八回",
+        "第三十二回",
+        "第三十四回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "拖雷",
+      "proposedId": "tuolei",
+      "canonicalName": "拖雷",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第十一回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第二十五回",
+        "第二十六回",
+        "第三十二回",
+        "第三十六回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "华筝",
+      "proposedId": "huazheng",
+      "canonicalName": "华筝",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第五回",
+        "第六回",
+        "第七回",
+        "第十一回",
+        "第十三回",
+        "第十六回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十九回",
+        "第三十回",
+        "第三十二回",
+        "第三十四回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "哲别",
+      "proposedId": "zhebie",
+      "canonicalName": "哲别",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第十六回",
+        "第十八回",
+        "第二十五回",
+        "第二十六回",
+        "第三十二回",
+        "第三十六回",
+        "第三十八回"
+      ]
+    },
+    {
+      "observedName": "傻姑",
+      "proposedId": "shagu",
+      "canonicalName": "傻姑",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第三十五回",
+        "第三十六回"
+      ]
+    },
+    {
+      "observedName": "陆乘风",
+      "proposedId": "lumaofeng",
+      "canonicalName": "陆乘风",
+      "aliases": [
+        "五湖废人"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第十回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十六回",
+        "第二十九回",
+        "第三十回",
+        "第三十六回"
+      ]
+    },
+    {
+      "observedName": "陆冠英",
+      "proposedId": "lu-guanying",
+      "canonicalName": "陆冠英",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第二十四回",
+        "第二十五回",
+        "第二十七回",
+        "第三十六回"
+      ]
+    },
+    {
+      "observedName": "程瑶迦",
+      "proposedId": "cheng-yaojia",
+      "canonicalName": "程瑶迦",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第十五回",
+        "第二十四回",
+        "第二十五回",
+        "第二十七回",
+        "第三十六回"
+      ]
+    },
+    {
+      "observedName": "孙不二",
+      "proposedId": "sun-buer",
+      "canonicalName": "孙不二",
+      "aliases": [
+        "清静散人"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第六回",
+        "第十五回",
+        "第二十四回",
+        "第二十五回",
+        "第三十四回",
+        "第三十五回"
+      ]
+    },
+    {
+      "observedName": "曲灵风",
+      "proposedId": "qu-lingfeng",
+      "canonicalName": "曲灵风",
+      "aliases": [
+        "曲三"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第一回",
+        "第九回",
+        "第十回",
+        "第十八回",
+        "第二十三回",
+        "第二十六回",
+        "第二十八回",
+        "第三十二回"
+      ]
+    },
+    {
+      "observedName": "段天德",
+      "proposedId": "duan-tiande",
+      "canonicalName": "段天德",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第九回",
+        "第十五回",
+        "第二十五回"
+      ]
+    },
+    {
+      "observedName": "裘千丈",
+      "proposedId": "qiu-qianzhang",
+      "canonicalName": "裘千丈",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第二十八回",
+        "第三十回",
+        "第三十二回",
+        "第三十四回",
+        "第三十五回"
+      ]
+    },
+    {
+      "observedName": "梁子翁",
+      "proposedId": "liang-ziwong",
+      "canonicalName": "梁子翁",
+      "aliases": [
+        "参仙老怪"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十四回",
+        "第十五回",
+        "第十七回",
+        "第十八回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第三十三回",
+        "第三十五回",
+        "第三十六回",
+        "第三十九回"
+      ]
+    },
+    {
+      "observedName": "沙通天",
+      "proposedId": "sha-tongtian",
+      "canonicalName": "沙通天",
+      "aliases": [
+        "鬼门龙王"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第六回",
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十五回",
+        "第十八回",
+        "第二十回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第三十一回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "彭连虎",
+      "proposedId": "peng-lianhu",
+      "canonicalName": "彭连虎",
+      "aliases": [
+        "千手人屠"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十四回",
+        "第十五回",
+        "第十八回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "灵智上人",
+      "proposedId": "lingzhi-shangren",
+      "canonicalName": "灵智上人",
+      "aliases": [
+        "大手印"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十二回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十六回",
+        "第三十三回",
+        "第三十五回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "黄夫人",
+      "proposedId": "fengheng",
+      "canonicalName": "黄夫人",
+      "aliases": [
+        "阿衡"
+      ],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第十七回",
+        "第十八回",
+        "第十九回"
+      ]
+    },
+    {
+      "observedName": "武罡风",
+      "proposedId": "wu-mianfeng",
+      "canonicalName": "武罡风",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第十回",
+        "第三十回"
+      ]
+    },
+    {
+      "observedName": "冯默风",
+      "proposedId": "feng-mofeng",
+      "canonicalName": "冯默风",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第十回",
+        "第三十回"
+      ]
+    },
+    {
+      "observedName": "鲁有脚",
+      "proposedId": "lu-youjiao",
+      "canonicalName": "鲁有脚",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第三十三回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "黎生",
+      "proposedId": "li-sheng",
+      "canonicalName": "黎生",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第十五回",
+        "第十六回",
+        "第二十一回",
+        "第二十四回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回"
+      ]
+    },
+    {
+      "observedName": "余兆兴",
+      "proposedId": "yu-zhaoxing",
+      "canonicalName": "余兆兴",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第十五回",
+        "第二十七回",
+        "第二十八回"
+      ]
+    },
+    {
+      "observedName": "柯辟邪",
+      "proposedId": "ke-bixie",
+      "canonicalName": "柯辟邪",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第四回",
+        "第十回"
+      ]
+    },
+    {
+      "observedName": "完颜洪熙",
+      "proposedId": "wanyan-hongxi",
+      "canonicalName": "完颜洪熙",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第五回"
+      ]
+    },
+    {
+      "observedName": "朮赤",
+      "proposedId": "jochi",
+      "canonicalName": "朮赤",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第三回",
+        "第五回",
+        "第六回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "察合台",
+      "proposedId": "chagatai",
+      "canonicalName": "察合台",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第三回",
+        "第五回",
+        "第六回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回"
+      ]
+    },
+    {
+      "observedName": "窝阔台",
+      "proposedId": "ogedei",
+      "canonicalName": "窝阔台",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回"
+      ]
+    },
+    {
+      "observedName": "桑昆",
+      "proposedId": "senggum",
+      "canonicalName": "桑昆",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第三十六回"
+      ]
+    },
+    {
+      "observedName": "都史",
+      "proposedId": "dushi",
+      "canonicalName": "都史",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回"
+      ]
+    },
+    {
+      "observedName": "王罕",
+      "proposedId": "toghrul",
+      "canonicalName": "王罕",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回"
+      ]
+    },
+    {
+      "observedName": "札木合",
+      "proposedId": "jamukha",
+      "canonicalName": "札木合",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第三十六回",
+        "第四十回"
+      ]
+    },
+    {
+      "observedName": "博尔忽",
+      "proposedId": "boorchu",
+      "canonicalName": "博尔忽",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第十六回",
+        "第十八回",
+        "第二十五回",
+        "第二十六回",
+        "第三十六回",
+        "第三十八回"
+      ]
+    },
+    {
+      "observedName": "木华黎",
+      "proposedId": "muqali",
+      "canonicalName": "木华黎",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第三十六回"
+      ]
+    },
+    {
+      "observedName": "枯木大师",
+      "proposedId": "kumu",
+      "canonicalName": "枯木大师",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第十三回",
+        "第十四回",
+        "第十五回"
+      ]
+    },
+    {
+      "observedName": "焦木大师",
+      "proposedId": "jiaomu",
+      "canonicalName": "焦木大师",
+      "aliases": [],
+      "source": "existing-app-data",
+      "status": "machine-candidate",
+      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "appearanceRefs": [
+        "第二回",
+        "第三回",
+        "第三十四回"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "merges": [],
+  "exclusions": []
+}

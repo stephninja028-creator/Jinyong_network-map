@@ -16,6 +16,14 @@ export const shediaoCharacters: Character[] = [
     bio: "郭啸天与李萍之子，生于蒙古草原。天资鲁钝却坚毅纯朴，师承江南七怪、洪七公、周伯通等。与黄蓉相知相爱，同闯江湖。身负降龙十八掌与九阴真经两大神功，终成绝顶高手。「侠之大者，为国为民」——他用一生践行这八个字，最终殉国于襄阳。",
     books: ["shediao", "shendiao"],
     importance: "protagonist",
+    profiles: {
+      shediao: {
+        faction: "江南七怪门下 / 丐帮武学传人",
+        role: "蒙古长大的宋人少年 · 射雕英雄",
+        skills: ["降龙十八掌", "九阴真经", "双手互搏", "蒙古射术"],
+        bio: "郭啸天与李萍之子，生于蒙古草原。天资不算聪颖，却以坚毅纯朴赢得江南七怪、马钰、洪七公与周伯通等人的真心相授。与黄蓉结伴闯荡江湖，在家国、亲情与承诺之间不断作出选择，最终真正理解何谓侠义。",
+      },
+    },
   },
   {
     id: "huangrong",
@@ -27,6 +35,14 @@ export const shediaoCharacters: Character[] = [
     bio: "东邪黄药师独女，机敏聪慧、冰雪玲珑。女扮男装于张家口初遇郭靖，从此生死相随。得洪七公真传，成为丐帮首位女帮主。上得厅堂下得厨房，一道「二十四桥明月夜」名动江湖。与郭靖共守襄阳，城破殉国。",
     books: ["shediao", "shendiao"],
     importance: "protagonist",
+    profiles: {
+      shediao: {
+        faction: "桃花岛 / 丐帮",
+        role: "桃花岛少主 · 丐帮第十九代帮主",
+        skills: ["打狗棒法", "落英神剑掌", "奇门遁甲"],
+        bio: "黄药师独女，机敏聪慧、玲珑通透。她女扮男装在张家口初遇郭靖，此后一路以谋略、胆识和真心陪伴他成长。洪七公将打狗棒法与帮主重任传给她，使她从桃花岛少女成长为能够统领群雄的丐帮帮主。",
+      },
+    },
   },
   {
     id: "yangkang",
@@ -60,6 +76,14 @@ export const shediaoCharacters: Character[] = [
     bio: "天下五绝之「东邪」，桃花岛主。文武全才，琴棋书画、五行奇门无一不精，行事乖张离经叛道，实则至情至性。爱妻冯氏早逝令其性情更加孤僻。黄蓉之父，对女儿疼爱入骨。",
     books: ["shediao", "shendiao"],
     importance: "major",
+    profiles: {
+      shediao: {
+        faction: "桃花岛",
+        role: "桃花岛主 · 天下五绝之东邪",
+        skills: ["弹指神通", "落英神剑掌", "玉箫剑法", "碧海潮生曲"],
+        bio: "天下五绝之「东邪」，桃花岛主。文武全才，精通琴棋书画、医卜星相与五行奇门，行事不拘礼法而至情至性。黄蓉是他的独女；陈玄风、梅超风等人则因盗经离岛，成为他长久的心结。",
+      },
+    },
   },
   {
     id: "ouyangfeng",
@@ -71,6 +95,14 @@ export const shediaoCharacters: Character[] = [
     bio: "天下五绝之「西毒」，用毒天下无双，为夺《九阴真经》不择手段。被黄蓉诱骗逆练九阴真经，竟练至走火入魔，神智颠倒却武功大进，第二次华山论剑力压群雄夺得「天下第一」，代价是忘了自己是谁。后收杨过为义子。",
     books: ["shediao", "shendiao"],
     importance: "major",
+    profiles: {
+      shediao: {
+        faction: "白驼山",
+        role: "白驼山主 · 天下五绝之西毒",
+        skills: ["蛤蟆功", "灵蛇拳", "逆练九阴"],
+        bio: "天下五绝之「西毒」，武功、用毒与驯蛇之术皆臻绝顶。为夺《九阴真经》多次与郭靖、黄蓉及洪七公交锋，后来被黄蓉以改乱的经文诱导逆练。第二次华山论剑时他武功大进，却已神智错乱、忘却自身姓名。",
+      },
+    },
   },
   {
     id: "hongqigong",
@@ -82,6 +114,14 @@ export const shediaoCharacters: Character[] = [
     bio: "天下五绝之「北丐」，丐帮帮主。嗜吃如命、豁达仁侠，一生杀二百三十一人皆是恶徒。将降龙十八掌传郭靖、打狗棒法传黄蓉。晚年与欧阳锋华山比拼四日，相拥大笑而逝。",
     books: ["shediao", "shendiao"],
     importance: "major",
+    profiles: {
+      shediao: {
+        faction: "丐帮",
+        role: "丐帮第十八代帮主 · 天下五绝之北丐",
+        skills: ["降龙十八掌", "打狗棒法"],
+        bio: "天下五绝之「北丐」，嗜吃如命而嫉恶如仇。他看重郭靖的正直与黄蓉的聪慧，传郭靖降龙十八掌，又将打狗棒法和丐帮帮主重任交给黄蓉，是二人从江湖少年走向担当大任的重要引路人。",
+      },
+    },
   },
   {
     id: "yideng",
@@ -93,6 +133,14 @@ export const shediaoCharacters: Character[] = [
     bio: "天下五绝之「南帝」，大理国皇帝段智兴，段誉之孙辈。因刘瑛（瑛姑）之子被裘千仞打伤而拒施救，酿成心结，遂退位出家为僧。以一阳指化解瑛姑之怨，慈悲为怀，后号「南僧」。",
     books: ["shediao", "shendiao"],
     importance: "major",
+    profiles: {
+      shediao: {
+        faction: "大理段氏 / 佛门",
+        role: "大理前皇帝 · 天下五绝之南帝",
+        skills: ["一阳指", "先天功"],
+        bio: "本名段智兴，天下五绝之「南帝」，退位后出家为僧。瑛姑之子重伤时，他因私心未施救而留下深重愧疚；多年后以慈悲和自我牺牲面对旧怨，并为黄蓉疗伤。",
+      },
+    },
   },
   {
     id: "wangchongyang",
@@ -104,6 +152,14 @@ export const shediaoCharacters: Character[] = [
     bio: "天下五绝之「中神通」，第一次华山论剑夺魁，获《九阴真经》。全真教创教祖师，曾为抗金义军首领。与古墓派林朝英有一段无缘之恋。故事开始前已仙逝，临终诈死以一阳指破欧阳锋蛤蟆功。",
     books: ["shediao"],
     importance: "major",
+    profiles: {
+      shediao: {
+        faction: "全真教",
+        role: "全真教祖师 · 天下五绝之中神通",
+        skills: ["先天功", "一阳指"],
+        bio: "全真教创教祖师，第一次华山论剑力压群雄，取得《九阴真经》。故事开始前已经去世，但他的武学传承、经书归属以及与其余四绝的旧事，持续推动着全书江湖格局。",
+      },
+    },
   },
   // ============ 全真教 ============
   {
@@ -148,6 +204,39 @@ export const shediaoCharacters: Character[] = [
     skills: ["金雁功", "全真剑法"],
     bio: "全真七子之一，轻功卓绝，人称「铁脚仙」。曾在赵王府为救郭靖中毒，刚直侠义。",
     books: ["shediao"],
+    importance: "secondary",
+  },
+  {
+    id: "tan-chuduan",
+    name: "谭处端",
+    alias: "长真子",
+    faction: "全真教",
+    role: "全真七子之一",
+    skills: ["全真剑法", "天罡北斗阵"],
+    bio: "全真七子之一，沉稳刚烈。牛家村群战中为保护同门迎战欧阳锋，最终死于西毒掌下，是全真七子在《射雕》中付出最沉重代价的一人。",
+    books: ["shediao"],
+    importance: "secondary",
+  },
+  {
+    id: "liu-chuxuan",
+    name: "刘处玄",
+    alias: "长生子",
+    faction: "全真教",
+    role: "全真七子之一",
+    skills: ["全真剑法", "天罡北斗阵"],
+    bio: "全真七子之一，参与天罡北斗阵，与师兄弟共同维护全真教门庭。在群雄纷争中，他更多代表全真教重秩序、守正统的一面。",
+    books: ["shediao"],
+    importance: "secondary",
+  },
+  {
+    id: "haodatong",
+    name: "郝大通",
+    alias: "广宁子",
+    faction: "全真教",
+    role: "全真七子之一",
+    skills: ["全真剑法", "天罡北斗阵"],
+    bio: "全真七子之一，性情耿直，随同门以天罡北斗阵应对强敌。其后开创华山派一脉，是全真武学向后世流传的重要人物。",
+    books: ["shediao", "shendiao"],
     importance: "secondary",
   },
   // ============ 江南七怪 ============
@@ -498,7 +587,8 @@ export const shediaoCharacters: Character[] = [
   },
   {
     id: "fengheng",
-    name: "冯衡",
+    name: "黄夫人",
+    alias: "阿衡",
     faction: "桃花岛",
     role: "桃花岛主夫人",
     bio: "黄药师之妻，黄蓉之母。生性极其聪慧，记忆力惊人，仅看一遍便能背诵整部《九阴真经》下半部，为黄药师默写出真经。后因陈玄风、梅超风盗书叛逃，在有孕在身时强行呕血再次默写，导致难产而死，令黄药师哀痛终生。",
@@ -507,7 +597,7 @@ export const shediaoCharacters: Character[] = [
   },
   {
     id: "wu-mianfeng",
-    name: "武眠风",
+    name: "武罡风",
     faction: "桃花岛",
     role: "黄药师弟子",
     bio: "黄药师弟子之一，受陈玄风、梅超风盗经牵连被打断双腿逐出桃花岛。英年早逝，在神雕故事开始前已经离世。",
@@ -573,7 +663,7 @@ export const shediaoCharacters: Character[] = [
   },
   {
     id: "jochi",
-    name: "术赤",
+    name: "朮赤",
     faction: "蒙古",
     role: "成吉思汗长子",
     bio: "成吉思汗的长子。作战勇猛但因为身世疑云常与弟弟察合台不和。曾随父征战四方，后统领西北疆域，是钦察汗国的奠基者。",
@@ -585,7 +675,7 @@ export const shediaoCharacters: Character[] = [
     name: "察合台",
     faction: "蒙古",
     role: "成吉思汗次子",
-    bio: "成吉思汗的次子。性格刚烈暴躁，因怀疑长兄术赤的身世而与他数次争执。后受封察合台汗国，是蒙古帝国的核心将领之一。",
+    bio: "成吉思汗的次子。性格刚烈暴躁，因怀疑长兄朮赤的身世而与他数次争执。后受封察合台汗国，是蒙古帝国的核心将领之一。",
     books: ["shediao"],
     importance: "secondary",
   },
@@ -636,11 +726,11 @@ export const shediaoCharacters: Character[] = [
   },
   {
     id: "boorchu",
-    name: "博尔术",
+    name: "博尔忽",
     faction: "蒙古",
-    role: "蒙古四杰之首",
+    role: "蒙古大将 · 拖雷之师",
     skills: ["精擅弓马"],
-    bio: "蒙古帝国开国功臣，成吉思汗麾下「四杰」之首。在成吉思汗早年遭到洗劫、一无所有时便追随其左右，忠心不二。有极高的军事才干，协助铁木真统一草原并征战天下。",
+    bio: "铁木真麾下大将，也是拖雷的师父。拖雷失踪时，他因未能看护好弟子而惶恐请命寻找；此后随铁木真征战，是蒙古阵营的重要将领之一。",
     books: ["shediao"],
     importance: "secondary",
   },

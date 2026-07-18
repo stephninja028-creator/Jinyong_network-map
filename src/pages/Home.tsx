@@ -17,8 +17,16 @@ import {
   getRelationsByBook,
   type BookId,
 } from "@/data";
+import { Link, useSearchParams } from "react-router-dom";
+import { useDocumentMetadata } from "@/hooks/useDocumentMetadata";
 
 type Filter = BookId | "all";
+
+interface HomeProps {
+  initialBook?: Filter;
+  lockBook?: BookId;
+  showHero?: boolean;
+}
 
 const FILTERS: { id: Filter; label: string }[] = [
   { id: "all", label: "全览" },
@@ -51,9 +59,20 @@ export function SealLogo({ className = "h-11 w-11" }: { className?: string }) {
   );
 }
 
-export default function Home() {
-  const [bookFilter, setBookFilter] = useState<Filter>("all");
-  const [selectedId, setSelectedId] = useState<string | null>(null);
+export default function Home({
+  initialBook = "all",
+  lockBook,
+  showHero = true,
+}: HomeProps) {
+  useDocumentMetadata(
+    lockBook === "shediao" ? "射雕英雄传完整人物关系图 · 江湖谱" : "江湖谱 · 金庸武侠人物关系图卷",
+    lockBook === "shediao" ? "可搜索、缩放和追踪关系的《射雕英雄传》互动人物图谱。" : "金庸十四部作品人物关系互动图谱。",
+  );
+  const [searchParams, setSearchParams] = useSearchParams();
+  const [bookFilter, setBookFilter] = useState<Filter>(lockBook ?? initialBook);
+  const [selectedId, setSelectedId] = useState<string | null>(
+    searchParams.get("character"),
+  );
   const [query, setQuery] = useState("");
   const graphSectionRef = useRef<HTMLDivElement>(null);
 
@@ -73,7 +92,11 @@ export default function Home() {
       .slice(0, 8);
   }, [query]);
 
-  const selectedChar = selectedId ? (characterMap.get(selectedId) ?? null) : null;
+  const selectedChar = selectedId
+    ? (characters.find((character) => character.id === selectedId) ??
+      characterMap.get(selectedId) ??
+      null)
+    : null;
 
   /** 搜索/详情跳转：若人物不在当前书目筛选内，自动切换书目 */
   const handleNavigate = (id: string) => {
@@ -83,7 +106,13 @@ export default function Home() {
       setBookFilter("all");
     }
     setSelectedId(id);
+    setSearchParams({ character: id }, { replace: true });
     setQuery("");
+  };
+
+  const handleSelect = (id: string | null) => {
+    setSelectedId(id);
+    setSearchParams(id ? { character: id } : {}, { replace: true });
   };
 
   const scrollToGraph = () => {
@@ -105,7 +134,7 @@ export default function Home() {
       </svg>
 
       {/* ============ 卷首序幕 ============ */}
-      <section className="relative flex h-[92vh] min-h-[560px] flex-col overflow-hidden bg-[#f2ede2]">
+      {showHero && <section className="relative flex h-[92vh] min-h-[560px] flex-col overflow-hidden bg-[#f2ede2]">
         {/* 水墨风 misty mountain 蒙太奇背景 */}
         <div
           className="absolute inset-0 bg-cover bg-center mix-blend-multiply opacity-35"
@@ -190,21 +219,36 @@ export default function Home() {
         >
           <ChevronDown size={22} className="animate-bounce" />
         </button>
-      </section>
+      </section>}
+
+      {!showHero && lockBook === "shediao" && (
+        <header className="flex items-center justify-between border-b border-border/70 bg-[#f2ede2] px-5 py-4 sm:px-10">
+          <Link to="/shediao" className="flex items-center gap-3" aria-label="返回射雕英雄传首页">
+            <SealLogo className="h-9 w-9" />
+            <div>
+              <p className="font-brush text-xl">射雕人物图谱</p>
+              <p className="text-[10px] tracking-[0.25em] text-muted-foreground">侠之大者 · 为国为民</p>
+            </div>
+          </Link>
+          <Link to="/" className="text-xs tracking-widest text-muted-foreground hover:text-primary">
+            金庸宇宙
+          </Link>
+        </header>
+      )}
 
       {/* ============ 画卷过渡：卷轴分隔 ============ */}
-      <div className="relative z-10 -mt-10 flex items-center justify-center gap-4 pb-2">
+      {showHero && <div className="relative z-10 -mt-10 flex items-center justify-center gap-4 pb-2">
         <span className="h-px w-24 bg-gradient-to-r from-transparent to-border sm:w-40" />
         <span className="font-brush text-lg tracking-[0.5em] text-foreground/55">
           开卷
         </span>
         <span className="h-px w-24 bg-gradient-to-l from-transparent to-border sm:w-40" />
-      </div>
+      </div>}
 
       {/* ============ 图谱画卷 ============ */}
       <section
         ref={graphSectionRef}
-        className="relative h-screen min-h-[620px] overflow-hidden bg-[#f2ede2]"
+        className="relative h-[calc(100dvh-72px)] min-h-[640px] overflow-hidden bg-[#f2ede2] md:h-screen md:min-h-[620px]"
       >
         {/* 极淡水墨意境晕染（利用CSS渐变实现，流畅不卡顿） */}
         <div
@@ -218,7 +262,7 @@ export default function Home() {
         {/* 图谱工具栏 */}
         <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex flex-col gap-3 p-5 sm:flex-row sm:items-start sm:justify-between">
           {/* 书目印章切换：古籍题签 + 朱印 */}
-          <div className="pointer-events-auto flex flex-wrap items-center gap-x-2 gap-y-2.5 max-w-[95vw] md:max-w-[70vw] lg:max-w-[75vw]">
+          {!lockBook && <div className="pointer-events-auto flex max-w-[95vw] flex-nowrap items-center gap-2 overflow-x-auto pb-2 md:max-w-[70vw] md:flex-wrap md:gap-y-2.5 md:overflow-visible lg:max-w-[75vw]">
             {FILTERS.map((f, idx) => {
               const active = bookFilter === f.id;
               return (
@@ -226,9 +270,9 @@ export default function Home() {
                   key={f.id}
                   onClick={() => {
                     setBookFilter(f.id);
-                    setSelectedId(null);
+                    handleSelect(null);
                   }}
-                  className={`seal-chip relative px-4 pb-2.5 pt-3 text-sm tracking-[0.3em] transition-all duration-200 ${
+                  className={`seal-chip relative shrink-0 px-4 pb-2.5 pt-3 text-sm tracking-[0.3em] transition-all duration-200 ${
                     active
                       ? "bg-primary text-primary-foreground shadow-md shadow-primary/30"
                       : "bg-[#f7f3e9]/95 text-foreground/70 backdrop-blur-sm hover:text-primary"
@@ -254,7 +298,7 @@ export default function Home() {
                 </button>
               );
             })}
-          </div>
+          </div>}
 
           {/* 搜索 */}
           <div className="pointer-events-auto relative w-full sm:w-72">
@@ -341,7 +385,7 @@ export default function Home() {
             characters={characters}
             relations={relations}
             selectedId={selectedId}
-            onSelect={setSelectedId}
+            onSelect={handleSelect}
             bookFilter={bookFilter}
           />
         </div>
@@ -360,7 +404,8 @@ export default function Home() {
         {/* 人物详情卷轴 */}
         <CharacterPanel
           character={selectedChar}
-          onClose={() => setSelectedId(null)}
+          bookFilter={bookFilter}
+          onClose={() => handleSelect(null)}
           onNavigate={handleNavigate}
         />
       </section>

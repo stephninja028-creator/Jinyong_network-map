@@ -283,6 +283,17 @@ export const xiaoaoCharacters: Character[] = [
     books: ["xiaoao"],
     importance: "secondary",
   },
+  {
+    id: "feibin",
+    name: "费彬",
+    alias: "大嵩阳手",
+    faction: "嵩山派",
+    role: "嵩山十三太保之一",
+    skills: ["大嵩阳神掌", "嵩山剑法"],
+    bio: "嵩山派高手，奉左冷禅之命破坏刘正风金盆洗手，以正邪之名逼迫并屠戮刘氏家人，又杀害曲非烟。最终被衡山派掌门莫大先生一剑诛杀。",
+    books: ["xiaoao"],
+    importance: "secondary",
+  },
   // ============ 日月神教与江湖隐士 ============
   {
     id: "lvzhuweng",

@@ -745,7 +745,7 @@ export default function GraphCanvas({
 
     {/* ===== 右上角：水墨微缩导航图 (舆图) - 不起眼、不影响，且支持拖拽 ===== */}
     <div
-      className="absolute top-[120px] right-5 z-20 flex flex-col items-end gap-1.5"
+      className="absolute top-[120px] right-5 z-20 hidden flex-col items-end gap-1.5 md:flex"
       style={{
         transform: `translate(${dragOffset.x}px, ${dragOffset.y}px)`,
         pointerEvents: "auto",

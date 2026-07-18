@@ -1,20 +1,52 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 江湖谱
 
-# Run and deploy your AI Studio app
+金庸武侠人物关系互动图谱。项目保留十四部作品的全景关系网络，并以《射雕英雄传》作为首个深度产品化入口。
 
-This contains everything you need to run your app locally.
+## 当前产品入口
 
-View your app in AI Studio: https://ai.studio/apps/c73e558a-c2d9-4c42-9ea4-62ef20f56fc8
+- `/`：金庸宇宙全景图谱
+- `/shediao`：《射雕英雄传》独立卷首
+- `/shediao/map`：《射雕英雄传》纯净关系图
+- `/shediao/characters/:id`：可分享人物档案
+- `/shediao/topics/:slug`：天下五绝、江南七怪、全真七子专题
 
-## Run Locally
+《射雕》视图使用分作品人物档案和关系范围，默认不混入《神雕侠侣》的生平与关系剧透。
 
-**Prerequisites:**  Node.js
+## 技术栈
 
+- React 19、TypeScript、Vite
+- Tailwind CSS 4
+- D3 Force、Drag 与 Zoom
+- React Router
+- Vitest 数据完整性测试
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 本地运行
+
+```bash
+npm install
+npm run dev
+```
+
+默认地址为 `http://localhost:3000`。
+
+## 质量检查
+
+```bash
+npm run lint
+npm test
+npm run build
+```
+
+数据测试会检查人物 ID、关系端点、作品过滤、跨书剧透和专题名单完整性。
+
+## 数据结构
+
+人物基础数据位于 `src/data/`。跨作品人物可以通过 `profiles` 保存每一部作品中的身份、生平和武功；关系由聚合层自动标记所属作品。
+
+页面与图谱组件位于：
+
+- `src/pages/`
+- `src/components/`
+- `src/data/`
+
+正式发布前仍应完成内容校对、版权评估和部署环境的 SPA 路由回退验证。
