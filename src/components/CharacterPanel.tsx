@@ -2,9 +2,10 @@
  * 水墨江湖 · 人物详情卷轴面板
  * 风格：宣纸卡片 + 朱砂印章姓名 + 竖排别号 + 墨色分割线
  */
-import { useMemo } from "react";
-import { X, Swords, Landmark, ScrollText, Link2 } from "lucide-react";
+import { useMemo, useState } from "react";
+import { X, Swords, Landmark, ScrollText, Link2, Sparkles } from "lucide-react";
 import type { Character } from "@/data";
+import CharacterCardModal from "@/components/CharacterCardModal";
 import {
   BOOKS,
   RELATION_STYLES,
@@ -25,6 +26,8 @@ const IMPORTANCE_LABEL = {
 };
 
 export default function CharacterPanel({ character, onClose, onNavigate }: Props) {
+  const [isCardModalOpen, setIsCardModalOpen] = useState(false);
+
   const relations = useMemo(
     () => (character ? getRelationsOfCharacter(character.id) : []),
     [character],
@@ -33,70 +36,82 @@ export default function CharacterPanel({ character, onClose, onNavigate }: Props
   if (!character) return null;
 
   return (
-    <aside
-      className="scroll-panel-shadow animate-ink-drop absolute inset-y-0 right-0 z-20 flex w-full max-w-md flex-col border-l border-border/80 bg-card/95 backdrop-blur-sm"
-      aria-label={`${character.name}的人物详情`}
-    >
-      {/* 顶部：姓名区 */}
-      <header className="relative border-b border-border/70 px-7 pb-5 pt-6">
-        <button
-          onClick={onClose}
-          className="absolute right-5 top-5 rounded-sm p-1.5 text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
-          aria-label="关闭详情面板"
-        >
-          <X size={18} />
-        </button>
-        <div className="flex items-start gap-4">
-          {/* 印章式姓名 */}
-          <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-sm bg-primary shadow-[0_2px_10px_-2px] shadow-primary/40 p-2.5">
-            {character.name.length === 2 ? (
-              <div className="flex flex-col items-center justify-center font-brush text-2xl leading-none tracking-widest text-primary-foreground">
-                <span>{character.name[0]}</span>
-                <span className="mt-1">{character.name[1]}</span>
-              </div>
-            ) : character.name.length === 3 ? (
-              <div className="flex flex-col items-center justify-center font-brush text-[18px] leading-none gap-0.5 text-primary-foreground">
-                <span>{character.name[0]}</span>
-                <span>{character.name[1]}</span>
-                <span>{character.name[2]}</span>
-              </div>
-            ) : (
-              <div className="grid grid-cols-2 gap-x-1.5 gap-y-1 font-brush text-lg leading-none text-center text-primary-foreground">
-                <span>{character.name[2]}</span>
-                <span>{character.name[0]}</span>
-                <span>{character.name[3]}</span>
-                <span>{character.name[1]}</span>
-              </div>
-            )}
+    <>
+      <aside
+        className="scroll-panel-shadow animate-ink-drop absolute inset-y-0 right-0 z-20 flex w-full max-w-md flex-col border-l border-border/80 bg-card/95 backdrop-blur-sm"
+        aria-label={`${character.name}的人物详情`}
+      >
+        {/* 顶部：姓名区 */}
+        <header className="relative border-b border-border/70 px-7 pb-5 pt-6">
+          <div className="absolute right-5 top-5 flex items-center gap-2">
+            <button
+              onClick={() => setIsCardModalOpen(true)}
+              className="seal-chip flex items-center gap-1.5 rounded-sm border border-primary/50 bg-primary/10 px-2.5 py-1 text-xs font-semibold text-primary transition-all hover:bg-primary hover:text-primary-foreground shadow-xs"
+              title="生成人物水墨名片图片"
+            >
+              <Sparkles size={13} />
+              <span>生成名片</span>
+            </button>
+            <button
+              onClick={onClose}
+              className="rounded-sm p-1.5 text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+              aria-label="关闭详情面板"
+            >
+              <X size={18} />
+            </button>
           </div>
-          <div className="min-w-0 flex-1">
-            <h2 className="font-brush text-3xl leading-tight text-foreground">
-              {character.name}
-            </h2>
-            {character.alias && (
-              <p className="mt-1 text-sm tracking-wide text-muted-foreground">
-                {character.alias}
-              </p>
-            )}
-            <div className="mt-2 flex flex-wrap items-center gap-1.5">
-              {character.books.map((b) => {
-                const book = BOOKS.find((bk) => bk.id === b);
-                return (
-                  <span
-                    key={b}
-                    className="rounded-sm border border-primary/50 px-1.5 py-0.5 text-[11px] tracking-widest text-primary"
-                  >
-                    {book?.shortTitle}
-                  </span>
-                );
-              })}
-              <span className="rounded-sm bg-secondary px-1.5 py-0.5 text-[11px] tracking-widest text-secondary-foreground">
-                {IMPORTANCE_LABEL[character.importance]}
-              </span>
+
+          <div className="flex items-start gap-4 pr-24">
+            {/* 印章式姓名 */}
+            <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-sm bg-primary shadow-[0_2px_10px_-2px] shadow-primary/40 p-2.5">
+              {character.name.length === 2 ? (
+                <div className="flex flex-col items-center justify-center font-brush text-2xl leading-none tracking-widest text-primary-foreground">
+                  <span>{character.name[0]}</span>
+                  <span className="mt-1">{character.name[1]}</span>
+                </div>
+              ) : character.name.length === 3 ? (
+                <div className="flex flex-col items-center justify-center font-brush text-[18px] leading-none gap-0.5 text-primary-foreground">
+                  <span>{character.name[0]}</span>
+                  <span>{character.name[1]}</span>
+                  <span>{character.name[2]}</span>
+                </div>
+              ) : (
+                <div className="grid grid-cols-2 gap-x-1.5 gap-y-1 font-brush text-lg leading-none text-center text-primary-foreground">
+                  <span>{character.name[2]}</span>
+                  <span>{character.name[0]}</span>
+                  <span>{character.name[3]}</span>
+                  <span>{character.name[1]}</span>
+                </div>
+              )}
+            </div>
+            <div className="min-w-0 flex-1">
+              <h2 className="font-brush text-3xl leading-tight text-foreground">
+                {character.name}
+              </h2>
+              {character.alias && (
+                <p className="mt-1 text-sm tracking-wide text-muted-foreground">
+                  {character.alias}
+                </p>
+              )}
+              <div className="mt-2 flex flex-wrap items-center gap-1.5">
+                {character.books.map((b) => {
+                  const book = BOOKS.find((bk) => bk.id === b);
+                  return (
+                    <span
+                      key={b}
+                      className="rounded-sm border border-primary/50 px-1.5 py-0.5 text-[11px] tracking-widest text-primary"
+                    >
+                      {book?.shortTitle}
+                    </span>
+                  );
+                })}
+                <span className="rounded-sm bg-secondary px-1.5 py-0.5 text-[11px] tracking-widest text-secondary-foreground">
+                  {IMPORTANCE_LABEL[character.importance]}
+                </span>
+              </div>
             </div>
           </div>
-        </div>
-      </header>
+        </header>
 
       {/* 滚动内容 */}
       <div className="thin-scroll flex-1 overflow-y-auto px-7 py-5">
@@ -190,5 +205,13 @@ export default function CharacterPanel({ character, onClose, onNavigate }: Props
         </section>
       </div>
     </aside>
+
+    {/* 人物水墨名片弹窗 */}
+    <CharacterCardModal
+      character={character}
+      isOpen={isCardModalOpen}
+      onClose={() => setIsCardModalOpen(false)}
+    />
+  </>
   );
 }
