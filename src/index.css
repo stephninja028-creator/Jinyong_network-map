@@ -108,6 +108,14 @@
   }
 }
 
+/* 模拟运动过程中关闭复杂滤镜与多余画层，大幅提升帧率 */
+.is-simulating [filter] {
+  filter: none !important;
+}
+.is-simulating .brush-layer-bg {
+  display: none !important;
+}
+
 @utility animate-ink-drop {
   animation: ink-drop 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }

@@ -3,7 +3,7 @@
  * 布局：序幕卷首（hero）→ 全屏图谱画卷（书目印章切换 + 搜索 + 图例 + 详情卷轴）
  * 风格：宣纸底、墨色五阶、朱砂红唯一强调色、书法标题、竖排点缀
  */
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Search, ChevronDown, X } from "lucide-react";
 import GraphCanvas from "@/components/GraphCanvas";
 import CharacterPanel from "@/components/CharacterPanel";
@@ -55,7 +55,28 @@ export default function Home() {
   const [bookFilter, setBookFilter] = useState<Filter>("all");
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [query, setQuery] = useState("");
+  const [isGraphMounted, setIsGraphMounted] = useState(false);
   const graphSectionRef = useRef<HTMLDivElement>(null);
+
+  // 优化 2：延迟挂载图谱 - 当图谱区域接近视口 (250px 预载) 时才挂载 GraphCanvas
+  useEffect(() => {
+    if (isGraphMounted) return;
+    const target = graphSectionRef.current;
+    if (!target) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setIsGraphMounted(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "250px" }
+    );
+
+    observer.observe(target);
+    return () => observer.disconnect();
+  }, [isGraphMounted]);
 
   const characters = useMemo(() => getCharactersByBook(bookFilter), [bookFilter]);
   const relations = useMemo(() => getRelationsByBook(bookFilter), [bookFilter]);
@@ -87,6 +108,7 @@ export default function Home() {
   };
 
   const scrollToGraph = () => {
+    setIsGraphMounted(true);
     graphSectionRef.current?.scrollIntoView({ behavior: "smooth" });
   };
 
@@ -337,13 +359,23 @@ export default function Home() {
 
         {/* 图谱 */}
         <div className="absolute inset-0">
-          <GraphCanvas
-            characters={characters}
-            relations={relations}
-            selectedId={selectedId}
-            onSelect={setSelectedId}
-            bookFilter={bookFilter}
-          />
+          {isGraphMounted ? (
+            <GraphCanvas
+              characters={characters}
+              relations={relations}
+              selectedId={selectedId}
+              onSelect={setSelectedId}
+              bookFilter={bookFilter}
+            />
+          ) : (
+            <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#f2ede2] text-foreground/60 select-none">
+              <div className="flex flex-col items-center gap-3.5 animate-pulse">
+                <SealLogo className="h-12 w-12 opacity-80" />
+                <p className="font-brush text-2xl tracking-widest text-foreground/80">水墨江湖图卷徐徐展开中...</p>
+                <p className="text-xs text-muted-foreground/70 tracking-wider">滚动靠近或点击「展开图卷」开启画卷</p>
+              </div>
+            </div>
+          )}
         </div>
 
         {/* 图例 */}
