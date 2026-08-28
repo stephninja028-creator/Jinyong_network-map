@@ -4,17 +4,17 @@
  */
 import { useMemo } from "react";
 import { X, Swords, Landmark, ScrollText, Link2 } from "lucide-react";
-import type { BookId, Character } from "@/data";
+import type { Character, ResolvedRelation } from "@/data";
 import {
   BOOKS,
   RELATION_STYLES,
   characterMap,
-  getRelationsOfCharacter,
 } from "@/data";
+import { CharacterRecordSections } from "@/components/CharacterRecordSections";
 
 interface Props {
   character: Character | null;
-  bookFilter?: BookId | "all";
+  relations: ResolvedRelation[];
   onClose: () => void;
   onNavigate: (id: string) => void;
 }
@@ -27,13 +27,18 @@ const IMPORTANCE_LABEL = {
 
 export default function CharacterPanel({
   character,
-  bookFilter = "all",
+  relations: visibleRelations,
   onClose,
   onNavigate,
 }: Props) {
   const relations = useMemo(
-    () => (character ? getRelationsOfCharacter(character.id, bookFilter) : []),
-    [bookFilter, character],
+    () => character
+      ? visibleRelations.filter(
+          (relation) =>
+            relation.source === character.id || relation.target === character.id,
+        )
+      : [],
+    [character, visibleRelations],
   );
 
   if (!character) return null;
@@ -150,8 +155,10 @@ export default function CharacterPanel({
           </p>
         </section>
 
+        <CharacterRecordSections character={character} compact />
+
         {/* 因缘关系 */}
-        <section className="pb-6">
+        <section className="mt-6 pb-6">
           <div className="mb-3 flex items-center gap-2 text-xs tracking-[0.25em] text-muted-foreground">
             <Link2 size={13} />
             江湖因缘 · {relations.length}
@@ -173,12 +180,26 @@ export default function CharacterPanel({
                       style={{ backgroundColor: style.color }}
                     />
                     <span className="min-w-0 flex-1">
-                      <span className="text-[14px] font-medium text-foreground group-hover:text-primary">
-                        {other.name}
+                      <span className="flex items-center gap-2">
+                        <span className="text-[14px] font-medium text-foreground group-hover:text-primary">
+                          {other.name}
+                        </span>
+                        <span className="text-[11px] text-muted-foreground">
+                          {r.direction === "bidirectional"
+                            ? "↔"
+                            : r.source === character.id
+                              ? "→"
+                              : "←"}
+                        </span>
                       </span>
-                      {other.alias && (
-                        <span className="ml-2 hidden text-xs text-muted-foreground sm:inline">
-                          {other.alias.split("·")[0].trim()}
+                      {r.detail && (
+                        <span className="mt-0.5 block line-clamp-2 text-xs leading-5 text-muted-foreground">
+                          {r.detail}
+                        </span>
+                      )}
+                      {r.evidenceRefs && r.evidenceRefs.length > 0 && (
+                        <span className="mt-1 block text-[10px] text-primary/80">
+                          据 {r.evidenceRefs.join("、")}
                         </span>
                       )}
                     </span>

@@ -10,12 +10,12 @@
   "rawTextStoredInRepository": false,
   "unitName": "回",
   "unitsTotal": 40,
-  "unitsAudited": 0,
+  "unitsAudited": 40,
   "appendices": [
     "成吉思汗家族",
     "关于全真教"
   ],
   "inclusionRule": "在所选版本正文中进入场景、具有行动/对白或可被独立区分的人物。",
   "exclusionRule": "仅被引用而未进入场景的人物、不可区分人群及作者评论不计入出场分母。",
-  "generatedAt": "2026-07-17T17:16:33.590Z"
+  "generatedAt": "2026-07-18T13:00:38.266Z"
 }

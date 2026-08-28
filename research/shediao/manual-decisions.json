@@ -1,0 +1,6194 @@
+{
+  "chapters": {
+    "1": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhang-shiwu",
+        "guoxiaotian",
+        "liping",
+        "yangtiexin",
+        "baoxiruo",
+        "qu-lingfeng",
+        "shagu",
+        "qiuchuji",
+        "wang-daoqian",
+        "wanyanhonglie",
+        "duan-tiande",
+        "palace-guard-a-ch1",
+        "palace-guard-b-ch1",
+        "palace-guard-c-ch1",
+        "song-jin-pursuit-leader-ch1",
+        "song-jin-door-searcher-a-ch1",
+        "song-jin-door-searcher-b-ch1",
+        "song-jin-returned-arrow-victim-ch1",
+        "linan-warrant-officer-ch1",
+        "white-horse-officer-ch1",
+        "li-ping-guard-a-ch1",
+        "li-ping-guard-b-ch1",
+        "jin-wolf-mace-leader-ch1",
+        "jin-hidden-archer-ch1",
+        "bao-carrying-officer-ch1",
+        "bao-inspecting-officer-ch1",
+        "bao-reward-officer-ch1",
+        "horn-blower-ch1",
+        "rural-house-doctor-ch1",
+        "rural-house-owner-ch1",
+        "changan-inn-attendant-ch1",
+        "jiaxing-passerby-ch1"
+      ],
+      "mentionedOnlyIds": [
+        "guojing",
+        "yangkang",
+        "ye-laohan",
+        "ye-mama",
+        "ye-sanjie",
+        "ye-silang",
+        "ye-jin-officer",
+        "song-huizong",
+        "song-qinzong",
+        "song-gaozong-zhao-gou",
+        "cai-jing",
+        "zhu-mian",
+        "wang-fu",
+        "tong-guan",
+        "liang-shicheng",
+        "gao-qiu",
+        "li-bangyan",
+        "li-gang",
+        "guo-jing-sorcerer",
+        "han-shizhong",
+        "yue-fei",
+        "qin-hui",
+        "song-xiaozong",
+        "song-guangzong",
+        "han-tuozhou",
+        "linan-zhao-prefect-ch1",
+        "guo-sheng",
+        "yang-zaixing",
+        "yue-fan",
+        "sa-ba-bojin",
+        "yang-laolinggong",
+        "yang-liulang",
+        "jin-wuzhu",
+        "qin-ming",
+        "huang-dage-ch1",
+        "zhang-muer-ch1",
+        "qu-wife",
+        "bao-father",
+        "bao-mother"
+      ],
+      "collectiveIds": [
+        "niujiacun-villagers-ch1",
+        "song-jin-pursuit-party-ch1",
+        "linan-raid-soldiers-ch1",
+        "wanyan-black-clad-rescuers-ch1"
+      ],
+      "excludedCandidates": [
+        {
+          "surface": "金国皇帝",
+          "reason": "无法归一到唯一人物的泛称，不建立虚假身份节点。"
+        },
+        {
+          "surface": "官兵、村民、孩童等其余泛称",
+          "reason": "无法稳定区分的群体只保留组合实体；只有具备独立动作链的无名个体才展开。"
+        }
+      ],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch1-guo-yang-sworn-brothers",
+          "source": "guoxiaotian",
+          "target": "yangtiexin",
+          "category": "friendship",
+          "label": "结义兄弟",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第一回",
+            "note": "二人以异姓兄弟相称并共同生活于牛家村。"
+          }
+        },
+        {
+          "id": "ch1-guo-li-marriage",
+          "source": "guoxiaotian",
+          "target": "liping",
+          "category": "family",
+          "label": "夫妻",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第一回",
+            "note": "李萍以郭啸天妻子身份进入情节。"
+          }
+        },
+        {
+          "id": "ch1-yang-bao-marriage",
+          "source": "yangtiexin",
+          "target": "baoxiruo",
+          "category": "family",
+          "label": "夫妻",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第一回",
+            "note": "包惜弱以杨铁心妻子身份进入情节。"
+          }
+        },
+        {
+          "id": "ch1-qu-shagu-parent",
+          "source": "qu-lingfeng",
+          "target": "shagu",
+          "category": "family",
+          "label": "父女",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第一回",
+            "note": "酒店中年幼女孩明确为曲三之女，后文可归并为傻姑。"
+          }
+        },
+        {
+          "id": "ch1-li-bao-friendship",
+          "source": "liping",
+          "target": "baoxiruo",
+          "category": "friendship",
+          "label": "情同姊妹",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第一回",
+            "note": "两位孕妇日常相处亲密并互相照应。"
+          }
+        },
+        {
+          "id": "ch1-qiu-wang-conflict",
+          "source": "qiuchuji",
+          "target": "wang-daoqian",
+          "category": "conflict",
+          "label": "追杀并诛杀",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第一回",
+            "note": "丘处机追查王道乾通敌并将其诛杀。"
+          }
+        },
+        {
+          "id": "ch1-qiu-guo-encounter",
+          "source": "qiuchuji",
+          "target": "guoxiaotian",
+          "category": "encounter",
+          "label": "误会后结交",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第一回",
+            "note": "交手释疑后饮酒结交。"
+          }
+        },
+        {
+          "id": "ch1-qiu-yang-encounter",
+          "source": "qiuchuji",
+          "target": "yangtiexin",
+          "category": "encounter",
+          "label": "误会后结交",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第一回",
+            "note": "交手释疑后饮酒结交。"
+          }
+        },
+        {
+          "id": "ch1-duan-guo-conflict",
+          "source": "duan-tiande",
+          "target": "guoxiaotian",
+          "category": "conflict",
+          "label": "率兵抓捕",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第一回",
+            "note": "段天德率临安官兵围捕郭杨两家。"
+          }
+        },
+        {
+          "id": "ch1-duan-yang-conflict",
+          "source": "duan-tiande",
+          "target": "yangtiexin",
+          "category": "conflict",
+          "label": "率兵抓捕",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第一回",
+            "note": "段天德率临安官兵围捕郭杨两家。"
+          }
+        },
+        {
+          "id": "ch1-wanyan-bao-deception",
+          "source": "wanyanhonglie",
+          "target": "baoxiruo",
+          "category": "secret",
+          "label": "隐瞒身份与布局",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第一回",
+            "note": "完颜洪烈以颜烈身份接近包惜弱并隐瞒真实身份。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "本名轮：复核实名、历史人物、先祖与胎儿命名，区分实际出场和仅被提及。",
+        "称谓轮：将具有独立动作链的追兵、官员、士兵、医生、店伴等无名人物建立稳定身份。",
+        "组合轮：展开可区分个体，剩余村民、追兵、围捕官兵和黑衣人保留为组合实体。",
+        "别名轮：确认曲三归并曲灵风、颜烈归并完颜洪烈，郭京与郭靖分离消歧。",
+        "尾部轮：复核包惜弱获救、借宿农家和长安投店段落，补入医生、屋主、店伴和问路行人。",
+        "关系轮：记录结义、夫妻、父女、结交、围捕与隐瞒身份等关系，并附第一回依据。"
+      ],
+      "notes": "第一回五轮人工审计完成：32 位实际出场人物、39 位仅被提及人物、4 个组合实体；没有未决称谓。"
+    },
+    "2": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "wanyanhonglie",
+        "baoxiruo",
+        "qiuchuji",
+        "kezhene",
+        "zhucong",
+        "hanbaoju",
+        "nanxiren",
+        "zhangasheng",
+        "quanjinfa",
+        "hanxiaoying",
+        "duan-tiande",
+        "liping",
+        "kumu",
+        "jiaomu",
+        "gai-yuncong",
+        "jiang-wentong",
+        "jiaxing-inn-attendant-ch2",
+        "jiaxing-innkeeper-ch2",
+        "jiaxing-lead-constable-ch2",
+        "fahua-guest-monk-ch2"
+      ],
+      "mentionedOnlyIds": [
+        "wang-daoqian",
+        "guoxiaotian",
+        "yangtiexin",
+        "han-tuozhou",
+        "zhao-kuo"
+      ],
+      "collectiveIds": [
+        "jiaxing-constables-ch2",
+        "linan-barracks-soldiers-ch2",
+        "fahua-monks-ch2"
+      ],
+      "excludedCandidates": [
+        {
+          "surface": "樵夫、渔女、屠夫等称谓",
+          "reason": "本回分别是南希仁、韩小莹、张阿生的身份表面称谓，已归并，不另建人物。"
+        },
+        {
+          "surface": "其余衙役、军士和僧人",
+          "reason": "无法跨段稳定区分，保留为组合实体，不虚构个人编号。"
+        }
+      ],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch2-kumu-duan-family",
+          "source": "kumu",
+          "target": "duan-tiande",
+          "category": "family",
+          "label": "伯侄",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二回",
+            "note": "段天德逃入云栖寺投奔伯父枯木。"
+          }
+        },
+        {
+          "id": "ch2-kumu-jiaomu-lineage",
+          "source": "kumu",
+          "target": "jiaomu",
+          "category": "master",
+          "label": "师门长辈",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二回",
+            "note": "焦木依枯木传话并受其师门关系牵动。"
+          }
+        },
+        {
+          "id": "ch2-duan-li-captive",
+          "source": "duan-tiande",
+          "target": "liping",
+          "category": "conflict",
+          "label": "挟持",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二回",
+            "note": "段天德强迫李萍换装并带入法华寺。"
+          }
+        },
+        {
+          "id": "ch2-qiu-seven-freaks-contest",
+          "source": "qiuchuji",
+          "target": "kezhene",
+          "category": "conflict",
+          "label": "误会比斗",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二回",
+            "note": "丘处机与江南七怪因焦木和段天德之事约斗。"
+          }
+        },
+        {
+          "id": "ch2-jiaomu-ke-help",
+          "source": "jiaomu",
+          "target": "kezhene",
+          "category": "friendship",
+          "label": "请友相助",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二回",
+            "note": "焦木请柯镇恶等七人出面应对丘处机。"
+          }
+        },
+        {
+          "id": "ch2-wanyan-bao-control",
+          "source": "wanyanhonglie",
+          "target": "baoxiruo",
+          "category": "secret",
+          "label": "隐瞒真相并控制行程",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二回",
+            "note": "完颜洪烈显露王子身份后继续带包惜弱北上。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：复核客店、醉仙楼、军营、云栖寺和法华寺五段实名，新增盖运聪、姜文通。",
+        "称谓轮：将有对白或连续行动的店伴、掌柜、带头捕快和知客僧单列。",
+        "组合轮：其余嘉兴衙役、临安军士和法华寺僧人不可稳定区分，保留为组合实体。",
+        "别名轮：确认颜烈归并完颜洪烈，穷酸、樵夫、屠夫、渔女等分别归并江南七怪成员。",
+        "尾部轮：复核段天德挟持李萍、焦木死亡及段天德逃离寺院的结尾情节。",
+        "关系轮：补入伯侄、师门、挟持、误会比斗、请友相助和控制行程等关系证据。"
+      ],
+      "notes": "第二回五轮人工审计完成：20 位可区分实际出场人物、4 位仅被提及人物、3 个组合实体；没有未决称谓。"
+    },
+    "3": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "liping",
+        "duan-tiande",
+        "qiuchuji",
+        "kezhene",
+        "zhucong",
+        "hanbaoju",
+        "nanxiren",
+        "zhangasheng",
+        "quanjinfa",
+        "hanxiaoying",
+        "jiaomu",
+        "chengjisihan",
+        "tuolei",
+        "zhebie",
+        "wanyanhonglie",
+        "wanyan-hongxi",
+        "jochi",
+        "chagatai",
+        "ogedei",
+        "senggum",
+        "jamukha",
+        "muqali",
+        "boorchu",
+        "borokhula",
+        "chilaun",
+        "hudu-hu",
+        "jelme",
+        "qubilai-general",
+        "subutai",
+        "canal-boatman-ch3",
+        "yangzhou-innkeeper-ch3",
+        "mongol-interpreter-ch3",
+        "mongol-sentinel-ch3"
+      ],
+      "mentionedOnlyIds": [
+        "guoxiaotian",
+        "yangtiexin",
+        "baoxiruo",
+        "kumu",
+        "toghrul",
+        "wanyan-jing",
+        "yue-fei"
+      ],
+      "collectiveIds": [
+        "fahua-monks-ch2",
+        "mongol-children-ch3",
+        "mongol-neighbors-ch3",
+        "temujin-army-ch3",
+        "naiman-army-ch3",
+        "jin-envoy-army-ch3"
+      ],
+      "excludedCandidates": [
+        {
+          "surface": "其余船家、客店人和沿途行人",
+          "reason": "没有可持续区分的动作链，不建立虚假身份。"
+        },
+        {
+          "surface": "蒙古兵、乃蛮兵、金兵及降兵",
+          "reason": "除明确姓名、对白或独立行动者外，按军队组合记录。"
+        }
+      ],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch3-li-guo-parent",
+          "source": "liping",
+          "target": "guojing",
+          "category": "family",
+          "label": "母子",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三回",
+            "note": "李萍在北行途中生下郭靖，并在大漠独自抚养。"
+          }
+        },
+        {
+          "id": "ch3-guo-tolui-anda",
+          "source": "guojing",
+          "target": "tuolei",
+          "category": "sworn",
+          "label": "安答",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三回",
+            "note": "两个孩子在河边交换信物结为安答。"
+          }
+        },
+        {
+          "id": "ch3-guo-jebe-rescue",
+          "source": "guojing",
+          "target": "zhebie",
+          "category": "friendship",
+          "label": "救护并结缘",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三回",
+            "note": "郭靖为受追捕的哲别隐瞒去向并帮助脱险。"
+          }
+        },
+        {
+          "id": "ch3-temujin-jebe-service",
+          "source": "chengjisihan",
+          "target": "zhebie",
+          "category": "allegiance",
+          "label": "收为部将",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三回",
+            "note": "铁木真认可哲别的勇武与坦诚并收归帐下。"
+          }
+        },
+        {
+          "id": "ch3-temujin-tolui-parent",
+          "source": "chengjisihan",
+          "target": "tuolei",
+          "category": "family",
+          "label": "父子",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三回",
+            "note": "拖雷以铁木真幼子身份进入情节。"
+          }
+        },
+        {
+          "id": "ch3-wanyan-brothers",
+          "source": "wanyan-hongxi",
+          "target": "wanyanhonglie",
+          "category": "family",
+          "label": "兄弟",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三回",
+            "note": "完颜洪熙与完颜洪烈作为三王子、六王子共同出使。"
+          }
+        },
+        {
+          "id": "ch3-temujin-jamukha-anda",
+          "source": "chengjisihan",
+          "target": "jamukha",
+          "category": "sworn",
+          "label": "安答",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三回",
+            "note": "二人以义弟、安答身份会合并协同作战。"
+          }
+        },
+        {
+          "id": "ch3-duan-li-captive-continued",
+          "source": "duan-tiande",
+          "target": "liping",
+          "category": "conflict",
+          "label": "继续挟持",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三回",
+            "note": "段天德强迫船夫北行并一路控制李萍。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：复核法华寺余波、李萍北行、郭靖童年与蒙古战事四段实名，新增并消歧多名蒙古将领。",
+        "称谓轮：单列运河船夫、扬州掌柜、传译和哨兵；其余临时角色不强行编号。",
+        "组合轮：寺僧、蒙古儿童与邻人、蒙古军、乃蛮军和金国使团军分别保留为组合实体。",
+        "别名轮：确认铁木真归并成吉思汗；朮赤沿用指定版本写法；博尔朮与博尔忽拆为两个身份。",
+        "尾部轮：复核乃蛮战斗结算、俘虏分配和新军来袭的章节结尾。",
+        "关系轮：记录母子、安答、救护、收归帐下、父子、兄弟与持续挟持。"
+      ],
+      "notes": "第三回五轮人工审计完成：34 位可区分实际出场人物、7 位仅被提及人物、6 个组合实体；蒙古人名已按指定版本消歧。"
+    },
+    "4": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "tuolei",
+        "chengjisihan",
+        "wanyanhonglie",
+        "wanyan-hongxi",
+        "toghrul",
+        "jamukha",
+        "senggum",
+        "dushi",
+        "zhebie",
+        "muqali",
+        "boorchu",
+        "borokhula",
+        "chilaun",
+        "kezhene",
+        "zhucong",
+        "hanbaoju",
+        "nanxiren",
+        "zhangasheng",
+        "quanjinfa",
+        "hanxiaoying",
+        "meichaofeng",
+        "chenxuanfeng"
+      ],
+      "mentionedOnlyIds": [
+        "yangkang",
+        "qiuchuji",
+        "liping",
+        "yangtiexin",
+        "baoxiruo",
+        "duan-tiande",
+        "ke-bixie"
+      ],
+      "collectiveIds": [
+        "toghrul-retinue-ch4",
+        "toghrul-female-slaves-ch4",
+        "leopard-handlers-ch4",
+        "mongol-children-ch4"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对王罕会盟、蒙古四杰、江南七怪与黑风双煞场景实名。",
+        "称谓轮：王罕亲兵、女奴、豹夫和群童均无稳定个人称谓，按场景组合保留。",
+        "组合轮：蒙古四杰、江南七怪逐一展开；随从、女奴、豹夫、群童不虚构个人。",
+        "别名轮：杨康只作为短剑刻名被提及；铜尸、铁尸归并陈玄风、梅超风；博尔朮与博尔忽分离。",
+        "尾部轮：复核张阿生死亡、安葬及梅超风逃离的结尾。"
+      ],
+      "notes": "第4回五轮审计完成；具名组合均展开，四类不可区分人群保留组合。"
+    },
+    "5": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "tuolei",
+        "huazheng",
+        "chengjisihan",
+        "toghrul",
+        "jamukha",
+        "senggum",
+        "dushi",
+        "wanyanhonglie",
+        "wanyan-hongxi",
+        "muqali",
+        "borokhula",
+        "kezhene",
+        "zhucong",
+        "hanbaoju",
+        "nanxiren",
+        "quanjinfa",
+        "hanxiaoying",
+        "mayu",
+        "yin-zhiping",
+        "dushi-leopard-handler-ch5",
+        "reporting-leopard-handler-ch5",
+        "mongol-tenman-ch5",
+        "old-herdsman-ch5"
+      ],
+      "mentionedOnlyIds": [
+        "qiuchuji",
+        "zhangasheng",
+        "meichaofeng",
+        "chenxuanfeng"
+      ],
+      "collectiveIds": [
+        "mongol-herders-ch5",
+        "mongol-soldiers-ch5"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对豹群事件、射雕、尹志平试探、马钰传功和驯服小红马各段实名。",
+        "称谓轮：两名豹夫按不同选择拆分；传令十夫长和讲解小红马的老牧人单列。",
+        "组合轮：其余牧人和蒙古军士不可稳定区分，按组合记录。",
+        "别名轮：三髻道人归并马钰，小道士归并尹志平；已死铜尸仍为尸体入场记录。",
+        "尾部轮：复核驯服小红马和牧人被踢倒的结尾。"
+      ],
+      "notes": "第5回五轮审计完成；新增四名可区分无名人物和两类组合。"
+    },
+    "6": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "liping",
+        "tuolei",
+        "huazheng",
+        "chengjisihan",
+        "zhebie",
+        "toghrul",
+        "jamukha",
+        "senggum",
+        "wanyanhonglie",
+        "wanyan-hongxi",
+        "jochi",
+        "chagatai",
+        "ogedei",
+        "muqali",
+        "boorchu",
+        "borokhula",
+        "chilaun",
+        "mayu",
+        "kezhene",
+        "zhucong",
+        "hanbaoju",
+        "nanxiren",
+        "quanjinfa",
+        "hanxiaoying",
+        "meichaofeng",
+        "shen-qinggang",
+        "wu-qinglie",
+        "ma-qingxiong",
+        "qian-qingjian"
+      ],
+      "mentionedOnlyIds": [
+        "yangkang",
+        "qiuchuji",
+        "yin-zhiping",
+        "chenxuanfeng",
+        "sha-tongtian"
+      ],
+      "collectiveIds": [
+        "senggum-pursuit-army-ch6",
+        "temujin-retinue-ch6",
+        "yellow-river-four-ghosts-group-ch6"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对崖顶试探、梅超风误认、王罕背盟、黄河四鬼围攻和郭靖南行实名。",
+        "称谓轮：追兵、亲兵和传令人均随军行动且无法稳定区分，保留为军队组合。",
+        "组合轮：黄河四鬼四人逐一展开；桑昆追兵与铁木真亲随分别保留组合。",
+        "别名轮：黄河四鬼四人及绰号逐一展开；假扮尹志平不计作尹志平本人出场。",
+        "尾部轮：复核郭靖拜别母亲、拖雷与华筝送行的结尾。"
+      ],
+      "notes": "第6回五轮审计完成；黄河四鬼展开，军队角色按组合记录。"
+    },
+    "7": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "yangtiexin",
+        "munianci",
+        "wangchuyi",
+        "kezhene",
+        "zhucong",
+        "hanbaoju",
+        "nanxiren",
+        "quanjinfa",
+        "hanxiaoying",
+        "wanyanhonglie",
+        "baoxiruo",
+        "liang-ziwong",
+        "sha-tongtian",
+        "peng-lianhu",
+        "lingzhi-shangren",
+        "hou-tonghai",
+        "shen-qinggang",
+        "wu-qinglie",
+        "ma-qingxiong",
+        "qian-qingjian"
+      ],
+      "mentionedOnlyIds": [
+        "ouyangke",
+        "meichaofeng",
+        "chengjisihan",
+        "tuolei",
+        "huazheng",
+        "dushi"
+      ],
+      "collectiveIds": [
+        "ouyang-white-clad-women-ch7",
+        "zhangjiakou-inn-staff-ch7",
+        "martial-contest-crowd-ch7",
+        "zhao-palace-retinue-ch7"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对张家口饭店、黄蓉化装、黄河四鬼、比武招亲和王处一现身各段实名。",
+        "称谓轮：白衣女子、店家、围观者和王府随从均无可持续个人身份，按场景组合记录。",
+        "组合轮：江南六怪和黄河四鬼按成员展开；四类不可区分人群保留组合。",
+        "别名轮：小叫化归并黄蓉，穆易归并杨铁心，小王爷与完颜康归并杨康，各绰号归并本人。",
+        "尾部轮：复核王处一救出郭靖并离开人群的结尾。"
+      ],
+      "notes": "第7回五轮审计完成；四类场景人群保留组合。"
+    },
+    "8": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "wangchuyi",
+        "wanyanhonglie",
+        "liang-ziwong",
+        "sha-tongtian",
+        "peng-lianhu",
+        "lingzhi-shangren",
+        "hou-tonghai",
+        "qian-qingjian",
+        "tang-zude",
+        "zhangjiakou-inn-attendant-ch8",
+        "letter-delivery-loafer-ch8"
+      ],
+      "mentionedOnlyIds": [
+        "munianci",
+        "qiuchuji",
+        "mayu",
+        "yin-zhiping",
+        "ouyangke",
+        "yangtiexin",
+        "meichaofeng"
+      ],
+      "collectiveIds": [
+        "zhao-palace-servants-ch8",
+        "medicine-shop-staff-ch8"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对王处一试探、赵王府宴席与郭黄取药计划实名，补入亲兵队长汤祖德。",
+        "称谓轮：客店店伴和送信闲汉具有独立行动，分别单列。",
+        "组合轮：王府仆役和多家药铺人员不可稳定区分，按组合记录。",
+        "别名轮：全真称谓及赵王府高手绰号归并本人。",
+        "尾部轮：复核郭黄决定进入赵王府取药的结尾。"
+      ],
+      "notes": "第8回五轮审计完成；补入汤祖德及两名可区分无名人物。"
+    },
+    "9": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "yangtiexin",
+        "munianci",
+        "baoxiruo",
+        "wanyanhonglie",
+        "ouyangke",
+        "meichaofeng",
+        "liang-ziwong",
+        "sha-tongtian",
+        "peng-lianhu",
+        "lingzhi-shangren",
+        "hou-tonghai",
+        "jian-steward",
+        "tang-zude",
+        "food-servant-a-ch9",
+        "food-servant-b-ch9"
+      ],
+      "mentionedOnlyIds": [
+        "guoxiaotian",
+        "chengjisihan",
+        "qu-lingfeng",
+        "duan-tiande",
+        "yue-fei",
+        "qin-hui",
+        "song-xiaozong",
+        "zhang-muer-ch1"
+      ],
+      "collectiveIds": [
+        "zhao-palace-guards-ch9",
+        "ouyang-retinue-ch9"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对潜入王府、药房、梅超风出场、杨铁心与包惜弱重逢以及杨康身世揭示。",
+        "称谓轮：两名送饭仆役有连续对话与不同物件，分别单列；亲兵队长由后文归并汤祖德。",
+        "组合轮：其余王府卫士与白驼山随从按组合记录。",
+        "别名轮：穆易归并杨铁心，王妃归并包惜弱，小王爷/完颜康归并杨康。",
+        "尾部轮：复核包惜弱揭示杨康身世并带出杨铁心的结尾。"
+      ],
+      "notes": "第9回五轮审计完成；两名送饭仆役单列，亲兵队长归并汤祖德。"
+    },
+    "10": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "yangtiexin",
+        "munianci",
+        "baoxiruo",
+        "wanyanhonglie",
+        "ouyangke",
+        "meichaofeng",
+        "liang-ziwong",
+        "sha-tongtian",
+        "peng-lianhu",
+        "lingzhi-shangren",
+        "hou-tonghai"
+      ],
+      "mentionedOnlyIds": [
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "wangchongyang",
+        "qiuchuji",
+        "mayu",
+        "wangchuyi",
+        "kezhene",
+        "zhucong",
+        "chenxuanfeng",
+        "guoxiaotian",
+        "lumaofeng",
+        "qu-lingfeng",
+        "wu-mianfeng",
+        "feng-mofeng",
+        "ke-bixie",
+        "yue-fei",
+        "qin-hui"
+      ],
+      "collectiveIds": [
+        "zhao-palace-soldiers-ch10",
+        "ouyang-white-clad-women-ch10",
+        "lu-chengfeng-allies-memory-ch10"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对杨包结局、王府混战、梅超风与欧阳克交锋以及梅超风自述中的实名。",
+        "称谓轮：王府亲兵、白驼山众姬和回忆中的陆乘风同盟无稳定个人身份，按组合保留。",
+        "组合轮：白驼山二十余名女子与赵王府兵士不虚构编号；桃花岛具名弟子逐一归并。",
+        "别名轮：五绝称谓、桃花岛弟子绰号及赵王府众高手称谓归并；回忆人物保留为仅被提及。",
+        "尾部轮：复核梅超风擒住侯通海的章节结尾及正文注释边界。"
+      ],
+      "notes": "第10回五轮审计完成；三类不可区分群体保留组合，回忆人物与当前出场分离。"
+    },
+    "11": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "munianci",
+        "qiuchuji",
+        "mayu",
+        "wangchuyi",
+        "kezhene",
+        "zhucong",
+        "hanbaoju",
+        "nanxiren",
+        "quanjinfa",
+        "hanxiaoying",
+        "wanyanhonglie",
+        "ouyangke",
+        "meichaofeng",
+        "yangtiexin",
+        "baoxiruo",
+        "liang-ziwong",
+        "sha-tongtian",
+        "peng-lianhu",
+        "hou-tonghai",
+        "tang-zude",
+        "zhao-spear-soldier-ch11"
+      ],
+      "mentionedOnlyIds": [
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "wangchongyang",
+        "zhangasheng",
+        "chenxuanfeng",
+        "guoxiaotian",
+        "chengjisihan",
+        "tuolei",
+        "huazheng",
+        "yue-fei"
+      ],
+      "collectiveIds": [
+        "zhao-pursuit-soldiers-ch11"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch11-yang-bao-reunion",
+          "source": "yangtiexin",
+          "target": "baoxiruo",
+          "category": "family",
+          "label": "夫妻重逢",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十一回",
+            "note": "杨铁心救出包惜弱，夫妻相认后同逃王府。"
+          }
+        },
+        {
+          "id": "ch11-yang-mu-foster",
+          "source": "yangtiexin",
+          "target": "munianci",
+          "category": "family",
+          "label": "义父女",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十一回",
+            "note": "杨铁心当面向包惜弱说明穆念慈是义女。"
+          }
+        },
+        {
+          "id": "ch11-qiu-concedes",
+          "source": "qiuchuji",
+          "target": "kezhene",
+          "category": "friendship",
+          "label": "服输释嫌",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十一回",
+            "note": "丘处机认可江南七怪教导郭靖之功，中止十八年之约的争胜。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第十一回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第十一回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "12": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "munianci",
+        "hongqigong",
+        "liang-ziwong",
+        "jiangmiao-inn-attendant-ch12"
+      ],
+      "mentionedOnlyIds": [
+        "yangkang",
+        "huangyaoshi",
+        "ouyangfeng",
+        "yideng",
+        "wangchongyang",
+        "zhoubotong",
+        "qiuchuji",
+        "mayu",
+        "nanxiren",
+        "ouyangke",
+        "meichaofeng",
+        "chenxuanfeng",
+        "yangtiexin",
+        "baoxiruo",
+        "sha-tongtian",
+        "peng-lianhu",
+        "lingzhi-shangren"
+      ],
+      "collectiveIds": [
+        "liang-disciples-ch12"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch12-hong-guo-master",
+          "source": "hongqigong",
+          "target": "guojing",
+          "category": "master",
+          "label": "授掌结缘",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十二回",
+            "note": "洪七公以美食为缘，分次教郭靖降龙十八掌前十五掌。"
+          }
+        },
+        {
+          "id": "ch12-hong-huang-master",
+          "source": "hongqigong",
+          "target": "huangrong",
+          "category": "master",
+          "label": "指点武功",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十二回",
+            "note": "洪七公指点黄蓉逸荡游龙等武功。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第十二回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第十二回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "13": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "wanyanhonglie",
+        "duan-tiande",
+        "lumaofeng",
+        "lu-guanying",
+        "qiu-qianzhang",
+        "zhang-zhaizhu",
+        "guiyun-lead-boatman-ch13"
+      ],
+      "mentionedOnlyIds": [
+        "munianci",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "wangchongyang",
+        "zhoubotong",
+        "qiuchuji",
+        "ouyangke",
+        "meichaofeng",
+        "chenxuanfeng",
+        "qiuqianren",
+        "huazheng",
+        "sha-tongtian",
+        "kumu",
+        "diancang-yuyin",
+        "yue-fei",
+        "ma-qingxiong"
+      ],
+      "collectiveIds": [
+        "yellow-river-four-ghosts-group-ch6",
+        "guiyun-boatmen-ch13",
+        "guiyun-servants-ch13"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch13-lu-father-son",
+          "source": "lumaofeng",
+          "target": "lu-guanying",
+          "category": "family",
+          "label": "父子",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十三回",
+            "note": "陆乘风是归云庄庄主，陆冠英为其子并掌管太湖群雄。"
+          }
+        },
+        {
+          "id": "ch13-lu-captures-yang",
+          "source": "lu-guanying",
+          "target": "yangkang",
+          "category": "conflict",
+          "label": "擒拿押运",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十三回",
+            "note": "陆冠英所属太湖群雄擒住完颜康并押入归云庄。"
+          }
+        },
+        {
+          "id": "ch13-qiu-imposture",
+          "source": "qiu-qianzhang",
+          "target": "lumaofeng",
+          "category": "secret",
+          "label": "伪冒裘千仞欺骗",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十三回",
+            "note": "裘千丈以双胞弟弟裘千仞的名号进庄炫技并诱说降金。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第十三回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。",
+        "伪冒消歧：本回以‘裘千仞’身份进庄者依后文身份归并为裘千丈；真裘千仞只在言谈中被提及。"
+      ],
+      "notes": "第十三回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "14": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "huangyaoshi",
+        "kezhene",
+        "zhucong",
+        "hanbaoju",
+        "nanxiren",
+        "quanjinfa",
+        "hanxiaoying",
+        "wanyanhonglie",
+        "meichaofeng",
+        "qiu-qianzhang",
+        "lumaofeng",
+        "lu-guanying",
+        "duan-tiande",
+        "zhang-zhaizhu"
+      ],
+      "mentionedOnlyIds": [
+        "hongqigong",
+        "wangchongyang",
+        "zhoubotong",
+        "qiuchuji",
+        "mayu",
+        "wangchuyi",
+        "chenxuanfeng",
+        "qiuqianren",
+        "liang-ziwong",
+        "peng-lianhu",
+        "kumu"
+      ],
+      "collectiveIds": [
+        "guiyun-guests-servants-ch14"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch14-huang-lu-master",
+          "source": "huangyaoshi",
+          "target": "lumaofeng",
+          "category": "master",
+          "label": "师徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十四回",
+            "note": "陆乘风当面称黄药师为师，并获准重归桃花岛门下。"
+          }
+        },
+        {
+          "id": "ch14-huang-mei-master",
+          "source": "huangyaoshi",
+          "target": "meichaofeng",
+          "category": "master",
+          "label": "师徒问责",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十四回",
+            "note": "黄药师对梅超风盗经、连累同门之事当面问责。"
+          }
+        },
+        {
+          "id": "ch14-huang-guo-conflict",
+          "source": "huangyaoshi",
+          "target": "guojing",
+          "category": "conflict",
+          "label": "因杀徒问罪",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十四回",
+            "note": "黄药师得知陈玄风死于郭靖之手，出手试招并要其抵命。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第十四回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。",
+        "伪冒消歧：仍将在庄中表演铁掌、借屎遁走者归为裘千丈，不误计为真裘千仞。"
+      ],
+      "notes": "第十四回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "15": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "hongqigong",
+        "kezhene",
+        "zhucong",
+        "hanbaoju",
+        "nanxiren",
+        "quanjinfa",
+        "hanxiaoying",
+        "ouyangke",
+        "lumaofeng",
+        "lu-guanying",
+        "cheng-yaojia",
+        "duan-tiande",
+        "li-sheng",
+        "yu-zhaoxing"
+      ],
+      "mentionedOnlyIds": [
+        "huangyaoshi",
+        "ouyangfeng",
+        "yideng",
+        "wangchongyang",
+        "wanyanhonglie",
+        "meichaofeng",
+        "guoxiaotian",
+        "yangtiexin",
+        "sun-buer",
+        "liang-ziwong",
+        "sha-tongtian",
+        "peng-lianhu",
+        "kumu",
+        "hou-tonghai"
+      ],
+      "collectiveIds": [
+        "ouyang-women-ch15",
+        "beggar-disciples-ch15",
+        "guiyun-household-ch15"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch15-duan-confesses",
+          "source": "duan-tiande",
+          "target": "guojing",
+          "category": "conflict",
+          "label": "仇人招供",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十五回",
+            "note": "段天德在郭啸天灵位前交代当年围捕与完颜洪烈的布局。"
+          }
+        },
+        {
+          "id": "ch15-yang-kills-duan",
+          "source": "yangkang",
+          "target": "duan-tiande",
+          "category": "conflict",
+          "label": "杀人灭口",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十五回",
+            "note": "杨康为隐瞒身世真相忽施铁枪杀死段天德。"
+          }
+        },
+        {
+          "id": "ch15-hong-accepts-guo",
+          "source": "hongqigong",
+          "target": "guojing",
+          "category": "master",
+          "label": "正式收徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十五回",
+            "note": "洪七公在破庙中公开承认郭靖为大弟子。"
+          }
+        },
+        {
+          "id": "ch15-hong-accepts-huang",
+          "source": "hongqigong",
+          "target": "huangrong",
+          "category": "master",
+          "label": "正式收徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十五回",
+            "note": "洪七公在破庙中收黄蓉为关门弟子。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第十五回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第十五回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "16": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "munianci",
+        "huangyaoshi",
+        "hongqigong",
+        "zhoubotong",
+        "ouyangke",
+        "chengjisihan",
+        "tuolei",
+        "huazheng",
+        "borokhula",
+        "li-sheng",
+        "yu-zhaoxing",
+        "peach-island-boatman-ch16"
+      ],
+      "mentionedOnlyIds": [
+        "ouyangfeng",
+        "yideng",
+        "wangchongyang",
+        "qiuchuji",
+        "mayu",
+        "wangchuyi",
+        "kezhene",
+        "zhucong",
+        "wanyanhonglie",
+        "meichaofeng",
+        "chenxuanfeng",
+        "qiuqianren",
+        "yangtiexin",
+        "zhebie",
+        "lumaofeng",
+        "lu-guanying",
+        "yue-fei",
+        "shen-qinggang",
+        "wu-qinglie",
+        "ma-qingxiong",
+        "qian-qingjian",
+        "huang-shang"
+      ],
+      "collectiveIds": [
+        "yellow-river-four-ghosts-group-ch6",
+        "mongol-envoy-pursuers-ch16",
+        "ouyang-retinue-ch16"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch16-tolui-guo-reunion",
+          "source": "tuolei",
+          "target": "guojing",
+          "category": "sworn",
+          "label": "安答重逢",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十六回",
+            "note": "拖雷以蒙古使者身份南下，与郭靖重逢并交付家书。"
+          }
+        },
+        {
+          "id": "ch16-yang-mu-abandons",
+          "source": "yangkang",
+          "target": "munianci",
+          "category": "betrayal",
+          "label": "欺骗抛弃",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十六回",
+            "note": "杨康为保金国小王爷身份否认父仇和婚约，离弃穆念慈。"
+          }
+        },
+        {
+          "id": "ch16-zhou-guo-sworn",
+          "source": "zhoubotong",
+          "target": "guojing",
+          "category": "sworn",
+          "label": "结义兄弟",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十六回",
+            "note": "周伯通与郭靖在山洞中磕头结为兄弟。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第十六回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第十六回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "17": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangyaoshi",
+        "zhoubotong"
+      ],
+      "mentionedOnlyIds": [
+        "huangrong",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "wangchongyang",
+        "qiuchuji",
+        "mayu",
+        "nanxiren",
+        "hanxiaoying",
+        "wanyanhonglie",
+        "meichaofeng",
+        "chenxuanfeng",
+        "qiuqianren",
+        "chengjisihan",
+        "tuolei",
+        "liang-ziwong",
+        "fengheng",
+        "huang-shang"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [
+        {
+          "surface": "双雕",
+          "reason": "为动物伙伴，不进入人物身份账本。"
+        }
+      ],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch17-zhou-teaches-guo",
+          "source": "zhoubotong",
+          "target": "guojing",
+          "category": "master",
+          "label": "教授双手互搏与空明拳",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十七回",
+            "note": "周伯通以游戏为名教郭靖双手互搏和七十二路空明拳。"
+          }
+        },
+        {
+          "id": "ch17-zhou-secret-manual",
+          "source": "zhoubotong",
+          "target": "guojing",
+          "category": "secret",
+          "label": "瞒授九阴真经",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十七回",
+            "note": "周伯通瞒着郭靖身份说明，诱他背熟九阴真经。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第十七回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第十七回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "18": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "zhoubotong",
+        "ouyangke",
+        "peach-mute-guide-ch18"
+      ],
+      "mentionedOnlyIds": [
+        "yangkang",
+        "munianci",
+        "yideng",
+        "wangchongyang",
+        "wanyanhonglie",
+        "meichaofeng",
+        "chenxuanfeng",
+        "tuolei",
+        "zhebie",
+        "qu-lingfeng",
+        "liang-ziwong",
+        "sha-tongtian",
+        "peng-lianhu",
+        "fengheng",
+        "borokhula"
+      ],
+      "collectiveIds": [
+        "western-snake-handlers-ch18"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch18-ouyang-proposes",
+          "source": "ouyangfeng",
+          "target": "huangyaoshi",
+          "category": "alliance",
+          "label": "为侄求亲",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十八回",
+            "note": "欧阳锋携侄子登岛，向黄药师正式为欧阳克求娶黄蓉。"
+          }
+        },
+        {
+          "id": "ch18-huang-three-tests",
+          "source": "huangyaoshi",
+          "target": "guojing",
+          "category": "encounter",
+          "label": "择婿三试",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十八回",
+            "note": "黄药师以武功、音律和背经三道试题比较郭靖与欧阳克。"
+          }
+        },
+        {
+          "id": "ch18-huang-betroths",
+          "source": "huangyaoshi",
+          "target": "guojing",
+          "category": "family",
+          "label": "许婚",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十八回",
+            "note": "郭靖通过三试后，黄药师当众将黄蓉许配给他。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第十八回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第十八回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "19": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "ouyangke",
+        "huang-ship-lead-sailor-ch19"
+      ],
+      "mentionedOnlyIds": [
+        "yideng",
+        "wangchongyang",
+        "zhoubotong",
+        "wanyanhonglie",
+        "meichaofeng",
+        "chenxuanfeng",
+        "fengheng"
+      ],
+      "collectiveIds": [
+        "huang-ship-sailors-ch19",
+        "ouyang-ship-retinue-ch19"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch19-ouyang-coerces-guo",
+          "source": "ouyangfeng",
+          "target": "guojing",
+          "category": "conflict",
+          "label": "逼问真经",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十九回",
+            "note": "欧阳锋在船上搜身并追问九阴真经下落。"
+          }
+        },
+        {
+          "id": "ch19-huang-guo-shark-test",
+          "source": "huangyaoshi",
+          "target": "guojing",
+          "category": "encounter",
+          "label": "群鲨中试胆",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十九回",
+            "note": "黄药师以群鲨逼郭靖显示胆识与武功，后与洪七公同时救援。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第十九回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第十九回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "20": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "ouyangfeng",
+        "hongqigong",
+        "zhoubotong",
+        "ouyangke",
+        "ouyang-message-maid-ch20"
+      ],
+      "mentionedOnlyIds": [
+        "huangyaoshi",
+        "wangchongyang",
+        "mayu",
+        "wangchuyi",
+        "sha-tongtian"
+      ],
+      "collectiveIds": [
+        "ouyang-white-maids-ch20",
+        "ouyang-sailors-ch20",
+        "huang-rescue-boatmen-ch20"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch20-guo-false-manual",
+          "source": "guojing",
+          "target": "ouyangfeng",
+          "category": "secret",
+          "label": "默写假经",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十回",
+            "note": "郭靖按周伯通之计故意颠倒改写经文，交给欧阳锋。"
+          }
+        },
+        {
+          "id": "ch20-ouyang-attacks-hong",
+          "source": "ouyangfeng",
+          "target": "hongqigong",
+          "category": "conflict",
+          "label": "船上突袭",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十回",
+            "note": "欧阳锋为夺真经在火船上与洪七公激战。"
+          }
+        },
+        {
+          "id": "ch20-huang-rescues",
+          "source": "huangrong",
+          "target": "guojing",
+          "category": "friendship",
+          "label": "驾舟搜救",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十回",
+            "note": "黄蓉循双雕踪迹驾轻舟赶来，救起海上的郭靖等人。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第二十回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第二十回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "21": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "ouyangfeng",
+        "hongqigong",
+        "zhoubotong",
+        "ouyangke"
+      ],
+      "mentionedOnlyIds": [
+        "yangkang",
+        "munianci",
+        "huangyaoshi",
+        "wangchongyang",
+        "qiuchuji",
+        "wanyanhonglie",
+        "li-sheng"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch21-ouyang-injures-hong",
+          "source": "ouyangfeng",
+          "target": "hongqigong",
+          "category": "conflict",
+          "label": "蛤蟆功重伤",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十一回",
+            "note": "欧阳锋在沉船前以蛤蟆功和蛇毒重伤洪七公。"
+          }
+        },
+        {
+          "id": "ch21-huang-traps-ouyangke",
+          "source": "huangrong",
+          "target": "ouyangke",
+          "category": "conflict",
+          "label": "巨岩压困",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十一回",
+            "note": "黄蓉在荒岛设下绳索机关，使巨岩压住欧阳克双腿。"
+          }
+        },
+        {
+          "id": "ch21-guo-helps-rescue-ouyangke",
+          "source": "guojing",
+          "target": "ouyangke",
+          "category": "encounter",
+          "label": "协力救出",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十一回",
+            "note": "郭靖虽与欧阳叔侄为敌，仍与欧阳锋协力借浮力救出欧阳克。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第二十一回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第二十一回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "22": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "zhoubotong",
+        "wanyanhonglie",
+        "ouyangke",
+        "liang-ziwong",
+        "sha-tongtian",
+        "peng-lianhu",
+        "lingzhi-shangren",
+        "hou-tonghai"
+      ],
+      "mentionedOnlyIds": [
+        "munianci",
+        "yideng",
+        "wangchongyang",
+        "qiuchuji",
+        "wangchuyi",
+        "chengjisihan",
+        "lumaofeng",
+        "yue-fei"
+      ],
+      "collectiveIds": [
+        "jin-retinue-ch22"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch22-zhou-shark-rescue",
+          "source": "zhoubotong",
+          "target": "guojing",
+          "category": "friendship",
+          "label": "骑鲨救援",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十二回",
+            "note": "周伯通在海中驯鲨返回，帮郭靖等人脱离荒岛。"
+          }
+        },
+        {
+          "id": "ch22-wanyan-hires-ouyang",
+          "source": "wanyanhonglie",
+          "target": "ouyangfeng",
+          "category": "alliance",
+          "label": "延聘为援",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十二回",
+            "note": "完颜洪烈以上宾之礼款待欧阳锋，请其助取武穆遗书。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第二十二回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第二十二回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "23": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "huangyaoshi",
+        "hongqigong",
+        "zhoubotong",
+        "wanyanhonglie",
+        "shagu",
+        "liang-ziwong",
+        "sha-tongtian",
+        "peng-lianhu",
+        "lingzhi-shangren",
+        "hou-tonghai",
+        "palace-flattering-scholar-ch23",
+        "niujiacun-melon-seller-ch23",
+        "huang-boatman-ch23",
+        "shi-yanming"
+      ],
+      "mentionedOnlyIds": [
+        "ouyangfeng",
+        "meichaofeng",
+        "lumaofeng",
+        "qu-lingfeng",
+        "han-shizhong",
+        "yue-fei",
+        "qin-hui"
+      ],
+      "collectiveIds": [
+        "palace-guards-servants-ch23"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch23-guo-blocks-wanyan",
+          "source": "guojing",
+          "target": "wanyanhonglie",
+          "category": "conflict",
+          "label": "阻止盗书",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十三回",
+            "note": "郭靖、黄蓉为阻止完颜洪烈盗取武穆遗书追入禁宫。"
+          }
+        },
+        {
+          "id": "ch23-shagu-huang-lineage",
+          "source": "qu-lingfeng",
+          "target": "shagu",
+          "category": "family",
+          "label": "父女身世确认",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十三回",
+            "note": "黄蓉从铁八卦与骸骨确认傻姑是曲灵风之女。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第二十三回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第二十三回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "24": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "ouyangfeng",
+        "wanyanhonglie",
+        "ouyangke",
+        "shagu",
+        "lu-guanying",
+        "cheng-yaojia",
+        "yin-zhiping",
+        "liang-ziwong",
+        "sha-tongtian",
+        "peng-lianhu",
+        "lingzhi-shangren",
+        "hou-tonghai"
+      ],
+      "mentionedOnlyIds": [
+        "huangyaoshi",
+        "hongqigong",
+        "zhoubotong",
+        "qiuchuji",
+        "wangchuyi",
+        "zhucong",
+        "meichaofeng",
+        "baoxiruo",
+        "chengjisihan",
+        "lumaofeng",
+        "sun-buer",
+        "li-sheng",
+        "song-huizong",
+        "yue-fei"
+      ],
+      "collectiveIds": [
+        "niujiacun-villagers-ch24"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch24-guo-huang-healing",
+          "source": "huangrong",
+          "target": "guojing",
+          "category": "friendship",
+          "label": "密室疗伤",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十四回",
+            "note": "黄蓉与郭靖掌心相抵，连续七日依九阴真经疗伤章调息。"
+          }
+        },
+        {
+          "id": "ch24-lu-cheng-meet",
+          "source": "lu-guanying",
+          "target": "cheng-yaojia",
+          "category": "romance",
+          "label": "初遇倾心",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十四回",
+            "note": "陆冠英与程瑶迦在牛家村荒店初遇，彼此留意。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第二十四回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第二十四回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "25": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "munianci",
+        "huangyaoshi",
+        "ouyangfeng",
+        "zhoubotong",
+        "qiuchuji",
+        "mayu",
+        "wangchuyi",
+        "tan-chuduan",
+        "liu-chuxuan",
+        "haodatong",
+        "sun-buer",
+        "kezhene",
+        "zhucong",
+        "hanbaoju",
+        "nanxiren",
+        "quanjinfa",
+        "hanxiaoying",
+        "meichaofeng",
+        "shagu",
+        "lu-guanying",
+        "cheng-yaojia",
+        "yin-zhiping",
+        "fat-beggar-messenger-ch25",
+        "thin-beggar-messenger-ch25"
+      ],
+      "mentionedOnlyIds": [
+        "hongqigong",
+        "wangchongyang",
+        "wanyanhonglie",
+        "ouyangke",
+        "chenxuanfeng",
+        "qiuqianren",
+        "yangtiexin",
+        "chengjisihan",
+        "tuolei",
+        "huazheng",
+        "zhebie",
+        "duan-tiande",
+        "peng-lianhu",
+        "borokhula",
+        "hou-tonghai",
+        "huang-shang"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch25-huang-marries-lu-cheng",
+          "source": "huangyaoshi",
+          "target": "lu-guanying",
+          "category": "family",
+          "label": "主持婚事",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十五回",
+            "note": "黄药师当场为陆冠英与程瑶迦主持婚事。"
+          }
+        },
+        {
+          "id": "ch25-ouyang-kills-tan",
+          "source": "ouyangfeng",
+          "target": "tan-chuduan",
+          "category": "conflict",
+          "label": "杀害",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十五回",
+            "note": "欧阳锋趁天罡北斗阵与黄药师相斗之际偷袭谭处端致死。"
+          }
+        },
+        {
+          "id": "ch25-mei-saves-huang",
+          "source": "meichaofeng",
+          "target": "huangyaoshi",
+          "category": "master",
+          "label": "护师而死",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十五回",
+            "note": "梅超风为黄药师挡下欧阳锋偷袭，重伤死亡。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第二十五回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第二十五回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "26": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "munianci",
+        "huangyaoshi",
+        "kezhene",
+        "zhucong",
+        "hanbaoju",
+        "nanxiren",
+        "quanjinfa",
+        "hanxiaoying",
+        "shagu",
+        "lu-youjiao",
+        "jian-elder",
+        "peng-elder",
+        "liang-elder"
+      ],
+      "mentionedOnlyIds": [
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "zhoubotong",
+        "qiuchuji",
+        "tan-chuduan",
+        "wanyanhonglie",
+        "ouyangke",
+        "meichaofeng",
+        "qiuqianren",
+        "yangtiexin",
+        "chengjisihan",
+        "tuolei",
+        "huazheng",
+        "zhebie",
+        "lumaofeng",
+        "qu-lingfeng",
+        "lingzhi-shangren",
+        "li-sheng",
+        "han-shizhong",
+        "borokhula"
+      ],
+      "collectiveIds": [
+        "beggar-gang-disciples-ch26"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch26-huang-freaks-reconcile",
+          "source": "huangyaoshi",
+          "target": "kezhene",
+          "category": "friendship",
+          "label": "释嫌",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十六回",
+            "note": "黄药师知悉郭黄并未葬身大海后，与江南六怪解开误会。"
+          }
+        },
+        {
+          "id": "ch26-yang-deceives-elders",
+          "source": "yangkang",
+          "target": "peng-elder",
+          "category": "secret",
+          "label": "冒充帮主传人",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十六回",
+            "note": "杨康持打狗棒利用净衣派长老误会，冒认帮主传人。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第二十六回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第二十六回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "27": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "qiuqianren",
+        "lu-youjiao",
+        "jian-elder",
+        "peng-elder",
+        "liang-elder",
+        "li-sheng",
+        "yu-zhaoxing"
+      ],
+      "mentionedOnlyIds": [
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "zhoubotong",
+        "qiuchuji",
+        "mayu",
+        "wangchuyi",
+        "zhucong",
+        "hanbaoju",
+        "wanyanhonglie",
+        "ouyangke",
+        "meichaofeng",
+        "huazheng",
+        "shagu",
+        "lu-guanying",
+        "cheng-yaojia",
+        "yin-zhiping"
+      ],
+      "collectiveIds": [
+        "beggar-assembly-ch27",
+        "iron-palm-disciples-ch27"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch27-yang-frames-guo-huang",
+          "source": "yangkang",
+          "target": "guojing",
+          "category": "betrayal",
+          "label": "诬陷害帮主",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十七回",
+            "note": "杨康在轩辕台诬称郭靖、黄蓉加害洪七公，骗取丐帮信任。"
+          }
+        },
+        {
+          "id": "ch27-qiu-supports-yang",
+          "source": "qiuqianren",
+          "target": "yangkang",
+          "category": "alliance",
+          "label": "联手控制丐帮",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十七回",
+            "note": "裘千仞率铁掌帮为杨康压阵，图使丐帮听命于金国。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第二十七回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第二十七回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "28": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "munianci",
+        "qiuqianren",
+        "qiu-qianzhang",
+        "lu-youjiao",
+        "jian-elder",
+        "peng-elder",
+        "liang-elder"
+      ],
+      "mentionedOnlyIds": [
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "wangchongyang",
+        "zhoubotong",
+        "mayu",
+        "zhucong",
+        "wanyanhonglie",
+        "chengjisihan",
+        "qu-lingfeng",
+        "li-sheng",
+        "yu-zhaoxing",
+        "yue-fei"
+      ],
+      "collectiveIds": [
+        "beggar-assembly-ch28",
+        "iron-palm-disciples-ch28"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch28-huang-becomes-chief",
+          "source": "hongqigong",
+          "target": "huangrong",
+          "category": "succession",
+          "label": "传位丐帮帮主",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十八回",
+            "note": "黄蓉以洪七公所授打狗棒与棒法证明身份，被帮众奉为第十九任帮主。"
+          }
+        },
+        {
+          "id": "ch28-qiu-wounds-huang",
+          "source": "qiuqianren",
+          "target": "huangrong",
+          "category": "conflict",
+          "label": "铁掌重伤",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十八回",
+            "note": "真裘千仞在铁掌峰出掌将黄蓉打成重伤。"
+          }
+        },
+        {
+          "id": "ch28-qiu-brothers",
+          "source": "qiuqianren",
+          "target": "qiu-qianzhang",
+          "category": "family",
+          "label": "双胞兄弟",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十八回",
+            "note": "裘千丈说明自己是裘千仞的双胞胎兄长。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第二十八回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第二十八回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "29": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yinggu",
+        "diancang-yuyin",
+        "qiaofu",
+        "yideng-farmer"
+      ],
+      "mentionedOnlyIds": [
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "qiuchuji",
+        "mayu",
+        "zhucong",
+        "qiuqianren",
+        "huazheng",
+        "lumaofeng"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch29-yinggu-guides",
+          "source": "yinggu",
+          "target": "huangrong",
+          "category": "encounter",
+          "label": "指路求医",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十九回",
+            "note": "瑛姑因黄蓉破解算学难题，交付锦囊与地图，指引她去求见段皇爷。"
+          }
+        },
+        {
+          "id": "ch29-fisher-blocks-guo",
+          "source": "diancang-yuyin",
+          "target": "guojing",
+          "category": "encounter",
+          "label": "守关试探",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十九回",
+            "note": "渔人以金娃娃与钓竿为关卡，阻止郭靖、黄蓉上山。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第二十九回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第二十九回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "30": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yideng",
+        "diancang-yuyin",
+        "qiaofu",
+        "yideng-farmer",
+        "yideng-scholar",
+        "yideng-novice-ch30"
+      ],
+      "mentionedOnlyIds": [
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "wangchongyang",
+        "zhoubotong",
+        "ouyangke",
+        "meichaofeng",
+        "chenxuanfeng",
+        "qiuqianren",
+        "yinggu",
+        "huazheng",
+        "lumaofeng",
+        "qiu-qianzhang",
+        "wu-mianfeng",
+        "feng-mofeng"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch30-yideng-heals-huang",
+          "source": "yideng",
+          "target": "huangrong",
+          "category": "friendship",
+          "label": "耗功救治",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十回",
+            "note": "一灯大师不惜耗损多年功力，以一阳指和先天功救治黄蓉的铁掌重伤。"
+          }
+        },
+        {
+          "id": "ch30-yideng-four-disciples",
+          "source": "yideng",
+          "target": "yideng-scholar",
+          "category": "master",
+          "label": "师徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十回",
+            "note": "书生与渔人、樵子、农夫同为一灯座下弟子，分守上山诸关。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第三十回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。",
+        "版本消歧：本回四弟子仅以渔人、樵子、农夫、书生出现；不把《神雕侠侣》的武三通、朱子柳之名倒灌为本书表面名。"
+      ],
+      "notes": "第三十回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "31": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "munianci",
+        "yideng",
+        "diancang-yuyin",
+        "qiaofu",
+        "yideng-farmer",
+        "yideng-scholar",
+        "yideng-novice-ch30",
+        "iron-palm-false-mute-boatman-ch31"
+      ],
+      "mentionedOnlyIds": [
+        "yangkang",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "wangchongyang",
+        "zhoubotong",
+        "qiuchuji",
+        "mayu",
+        "wangchuyi",
+        "ouyangke",
+        "qiuqianren",
+        "yinggu",
+        "sha-tongtian",
+        "huang-shang"
+      ],
+      "collectiveIds": [
+        "riverside-farmers-ch31"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch31-zhou-yinggu-romance",
+          "source": "zhoubotong",
+          "target": "yinggu",
+          "category": "romance",
+          "label": "私情生子",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十一回",
+            "note": "一灯讲述周伯通与当年刘贵妃相爱并生下婴儿的往事。"
+          }
+        },
+        {
+          "id": "ch31-mu-warns-guo-huang",
+          "source": "munianci",
+          "target": "huangrong",
+          "category": "friendship",
+          "label": "告警铁掌陷阱",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十一回",
+            "note": "穆念慈追上郭黄二人，揭穿所雇艄公是铁掌帮众。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第三十一回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第三十一回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "32": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "munianci",
+        "qiao-zhaizhu"
+      ],
+      "mentionedOnlyIds": [
+        "yangkang",
+        "hongqigong",
+        "yideng",
+        "zhoubotong",
+        "qiuchuji",
+        "wanyanhonglie",
+        "ouyangke",
+        "qiuqianren",
+        "yinggu",
+        "chengjisihan",
+        "tuolei",
+        "huazheng",
+        "zhebie",
+        "qu-lingfeng",
+        "qiu-qianzhang",
+        "han-shizhong",
+        "yue-fei",
+        "qin-hui",
+        "shangguan-jiannan"
+      ],
+      "collectiveIds": [
+        "iron-palm-boatmen-ch32",
+        "liang-disciples-runners-ch32"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch32-mu-breaks-yang",
+          "source": "munianci",
+          "target": "yangkang",
+          "category": "betrayal",
+          "label": "识破后决裂",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十二回",
+            "note": "穆念慈讲明自己在铁掌山识破杨康的欺骗和卖国图谋，与他决裂。"
+          }
+        },
+        {
+          "id": "ch32-guo-chooses-huang",
+          "source": "guojing",
+          "target": "huangrong",
+          "category": "romance",
+          "label": "决意相守",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十二回",
+            "note": "经险滩脱险后，郭靖表明不再顾忌婚约，愿与黄蓉相守。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第三十二回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第三十二回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "33": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "zhoubotong",
+        "kezhene",
+        "liang-ziwong",
+        "sha-tongtian",
+        "peng-lianhu",
+        "lingzhi-shangren",
+        "hou-tonghai"
+      ],
+      "mentionedOnlyIds": [
+        "yangkang",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "wangchongyang",
+        "wanyanhonglie",
+        "ouyangke",
+        "meichaofeng",
+        "yinggu",
+        "lu-youjiao"
+      ],
+      "collectiveIds": [
+        "liang-disciples-ch33"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch33-peng-deceives-zhou",
+          "source": "peng-lianhu",
+          "target": "zhoubotong",
+          "category": "secret",
+          "label": "诱骗点穴",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十三回",
+            "note": "彭连虎设计诱周伯通自封穴道，使其被困。"
+          }
+        },
+        {
+          "id": "ch33-ke-accuses-huang",
+          "source": "kezhene",
+          "target": "huangyaoshi",
+          "category": "conflict",
+          "label": "指控杀害五怪",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十三回",
+            "note": "柯镇恶在洞中告诉郭靖，误以为黄药师杀害其余五怪。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第三十三回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第三十三回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "34": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "qiuchuji",
+        "mayu",
+        "wangchuyi",
+        "liu-chuxuan",
+        "haodatong",
+        "sun-buer",
+        "kezhene",
+        "zhucong",
+        "hanbaoju",
+        "nanxiren",
+        "quanjinfa",
+        "hanxiaoying",
+        "yin-zhiping",
+        "ouyang-slain-scholar-ch34"
+      ],
+      "mentionedOnlyIds": [
+        "yangkang",
+        "wangchongyang",
+        "zhoubotong",
+        "tan-chuduan",
+        "meichaofeng",
+        "chengjisihan",
+        "huazheng",
+        "qiu-qianzhang",
+        "sha-tongtian",
+        "peng-lianhu",
+        "jiaomu"
+      ],
+      "collectiveIds": [
+        "jin-boats-retinue-ch34"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch34-ouyang-kills-five-freaks",
+          "source": "ouyangfeng",
+          "target": "zhucong",
+          "category": "conflict",
+          "label": "设计杀害五怪",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十四回",
+            "note": "后文证实欧阳锋与杨康在桃花岛杀害朱聪等五怪并嫁祸黄药师。"
+          }
+        },
+        {
+          "id": "ch34-guo-breaks-with-huang",
+          "source": "guojing",
+          "target": "huangyaoshi",
+          "category": "conflict",
+          "label": "误信杀师之仇",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十四回",
+            "note": "郭靖见五位师父死状并听柯镇恶证言，误信黄药师为凶手而决裂。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第三十四回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第三十四回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "35": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "qiuchuji",
+        "mayu",
+        "wangchuyi",
+        "liu-chuxuan",
+        "haodatong",
+        "sun-buer",
+        "kezhene",
+        "wanyanhonglie",
+        "qiuqianren",
+        "shagu",
+        "liang-ziwong",
+        "sha-tongtian",
+        "peng-lianhu",
+        "lingzhi-shangren",
+        "yin-zhiping"
+      ],
+      "mentionedOnlyIds": [
+        "munianci",
+        "yideng",
+        "wangchongyang",
+        "zhoubotong",
+        "tan-chuduan",
+        "zhucong",
+        "hanbaoju",
+        "nanxiren",
+        "zhangasheng",
+        "quanjinfa",
+        "hanxiaoying",
+        "ouyangke",
+        "meichaofeng",
+        "qiu-qianzhang",
+        "wang-yanzhang",
+        "zhang-zhijing",
+        "wang-zhitan",
+        "qi-zhicheng",
+        "zhang-zhixian",
+        "zhao-zhijing",
+        "zhen-zhibing"
+      ],
+      "collectiveIds": [
+        "jin-retinue-ch35"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch35-huang-exposes-ouyang",
+          "source": "huangrong",
+          "target": "ouyangfeng",
+          "category": "conflict",
+          "label": "揭露桃花岛真凶",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十五回",
+            "note": "黄蓉在铁枪庙逐步还原欧阳锋、杨康杀害五怪并嫁祸的经过。"
+          }
+        },
+        {
+          "id": "ch35-yang-kills-ouyangke-revealed",
+          "source": "yangkang",
+          "target": "ouyangke",
+          "category": "conflict",
+          "label": "杀害真相暴露",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十五回",
+            "note": "傻姑的证言与黄蓉推演使杨康杀欧阳克的事实暴露。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第三十五回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第三十五回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "36": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yangkang",
+        "huangyaoshi",
+        "ouyangfeng",
+        "kezhene",
+        "wanyanhonglie",
+        "liping",
+        "chengjisihan",
+        "tuolei",
+        "huazheng",
+        "zhebie",
+        "shagu",
+        "liang-ziwong",
+        "sha-tongtian",
+        "peng-lianhu",
+        "lingzhi-shangren",
+        "lu-youjiao",
+        "jochi",
+        "chagatai",
+        "ogedei",
+        "boorchu",
+        "muqali",
+        "borokhula",
+        "chilaun",
+        "subutai",
+        "hou-tonghai",
+        "muhammad-khwarazm",
+        "genghis-scribe-ch36"
+      ],
+      "mentionedOnlyIds": [
+        "munianci",
+        "yideng",
+        "zhoubotong",
+        "qiuchuji",
+        "nanxiren",
+        "baoxiruo",
+        "lumaofeng",
+        "lu-guanying",
+        "cheng-yaojia",
+        "jamukha",
+        "senggum",
+        "yue-fei"
+      ],
+      "collectiveIds": [
+        "mongol-commanders-ch36"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch36-yang-poisoned-death",
+          "source": "yangkang",
+          "target": "huangrong",
+          "category": "conflict",
+          "label": "中毒而死",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十六回",
+            "note": "杨康击打黄蓉软猬甲，掌心被欧阳锋留在甲上的蛇毒刺入，毒发身亡。"
+          }
+        },
+        {
+          "id": "ch36-guo-reunites-mother",
+          "source": "guojing",
+          "target": "liping",
+          "category": "family",
+          "label": "母子重逢",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十六回",
+            "note": "郭靖回大漠与李萍重逢，随后接受成吉思汗统兵之命。"
+          }
+        },
+        {
+          "id": "ch36-genghis-appoints-guo",
+          "source": "chengjisihan",
+          "target": "guojing",
+          "category": "allegiance",
+          "label": "任命西征将领",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十六回",
+            "note": "成吉思汗任郭靖统兵参加西征，并按武穆遗书训练军阵。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第三十六回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第三十六回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "37": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "ouyangfeng",
+        "zhoubotong",
+        "qiuqianren",
+        "chengjisihan",
+        "jochi",
+        "chagatai",
+        "ogedei",
+        "motugen",
+        "muhammad-khwarazm"
+      ],
+      "mentionedOnlyIds": [
+        "yangkang",
+        "huangyaoshi",
+        "hongqigong",
+        "yideng",
+        "qiuchuji",
+        "mayu",
+        "tan-chuduan",
+        "kezhene",
+        "wanyanhonglie",
+        "yinggu",
+        "huazheng",
+        "lu-youjiao"
+      ],
+      "collectiveIds": [
+        "mongol-camp-guards-ch37",
+        "khwarazm-defenders-ch37"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch37-huang-secret-strategist",
+          "source": "huangrong",
+          "target": "guojing",
+          "category": "alliance",
+          "label": "暗中献计破城",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十七回",
+            "note": "黄蓉潜入西征军中，借鲁有脚字条与后续现身暗助郭靖破城。"
+          }
+        },
+        {
+          "id": "ch37-ouyang-hunts-huang",
+          "source": "ouyangfeng",
+          "target": "huangrong",
+          "category": "conflict",
+          "label": "万里追捕",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十七回",
+            "note": "欧阳锋为强取真经一路追黄蓉至西域。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第三十七回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第三十七回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "38": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "ouyangfeng",
+        "zhoubotong",
+        "qiuqianren",
+        "qiuchuji",
+        "liping",
+        "chengjisihan",
+        "tuolei",
+        "huazheng",
+        "ogedei",
+        "borokhula",
+        "chilaun",
+        "lu-youjiao",
+        "jian-elder",
+        "liang-elder",
+        "yin-zhiping",
+        "li-zhichang",
+        "xia-zhicheng",
+        "yu-zhike",
+        "zhang-zhisu",
+        "wang-zhiming",
+        "song-defang"
+      ],
+      "mentionedOnlyIds": [
+        "yangkang",
+        "huangyaoshi",
+        "hongqigong",
+        "yideng",
+        "zhebie",
+        "jochi",
+        "chagatai",
+        "yue-fei",
+        "subutai",
+        "muhammad-khwarazm"
+      ],
+      "collectiveIds": [
+        "qiu-disciples-remaining-ch38",
+        "beggar-rescue-riders-ch38",
+        "mongol-pursuit-army-ch38"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch38-li-sacrifices",
+          "source": "liping",
+          "target": "guojing",
+          "category": "family",
+          "label": "以死促子守义",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十八回",
+            "note": "李萍为不使郭靖受成吉思汗胁迫攻宋，当面自尽促他守住忠义。"
+          }
+        },
+        {
+          "id": "ch38-tolui-releases-guo",
+          "source": "tuolei",
+          "target": "guojing",
+          "category": "sworn",
+          "label": "冒罪放走安答",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十八回",
+            "note": "拖雷带小红马和黄金赶到，违命放郭靖逃离蒙古。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第三十八回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第三十八回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "39": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "qiuchuji",
+        "qiuqianren",
+        "yinggu",
+        "liang-ziwong",
+        "sha-tongtian",
+        "peng-lianhu",
+        "lingzhi-shangren",
+        "diancang-yuyin",
+        "qiaofu",
+        "yideng-farmer",
+        "yideng-scholar",
+        "hou-tonghai"
+      ],
+      "mentionedOnlyIds": [
+        "yangkang",
+        "munianci",
+        "wangchongyang",
+        "zhoubotong",
+        "mayu",
+        "wanyanhonglie",
+        "chengjisihan",
+        "tuolei",
+        "huazheng",
+        "lu-youjiao",
+        "shangguan-jiannan"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch39-yideng-converts-qiu",
+          "source": "yideng",
+          "target": "qiuqianren",
+          "category": "master",
+          "label": "点化归依",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十九回",
+            "note": "一灯大师以佛理点化裘千仞，使其放下凶念随行修行。"
+          }
+        },
+        {
+          "id": "ch39-yinggu-pursues-qiu",
+          "source": "yinggu",
+          "target": "qiuqianren",
+          "category": "conflict",
+          "label": "追索子仇",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十九回",
+            "note": "瑛姑追赶裘千仞，认定他是当年打伤幼子的凶手。"
+          }
+        },
+        {
+          "id": "ch39-qiu-guides-guo",
+          "source": "qiuchuji",
+          "target": "guojing",
+          "category": "master",
+          "label": "辨析是非善恶",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十九回",
+            "note": "丘处机对郭靖逐一评析东邪西毒等人的行事，引他思考大信大义。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第三十九回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第三十九回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    },
+    "40": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "munianci",
+        "yangguo",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "chengjisihan",
+        "tuolei",
+        "huazheng",
+        "peng-elder",
+        "li-quan",
+        "yang-miaozhen",
+        "qingzhou-gate-officer-ch40",
+        "mongol-vanguard-chiliarch-ch40",
+        "mongol-rear-myriarch-ch40"
+      ],
+      "mentionedOnlyIds": [
+        "yangkang",
+        "zhoubotong",
+        "qiuchuji",
+        "kezhene",
+        "wanyanhonglie",
+        "ouyangke",
+        "sha-tongtian",
+        "peng-lianhu",
+        "lingzhi-shangren",
+        "lu-youjiao",
+        "jochi",
+        "jamukha",
+        "yue-fei",
+        "shi-miyuan",
+        "li-fu",
+        "liu-qi",
+        "yu-yunwen"
+      ],
+      "collectiveIds": [
+        "genghis-final-hunt-retinue-ch40"
+      ],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "ch40-guo-names-yangguo",
+          "source": "guojing",
+          "target": "yangguo",
+          "category": "family",
+          "label": "世交长辈赐名",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第四十回",
+            "note": "郭靖抱起穆念慈之子，为其取名杨过、字改之。"
+          }
+        },
+        {
+          "id": "ch40-mu-yangguo-parent",
+          "source": "munianci",
+          "target": "yangguo",
+          "category": "family",
+          "label": "母子",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第四十回",
+            "note": "穆念慈抱着婴儿出场，说明是自己与杨康之子。"
+          }
+        },
+        {
+          "id": "ch40-guo-debates-genghis",
+          "source": "guojing",
+          "target": "chengjisihan",
+          "category": "conflict",
+          "label": "辩论英雄功罪",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第四十回",
+            "note": "郭靖在大漠向成吉思汗直言杀人多未必是英雄，以爱民为英雄标准。"
+          }
+        },
+        {
+          "id": "ch40-huang-guo-reunite",
+          "source": "huangrong",
+          "target": "guojing",
+          "category": "romance",
+          "label": "鸳盟重谐",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第四十回",
+            "note": "华山重逢后误会尽释，二人约定返桃花岛完婚。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段复核第四十回实名候选，区分当前场景与回忆、传闻、典故。",
+        "称谓轮：复核仆役、庄丁、船夫、帮众、军士等角色称谓，可持续区分者单列。",
+        "组合轮：具名成员逐一展开，无法稳定区分的同行人群保留为组合实体。",
+        "别名轮：复核绰号、化名、伪冒身份与师门称呼，不因表面名重复建人。",
+        "尾部轮：独立复核本回最后场景与转场，确认无新增遗漏。"
+      ],
+      "notes": "第四十回五轮人工审计完成；实际出场、仅被提及与不可区分组合已分层。"
+    }
+  },
+  "identities": {
+    "zhang-shiwu": {
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "在牛家村说书并与郭杨二人交谈。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "guoxiaotian": {
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "接待张十五、结识丘处机并抵抗围捕官兵。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "liping": {
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "与包惜弱相处并在官兵围捕中被押走。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "yangtiexin": {
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "接待张十五、结识丘处机并抵抗围捕官兵。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "baoxiruo": {
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "救治受伤青年，后被颜烈带离并前往长安。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "qu-lingfeng": {
+      "aliases": [
+        "曲三"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "酒店主人曲三可由后文稳定归并为曲灵风。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "shagu": {
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "曲三的年幼女儿可由后文稳定归并为傻姑。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "qiuchuji": {
+      "aliases": [
+        "长春子"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "quanzhen",
+      "decisionReason": "追杀王道乾、击退追兵并与郭杨二人结交。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "wang-daoqian": {
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "song-court",
+      "decisionReason": "遗体进入牛家村场景，身份由丘处机说明。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "wanyanhonglie": {
+      "aliases": [
+        "颜烈",
+        "赵王",
+        "六王爷"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "jin-court",
+      "decisionReason": "以颜烈身份获包惜弱救治，后又布局救走她。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "duan-tiande": {
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "带兵包围牛家村郭杨两家并参与追杀。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "palace-guard-a-ch1": {
+      "canonicalName": "宫中追兵甲",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "imperial-palace",
+      "decisionReason": "追入曲三酒店后被铁弹击中胸口。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "palace-guard-b-ch1": {
+      "canonicalName": "宫中追兵乙",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "imperial-palace",
+      "decisionReason": "追入曲三酒店后头顶被击中。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "palace-guard-c-ch1": {
+      "canonicalName": "宫中追兵丙",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "imperial-palace",
+      "decisionReason": "逃离酒店时被曲三掷出的铁八卦击中。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "song-jin-pursuit-leader-ch1": {
+      "canonicalName": "宋金追兵首领",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "song-jin-pursuit",
+      "decisionReason": "率追兵围攻丘处机并在交手中被杀。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "song-jin-door-searcher-a-ch1": {
+      "canonicalName": "搜门追兵甲",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "song-jin-pursuit",
+      "decisionReason": "进入郭家搜查时被丘处机掷出的首级击杀。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "song-jin-door-searcher-b-ch1": {
+      "canonicalName": "搜门追兵乙",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "song-jin-pursuit",
+      "decisionReason": "与同伴一同进入郭家搜查，具备明确同场身份。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "song-jin-returned-arrow-victim-ch1": {
+      "canonicalName": "回箭毙命追兵",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "song-jin-pursuit",
+      "decisionReason": "参与放箭，随后被丘处机回掷的箭矢击中。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "linan-warrant-officer-ch1": {
+      "canonicalName": "宣读文书军官",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "在郭杨两家门外宣读抓捕文书。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "white-horse-officer-ch1": {
+      "canonicalName": "白马军官",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "追击杨铁心时被挑落马下。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "li-ping-guard-a-ch1": {
+      "canonicalName": "押李萍士兵甲",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "押持李萍时与杨铁心交手并被杀。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "li-ping-guard-b-ch1": {
+      "canonicalName": "押李萍士兵乙",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "押持李萍时与杨铁心交手并被杀。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "jin-wolf-mace-leader-ch1": {
+      "canonicalName": "狼牙棒黑衣首领",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "jin-forces",
+      "decisionReason": "率黑衣人伏击杨铁心，交手后被杀。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "jin-hidden-archer-ch1": {
+      "canonicalName": "伏击弓箭手",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "jin-forces",
+      "decisionReason": "从暗处放箭射中杨铁心后背，属于场景行动者。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "bao-carrying-officer-ch1": {
+      "canonicalName": "挟持包惜弱军官",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "将包惜弱横置马上，后被杨铁心击杀。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "bao-inspecting-officer-ch1": {
+      "canonicalName": "验看包惜弱军官",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "验看包惜弱面貌并向同伴确认。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "bao-reward-officer-ch1": {
+      "canonicalName": "议赏军官",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "与同伴议论将包惜弱交付领赏。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "horn-blower-ch1": {
+      "canonicalName": "吹角士兵",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "奉命吹响号角召集官兵。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "rural-house-doctor-ch1": {
+      "canonicalName": "乡间医生",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "commoners",
+      "decisionReason": "在借宿农家为包惜弱诊病。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "rural-house-owner-ch1": {
+      "canonicalName": "借宿农家屋主",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "commoners",
+      "decisionReason": "提供农舍借宿并协助请医。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "changan-inn-attendant-ch1": {
+      "canonicalName": "长安客店店伴",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "commoners",
+      "decisionReason": "接待投店并多次为客房送物。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "jiaxing-passerby-ch1": {
+      "canonicalName": "嘉兴问路行人",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "commoners",
+      "decisionReason": "回答颜烈关于投宿地点的询问。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "ye-laohan": {
+      "canonicalName": "叶老汉",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "nested-story",
+      "decisionReason": "只存在于张十五讲述的叶家故事中。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "ye-mama": {
+      "canonicalName": "叶妈妈",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "nested-story",
+      "decisionReason": "只存在于张十五讲述的叶家故事中。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "ye-sanjie": {
+      "canonicalName": "叶三姐",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "nested-story",
+      "decisionReason": "只存在于张十五讲述的叶家故事中。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "ye-silang": {
+      "canonicalName": "叶四郎",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "nested-story",
+      "decisionReason": "只存在于张十五讲述的叶家故事中。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "ye-jin-officer": {
+      "canonicalName": "叶家故事金兵军官",
+      "entityKind": "unnamed-person",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "nested-story",
+      "decisionReason": "只存在于张十五讲述的叶家故事中。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "song-huizong": {
+      "canonicalName": "宋徽宗",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在宋金史事议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "song-qinzong": {
+      "canonicalName": "宋钦宗",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在宋金史事议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "song-gaozong-zhao-gou": {
+      "canonicalName": "赵构",
+      "aliases": [
+        "宋高宗"
+      ],
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在宋金史事议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "cai-jing": {
+      "canonicalName": "蔡京",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在奸臣名单中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "zhu-mian": {
+      "canonicalName": "朱勔",
+      "aliases": [
+        "朱缅"
+      ],
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "正文异体写作朱缅，只在奸臣名单中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "wang-fu": {
+      "canonicalName": "王黼",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在奸臣名单中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "tong-guan": {
+      "canonicalName": "童贯",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在奸臣名单中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "liang-shicheng": {
+      "canonicalName": "梁师成",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在奸臣名单中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "gao-qiu": {
+      "canonicalName": "高俅",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在奸臣名单中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "li-bangyan": {
+      "canonicalName": "李邦彦",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在宋廷人物议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "li-gang": {
+      "canonicalName": "李纲",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在宋廷人物议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "guo-jing-sorcerer": {
+      "canonicalName": "郭京",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "北宋术士郭京，只在史事议论中出现，须与郭靖消歧。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "han-shizhong": {
+      "canonicalName": "韩世忠",
+      "aliases": [
+        "韩少保"
+      ],
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在南宋史事议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "yue-fei": {
+      "canonicalName": "岳飞",
+      "aliases": [
+        "岳爷爷"
+      ],
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在南宋史事与忠臣议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "qin-hui": {
+      "canonicalName": "秦桧",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在岳飞旧事议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "song-xiaozong": {
+      "canonicalName": "宋孝宗",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在南宋帝王沿革议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "song-guangzong": {
+      "canonicalName": "宋光宗",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在南宋帝王沿革议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "han-tuozhou": {
+      "canonicalName": "韩侂胄",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在当朝用兵议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "linan-zhao-prefect-ch1": {
+      "canonicalName": "临安赵府尹",
+      "aliases": [
+        "赵府尹",
+        "赵大人"
+      ],
+      "entityKind": "unnamed-person",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "抓捕文书所称发令者，没有进入现场。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "guo-sheng": {
+      "canonicalName": "郭盛",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-ancestry",
+      "decisionReason": "作为郭啸天先祖被说明，没有进入当前场景。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "yang-zaixing": {
+      "canonicalName": "杨再兴",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-ancestry",
+      "decisionReason": "作为杨铁心先祖被说明，没有进入当前场景。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "yue-fan": {
+      "canonicalName": "岳翻",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在杨再兴旧事中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "sa-ba-bojin": {
+      "canonicalName": "撒八孛堇",
+      "aliases": [
+        "萨八孛堇"
+      ],
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在杨再兴小商桥战事中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "yang-laolinggong": {
+      "canonicalName": "杨老令公",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-legend",
+      "decisionReason": "只作为杨家将先人被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "yang-liulang": {
+      "canonicalName": "杨六郎",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-legend",
+      "decisionReason": "只作为杨家将先人被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "jin-wuzhu": {
+      "canonicalName": "金兀术",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在宋金战事议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "qin-ming": {
+      "canonicalName": "秦明",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-literature",
+      "decisionReason": "只作为《水浒传》人物和狼牙棒典故被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "huang-dage-ch1": {
+      "canonicalName": "黄大哥",
+      "entityKind": "unnamed-person",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "曲三谈及的村人，没有进入当前场景。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "zhang-muer-ch1": {
+      "canonicalName": "张木儿",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "曲三谈及的村人，没有进入当前场景。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "qu-wife": {
+      "canonicalName": "曲灵风亡妻",
+      "entityKind": "unnamed-person",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "只在曲三家庭背景中被提到，未进入场景。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "bao-father": {
+      "canonicalName": "包惜弱之父",
+      "entityKind": "unnamed-person",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "bao-family",
+      "decisionReason": "只作为教包惜弱识字的父亲被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "bao-mother": {
+      "canonicalName": "包惜弱之母",
+      "entityKind": "unnamed-person",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "bao-family",
+      "decisionReason": "只在包惜弱思亲片段中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "niujiacun-villagers-ch1": {
+      "canonicalName": "牛家村听书村民",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "听书村民与孩童无法逐一稳定区分，保留组合实体。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "song-jin-pursuit-party-ch1": {
+      "canonicalName": "宋金混合追兵",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "song-jin-pursuit",
+      "decisionReason": "可区分追兵已单列，其余队伍保留组合。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "linan-raid-soldiers-ch1": {
+      "canonicalName": "临安围捕官兵",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "可区分官兵已单列，其余围捕队伍保留组合。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "wanyan-black-clad-rescuers-ch1": {
+      "canonicalName": "颜烈黑衣人",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "jin-forces",
+      "decisionReason": "首领已单列，其余十余名黑衣人无法稳定区分。",
+      "appearanceRefs": [
+        "第一回"
+      ]
+    },
+    "jiaxing-inn-attendant-ch2": {
+      "canonicalName": "嘉兴客店店小二",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "jiaxing-commoners",
+      "decisionReason": "受朱聪提醒后向完颜洪烈索取房饭钱，有连续对白。",
+      "appearanceRefs": [
+        "第二回"
+      ]
+    },
+    "jiaxing-innkeeper-ch2": {
+      "canonicalName": "嘉兴客店掌柜",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "jiaxing-commoners",
+      "decisionReason": "接待官差并参与失窃事件处置，有独立行动。",
+      "appearanceRefs": [
+        "第二回"
+      ]
+    },
+    "jiaxing-lead-constable-ch2": {
+      "canonicalName": "嘉兴带头捕快",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "jiaxing-authorities",
+      "decisionReason": "带衙役进入客店盘问完颜洪烈并送信给府尹。",
+      "appearanceRefs": [
+        "第二回"
+      ]
+    },
+    "fahua-guest-monk-ch2": {
+      "canonicalName": "法华寺知客僧",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "fahua-temple",
+      "decisionReason": "接待来寺众人并传递寺内消息，有独立对白。",
+      "appearanceRefs": [
+        "第二回"
+      ]
+    },
+    "jiaxing-constables-ch2": {
+      "canonicalName": "嘉兴府衙役",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "jiaxing-authorities",
+      "decisionReason": "带头捕快已单列，其余衙役无法稳定区分。",
+      "appearanceRefs": [
+        "第二回"
+      ]
+    },
+    "linan-barracks-soldiers-ch2": {
+      "canonicalName": "临安军营士卒",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "丘处机闯营时多名士卒参与阻拦，无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第二回"
+      ]
+    },
+    "fahua-monks-ch2": {
+      "canonicalName": "法华寺僧众",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "fahua-temple",
+      "decisionReason": "寺中多名僧人参与迎客与战后处置，除知客僧外无法稳定区分。",
+      "appearanceRefs": [
+        "第二回"
+      ]
+    },
+    "gai-yuncong": {
+      "canonicalName": "盖运聪",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "jiaxing-authorities",
+      "decisionReason": "嘉兴府府尹，亲至客店向完颜洪烈行礼并处理失窃事件。",
+      "appearanceRefs": [
+        "第二回"
+      ]
+    },
+    "jiang-wentong": {
+      "canonicalName": "姜文通",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "jiaxing-authorities",
+      "decisionReason": "嘉兴县官员，与盖运聪一同进入客店拜见完颜洪烈。",
+      "appearanceRefs": [
+        "第二回"
+      ]
+    },
+    "canal-boatman-ch3": {
+      "canonicalName": "北行运河船夫",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "commoners",
+      "decisionReason": "受段天德持刀胁迫开船北行，有独立动作。",
+      "appearanceRefs": [
+        "第三回"
+      ]
+    },
+    "yangzhou-innkeeper-ch3": {
+      "canonicalName": "扬州客店掌柜",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "commoners",
+      "decisionReason": "被江南七怪询问段天德踪迹并因方言沟通不畅，有独立场景作用。",
+      "appearanceRefs": [
+        "第三回"
+      ]
+    },
+    "mongol-interpreter-ch3": {
+      "canonicalName": "金蒙传译",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "jin-envoy",
+      "decisionReason": "为完颜洪熙翻译乃蛮军来意，推动战事判断。",
+      "appearanceRefs": [
+        "第三回"
+      ]
+    },
+    "mongol-sentinel-ch3": {
+      "canonicalName": "蒙古哨兵",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "mongol-army",
+      "decisionReason": "向完颜洪熙和铁木真报告敌军来意。",
+      "appearanceRefs": [
+        "第三回"
+      ]
+    },
+    "mongol-children-ch3": {
+      "canonicalName": "大漠儿童",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commoners",
+      "decisionReason": "与郭靖、拖雷同场的其余儿童无法稳定区分。",
+      "appearanceRefs": [
+        "第三回"
+      ]
+    },
+    "mongol-neighbors-ch3": {
+      "canonicalName": "照应李萍的蒙古邻人",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commoners",
+      "decisionReason": "多名牧民向李萍提供食物并与她交换生活物资，无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第三回"
+      ]
+    },
+    "temujin-army-ch3": {
+      "canonicalName": "铁木真部蒙古军",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "mongol-army",
+      "decisionReason": "具名将领已单列，其余士卒按军队组合记录。",
+      "appearanceRefs": [
+        "第三回"
+      ]
+    },
+    "naiman-army-ch3": {
+      "canonicalName": "乃蛮军",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "naiman",
+      "decisionReason": "进攻铁木真土山的军队无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第三回"
+      ]
+    },
+    "jin-envoy-army-ch3": {
+      "canonicalName": "完颜兄弟金军",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "jin-army",
+      "decisionReason": "随完颜兄弟北上的万名金兵按军队组合记录。",
+      "appearanceRefs": [
+        "第三回"
+      ]
+    },
+    "wanyan-jing": {
+      "canonicalName": "完颜璟",
+      "aliases": [
+        "金章宗"
+      ],
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "jin-court",
+      "decisionReason": "只在说明完颜兄弟出使背景时被提及，没有进入场景。",
+      "appearanceRefs": [
+        "第三回"
+      ]
+    },
+    "hudu-hu": {
+      "canonicalName": "忽都虎",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commanders",
+      "decisionReason": "铁木真义弟，在土山周围率军拒敌。",
+      "appearanceRefs": [
+        "第三回"
+      ]
+    },
+    "boorchu": {
+      "canonicalName": "博尔朮",
+      "aliases": [
+        "博尔术"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "mongol-four-heroes",
+      "decisionReason": "铁木真好友与四杰之一；指定版本写作博尔朮，须与拖雷之师博尔忽分离。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第六回"
+      ]
+    },
+    "borokhula": {
+      "canonicalName": "博尔忽",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "mongol-four-heroes",
+      "decisionReason": "拖雷之师与蒙古四杰之一，和博尔朮是两个不同人物。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回"
+      ]
+    },
+    "chilaun": {
+      "canonicalName": "赤老温",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "mongol-four-heroes",
+      "decisionReason": "蒙古四杰之一，参与战事并进入王罕帐中。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第六回"
+      ]
+    },
+    "jelme": {
+      "canonicalName": "者勒米",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commanders",
+      "decisionReason": "铁木真猛将，在土山周围率军死守。",
+      "appearanceRefs": [
+        "第三回"
+      ]
+    },
+    "qubilai-general": {
+      "canonicalName": "忽必来",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commanders",
+      "decisionReason": "奉铁木真之命与速不台率队向南诱敌的将领；不是后世元世祖忽必烈。",
+      "appearanceRefs": [
+        "第三回"
+      ]
+    },
+    "subutai": {
+      "canonicalName": "速不台",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commanders",
+      "decisionReason": "奉铁木真之命与忽必来率队向南诱敌。",
+      "appearanceRefs": [
+        "第三回"
+      ]
+    },
+    "yin-zhiping": {
+      "canonicalName": "尹志平",
+      "aliases": [
+        "小道士"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "quanzhen",
+      "decisionReason": "奉丘处机之命赴大漠试探郭靖武功，后与马钰身份线相互印证。",
+      "appearanceRefs": [
+        "第五回"
+      ]
+    },
+    "shen-qinggang": {
+      "canonicalName": "沈青刚",
+      "aliases": [
+        "断魂刀"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "yellow-river-four-ghosts",
+      "decisionReason": "黄河四鬼大师兄，参与围攻郭靖。",
+      "appearanceRefs": [
+        "第六回",
+        "第七回"
+      ]
+    },
+    "wu-qinglie": {
+      "canonicalName": "吴青烈",
+      "aliases": [
+        "追命枪"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "yellow-river-four-ghosts",
+      "decisionReason": "黄河四鬼二师兄，参与围攻郭靖。",
+      "appearanceRefs": [
+        "第六回",
+        "第七回"
+      ]
+    },
+    "ma-qingxiong": {
+      "canonicalName": "马青雄",
+      "aliases": [
+        "夺魄鞭"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "yellow-river-four-ghosts",
+      "decisionReason": "黄河四鬼三师兄，参与围攻郭靖。",
+      "appearanceRefs": [
+        "第六回",
+        "第七回"
+      ]
+    },
+    "qian-qingjian": {
+      "canonicalName": "钱青健",
+      "aliases": [
+        "丧门斧"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "yellow-river-four-ghosts",
+      "decisionReason": "黄河四鬼四师弟，参与围攻郭靖。",
+      "appearanceRefs": [
+        "第六回",
+        "第七回",
+        "第八回"
+      ]
+    },
+    "hou-tonghai": {
+      "canonicalName": "侯通海",
+      "aliases": [
+        "三头蛟"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "yellow-river-gang",
+      "decisionReason": "沙通天师弟，先后在张家口和赵王府进入情节。",
+      "appearanceRefs": [
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十回"
+      ]
+    },
+    "jian-steward": {
+      "canonicalName": "简管家",
+      "entityKind": "named-role",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "zhao-palace",
+      "decisionReason": "赵王府管家，被黄蓉截住并带路寻找药材。",
+      "appearanceRefs": [
+        "第九回"
+      ]
+    },
+    "tang-zude": {
+      "canonicalName": "汤祖德",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "zhao-palace",
+      "decisionReason": "赵王府亲兵队长，曾教授年幼杨康武艺并率卫队追捕。",
+      "appearanceRefs": [
+        "第八回",
+        "第九回",
+        "第十回"
+      ]
+    },
+    "toghrul-retinue-ch4": {
+      "canonicalName": "王罕亲兵卫士",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "kerait",
+      "decisionReason": "护卫王罕并参与宴席，无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第四回"
+      ]
+    },
+    "toghrul-female-slaves-ch4": {
+      "canonicalName": "王罕帐中女奴",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "kerait",
+      "decisionReason": "在宴席献歌舞，其中两人被完颜洪熙索取，原文未给独立身份。",
+      "appearanceRefs": [
+        "第四回"
+      ]
+    },
+    "leopard-handlers-ch4": {
+      "canonicalName": "王罕豹夫",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "kerait",
+      "decisionReason": "四名大汉牵引两头猎豹，本回无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第四回"
+      ]
+    },
+    "mongol-children-ch4": {
+      "canonicalName": "大漠群童",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commoners",
+      "decisionReason": "郭靖、拖雷、都史之外的儿童无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第四回"
+      ]
+    },
+    "dushi-leopard-handler-ch5": {
+      "canonicalName": "随都史豹夫",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "kerait",
+      "decisionReason": "受都史鞭打后仍牵豹前往攻击拖雷。",
+      "appearanceRefs": [
+        "第五回"
+      ]
+    },
+    "reporting-leopard-handler-ch5": {
+      "canonicalName": "报信豹夫",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "kerait",
+      "decisionReason": "放下豹绳转身向铁木真报信，与另一豹夫行动可区分。",
+      "appearanceRefs": [
+        "第五回"
+      ]
+    },
+    "mongol-tenman-ch5": {
+      "canonicalName": "传召华筝十夫长",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "mongol-army",
+      "decisionReason": "奉铁木真之命骑马传召华筝，有独立对白。",
+      "appearanceRefs": [
+        "第五回"
+      ]
+    },
+    "old-herdsman-ch5": {
+      "canonicalName": "识马老牧人",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commoners",
+      "decisionReason": "辨认并讲述小红马来历，有连续说明。",
+      "appearanceRefs": [
+        "第五回"
+      ]
+    },
+    "mongol-herders-ch5": {
+      "canonicalName": "大漠牧人",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commoners",
+      "decisionReason": "围观并协助驯马的其余牧人无法稳定区分。",
+      "appearanceRefs": [
+        "第五回"
+      ]
+    },
+    "mongol-soldiers-ch5": {
+      "canonicalName": "传令蒙古军士",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "mongol-army",
+      "decisionReason": "除十夫长外的数名军士无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第五回"
+      ]
+    },
+    "senggum-pursuit-army-ch6": {
+      "canonicalName": "桑昆追兵",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "kerait",
+      "decisionReason": "围攻铁木真一行的追兵按军队组合记录。",
+      "appearanceRefs": [
+        "第六回"
+      ]
+    },
+    "temujin-retinue-ch6": {
+      "canonicalName": "铁木真亲随",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "mongol-army",
+      "decisionReason": "随铁木真突围与传令的无名人员无法稳定区分。",
+      "appearanceRefs": [
+        "第六回"
+      ]
+    },
+    "yellow-river-four-ghosts-group-ch6": {
+      "canonicalName": "黄河四鬼",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "yellow-river-four-ghosts",
+      "decisionReason": "组合本身具有叙事称谓；沈青刚、吴青烈、马青雄、钱青健已逐一展开。",
+      "appearanceRefs": [
+        "第六回",
+        "第七回",
+        "第八回"
+      ]
+    },
+    "ouyang-white-clad-women-ch7": {
+      "canonicalName": "白驼山四名白衣女子",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "white-camel-mountain",
+      "decisionReason": "四人同行并参与争马，原文未提供可持续个人身份。",
+      "appearanceRefs": [
+        "第七回"
+      ]
+    },
+    "zhangjiakou-inn-staff-ch7": {
+      "canonicalName": "张家口饭店人员",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "zhangjiakou",
+      "decisionReason": "饭店店家与伙计承担接待功能，缺少跨段稳定个人身份。",
+      "appearanceRefs": [
+        "第七回"
+      ]
+    },
+    "martial-contest-crowd-ch7": {
+      "canonicalName": "比武招亲围观者",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "zhongdu",
+      "decisionReason": "围观和议论比武的人群不可逐一稳定区分。",
+      "appearanceRefs": [
+        "第七回"
+      ]
+    },
+    "zhao-palace-retinue-ch7": {
+      "canonicalName": "赵王府仆从亲兵",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "zhao-palace",
+      "decisionReason": "随杨康与完颜洪烈到场的仆从亲兵无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第七回"
+      ]
+    },
+    "zhangjiakou-inn-attendant-ch8": {
+      "canonicalName": "郭靖客店店伴",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "zhangjiakou",
+      "decisionReason": "为王处一准备水缸并转交黄蓉书信，有连续行动。",
+      "appearanceRefs": [
+        "第八回"
+      ]
+    },
+    "letter-delivery-loafer-ch8": {
+      "canonicalName": "送信闲汉",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "zhangjiakou",
+      "decisionReason": "受托把黄蓉书信交给客店店伴。",
+      "appearanceRefs": [
+        "第八回"
+      ]
+    },
+    "zhao-palace-servants-ch8": {
+      "canonicalName": "赵王府宴席仆役",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "zhao-palace",
+      "decisionReason": "宴席侍候和收拾器皿的众仆无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第八回"
+      ]
+    },
+    "medicine-shop-staff-ch8": {
+      "canonicalName": "中都药铺人员",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "zhongdu",
+      "decisionReason": "郭靖连续询问多家药铺，人员只承担重复答复功能。",
+      "appearanceRefs": [
+        "第八回"
+      ]
+    },
+    "food-servant-a-ch9": {
+      "canonicalName": "提灯送饭仆役",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "zhao-palace",
+      "decisionReason": "提风灯并与同伴议论被囚父女。",
+      "appearanceRefs": [
+        "第九回"
+      ]
+    },
+    "food-servant-b-ch9": {
+      "canonicalName": "提盒送饭仆役",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "zhao-palace",
+      "decisionReason": "提食盒送菜并与同伴持续对话。",
+      "appearanceRefs": [
+        "第九回"
+      ]
+    },
+    "zhao-palace-guards-ch9": {
+      "canonicalName": "赵王府守卫",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "zhao-palace",
+      "decisionReason": "牢房、香雪厅和巡逻守卫除汤祖德外无法稳定区分。",
+      "appearanceRefs": [
+        "第九回"
+      ]
+    },
+    "ouyang-retinue-ch9": {
+      "canonicalName": "欧阳克白衣随从",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "white-camel-mountain",
+      "decisionReason": "随欧阳克进入赵王府的女子本回未给个人身份。",
+      "appearanceRefs": [
+        "第九回"
+      ]
+    },
+    "zhao-palace-soldiers-ch10": {
+      "canonicalName": "赵王府追捕亲兵",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "zhao-palace",
+      "decisionReason": "由汤祖德率领追捕郭黄与杨包，除队长外无法稳定区分。",
+      "appearanceRefs": [
+        "第十回"
+      ]
+    },
+    "ouyang-white-clad-women-ch10": {
+      "canonicalName": "欧阳克众姬",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "white-camel-mountain",
+      "decisionReason": "二十余名白衣女子共同入厅侍候，原文未提供个人身份。",
+      "appearanceRefs": [
+        "第十回"
+      ]
+    },
+    "lu-chengfeng-allies-memory-ch10": {
+      "canonicalName": "陆乘风邀集好手",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "mentioned-only",
+      "likelyCluster": "memory-only",
+      "decisionReason": "只存在于梅超风讲述的往事，当前叙事场景未出现。",
+      "appearanceRefs": [
+        "第十回"
+      ]
+    },
+    "diancang-yuyin": {
+      "canonicalName": "渔人",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "指定版本只称渔人，不引入后作名号或情节。",
+      "appearanceRefs": [
+        "第二十九回",
+        "第三十回"
+      ],
+      "aliases": []
+    },
+    "qiaofu": {
+      "canonicalName": "樵子",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "指定版本以樵子、樵夫称之，本书未给出本名。",
+      "appearanceRefs": [
+        "第二十九回",
+        "第三十回"
+      ],
+      "aliases": [
+        "樵夫"
+      ]
+    },
+    "zhao-spear-soldier-ch11": {
+      "canonicalName": "赵王府花枪亲兵",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第十一回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第十一回"
+      ]
+    },
+    "zhao-pursuit-soldiers-ch11": {
+      "canonicalName": "赵王府追兵",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随完颜洪烈追赶杨铁心夫妇，除独立中枪的统领和被夺枪亲兵外无法稳定区分。",
+      "appearanceRefs": [
+        "第十一回"
+      ]
+    },
+    "liang-disciples-ch12": {
+      "canonicalName": "梁子翁三名弟子",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "三人随梁子翁围追郭靖，正文未给出可区分姓名。",
+      "appearanceRefs": [
+        "第十二回"
+      ]
+    },
+    "jiangmiao-inn-attendant-ch12": {
+      "canonicalName": "姜庙镇店伴",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第十二回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第十二回"
+      ]
+    },
+    "zhang-zhaizhu": {
+      "canonicalName": "张寨主",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第十三回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第十三回"
+      ],
+      "aliases": [
+        "张头领"
+      ]
+    },
+    "guiyun-lead-boatman-ch13": {
+      "canonicalName": "归云庄领船人",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第十三回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第十三回"
+      ]
+    },
+    "guiyun-boatmen-ch13": {
+      "canonicalName": "归云庄船伙",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "在太湖布阵、引路和押运，除领船人与后文张寨主外不可稳定区分。",
+      "appearanceRefs": [
+        "第十三回"
+      ]
+    },
+    "guiyun-servants-ch13": {
+      "canonicalName": "归云庄庄丁童仆",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "在庄内服侍、守押和传讯，正文未给出可稳定区分的个人身份。",
+      "appearanceRefs": [
+        "第十三回"
+      ]
+    },
+    "guiyun-guests-servants-ch14": {
+      "canonicalName": "归云庄宾客与庄仆",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "庄内宴客、报讯与护庄人员无法跨段稳定区分。",
+      "appearanceRefs": [
+        "第十四回"
+      ]
+    },
+    "ouyang-women-ch15": {
+      "canonicalName": "欧阳克白衣姬妾",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随欧阳克绑架程瑶迦并与丐帮弟子交手，未给出姓名。",
+      "appearanceRefs": [
+        "第十五回"
+      ]
+    },
+    "beggar-disciples-ch15": {
+      "canonicalName": "黎生所属丐帮弟子",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随黎生对抗欧阳克，除黎生、余兆兴外不可稳定区分。",
+      "appearanceRefs": [
+        "第十五回"
+      ]
+    },
+    "guiyun-household-ch15": {
+      "canonicalName": "归云庄家丁",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "掌灯、取纸笔并处理庄中善后，无可跨段区分身份。",
+      "appearanceRefs": [
+        "第十五回"
+      ]
+    },
+    "mongol-envoy-pursuers-ch16": {
+      "canonicalName": "追赶蒙古使者的金兵",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "十六名追兵随军行动，正文未给出个人姓名。",
+      "appearanceRefs": [
+        "第十六回"
+      ]
+    },
+    "ouyang-retinue-ch16": {
+      "canonicalName": "欧阳克侍女随从",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随欧阳克行动，未给出可稳定区分的身份。",
+      "appearanceRefs": [
+        "第十六回"
+      ]
+    },
+    "peach-island-boatman-ch16": {
+      "canonicalName": "桃花岛哑船夫",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第十六回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第十六回"
+      ]
+    },
+    "peach-mute-guide-ch18": {
+      "canonicalName": "桃花岛哑仆领路者",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第十八回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第十八回"
+      ]
+    },
+    "western-snake-handlers-ch18": {
+      "canonicalName": "西域驱蛇人",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "十余名白衣男子持杆驱蛇，未给出个人姓名。",
+      "appearanceRefs": [
+        "第十八回"
+      ]
+    },
+    "huang-ship-lead-sailor-ch19": {
+      "canonicalName": "黄药师座船领航哑仆",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第十九回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第十九回"
+      ]
+    },
+    "huang-ship-sailors-ch19": {
+      "canonicalName": "黄药师座船哑仆",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "操船并侍候宾客，除领航者外无法稳定区分。",
+      "appearanceRefs": [
+        "第十九回"
+      ]
+    },
+    "ouyang-ship-retinue-ch19": {
+      "canonicalName": "欧阳锋船上随从",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "服侍欧阳叔侄、处理蛇群与船务，未给出个人姓名。",
+      "appearanceRefs": [
+        "第十九回"
+      ]
+    },
+    "ouyang-message-maid-ch20": {
+      "canonicalName": "欧阳船传话少女",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十回"
+      ]
+    },
+    "ouyang-white-maids-ch20": {
+      "canonicalName": "欧阳船白衣少女",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "四名少女在船舱服侍，除传话者外无法稳定区分。",
+      "appearanceRefs": [
+        "第二十回"
+      ]
+    },
+    "ouyang-sailors-ch20": {
+      "canonicalName": "欧阳船水手",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "操船、救火与处理沉船，未给出个人姓名。",
+      "appearanceRefs": [
+        "第二十回"
+      ]
+    },
+    "huang-rescue-boatmen-ch20": {
+      "canonicalName": "黄蓉轻舟舟子",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "驾驶轻舟搜寻并救起郭靖等人，未给出姓名。",
+      "appearanceRefs": [
+        "第二十回"
+      ]
+    },
+    "jin-retinue-ch22": {
+      "canonicalName": "完颜洪烈随行亲兵",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随赵王一行迎接欧阳锋并服侍酒宴，未给出个人姓名。",
+      "appearanceRefs": [
+        "第二十二回"
+      ]
+    },
+    "palace-flattering-scholar-ch23": {
+      "canonicalName": "禁宫献诗酸儒",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十三回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十三回"
+      ]
+    },
+    "niujiacun-melon-seller-ch23": {
+      "canonicalName": "牛家村卖瓜村民",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十三回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十三回"
+      ]
+    },
+    "huang-boatman-ch23": {
+      "canonicalName": "黄药师舟子",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十三回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十三回"
+      ]
+    },
+    "palace-guards-servants-ch23": {
+      "canonicalName": "临安禁宫卫士与宫人",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "在御厨、翠寒堂与内库多处出现，无法稳定区分个人身份。",
+      "appearanceRefs": [
+        "第二十三回"
+      ]
+    },
+    "niujiacun-villagers-ch24": {
+      "canonicalName": "牛家村酒食村民",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "为王府一行送酒食，未给出可区分姓名。",
+      "appearanceRefs": [
+        "第二十四回"
+      ]
+    },
+    "fat-beggar-messenger-ch25": {
+      "canonicalName": "丐帮胖传信弟子",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十五回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十五回"
+      ]
+    },
+    "thin-beggar-messenger-ch25": {
+      "canonicalName": "丐帮瘦传信弟子",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十五回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十五回"
+      ]
+    },
+    "jian-elder": {
+      "canonicalName": "简长老",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十六回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十六回",
+        "第二十七回",
+        "第二十八回"
+      ],
+      "aliases": [
+        "东路简长老"
+      ]
+    },
+    "peng-elder": {
+      "canonicalName": "彭长老",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十六回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十六回",
+        "第二十七回",
+        "第二十八回"
+      ]
+    },
+    "liang-elder": {
+      "canonicalName": "梁长老",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十六回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十六回",
+        "第二十七回",
+        "第二十八回"
+      ]
+    },
+    "beggar-gang-disciples-ch26": {
+      "canonicalName": "丐帮岳州集会弟子",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随四大长老赴会与布阵，除具名长老及黎生、余兆兴外不可区分。",
+      "appearanceRefs": [
+        "第二十六回"
+      ]
+    },
+    "beggar-assembly-ch27": {
+      "canonicalName": "轩辕台丐帮群丐",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "参加君山大会、哭祭与布阵，无法逐一区分。",
+      "appearanceRefs": [
+        "第二十七回"
+      ]
+    },
+    "iron-palm-disciples-ch27": {
+      "canonicalName": "铁掌帮弟子",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随裘千仞到轩辕台压阵，未给出个人姓名。",
+      "appearanceRefs": [
+        "第二十七回"
+      ]
+    },
+    "beggar-assembly-ch28": {
+      "canonicalName": "君山丐帮帮众",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "见证打狗棒法、改立帮主并处理后事，无法逐一区分。",
+      "appearanceRefs": [
+        "第二十八回"
+      ]
+    },
+    "iron-palm-disciples-ch28": {
+      "canonicalName": "铁掌峰帮众",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "守卫铁掌峰、放火和搜索闯入者，未给出个人姓名。",
+      "appearanceRefs": [
+        "第二十八回"
+      ]
+    },
+    "yideng-farmer": {
+      "canonicalName": "农夫",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "一灯座下渔樵耕读之农夫，指定版本未称武三通。",
+      "appearanceRefs": [
+        "第二十九回",
+        "第三十回"
+      ]
+    },
+    "yideng-scholar": {
+      "canonicalName": "书生",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "一灯座下渔樵耕读之书生，指定版本正文未称朱子柳。",
+      "appearanceRefs": [
+        "第三十回"
+      ]
+    },
+    "yideng-novice-ch30": {
+      "canonicalName": "一灯座下小沙弥",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十回"
+      ]
+    },
+    "iron-palm-false-mute-boatman-ch31": {
+      "canonicalName": "铁掌帮假哑艄公",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十一回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十一回"
+      ]
+    },
+    "riverside-farmers-ch31": {
+      "canonicalName": "溪边田中农人",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "在穆念慈告警场景的远处劳作，不可区分个人身份。",
+      "appearanceRefs": [
+        "第三十一回"
+      ]
+    },
+    "iron-palm-boatmen-ch32": {
+      "canonicalName": "铁掌帮船夫",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "伪装舟子诱郭黄上船并在险滩加害，未给出姓名。",
+      "appearanceRefs": [
+        "第三十二回"
+      ]
+    },
+    "liang-disciples-runners-ch32": {
+      "canonicalName": "梁子翁夜行弟子",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "两人夜行交谈周伯通中计之事，正文未给出姓名。",
+      "appearanceRefs": [
+        "第三十二回"
+      ]
+    },
+    "liang-disciples-ch33": {
+      "canonicalName": "梁子翁门下弟子",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随梁子翁等围困周伯通与柯镇恶，未给出可区分姓名。",
+      "appearanceRefs": [
+        "第三十三回"
+      ]
+    },
+    "ouyang-slain-scholar-ch34": {
+      "canonicalName": "欧阳锋所杀忠孝书生",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十四回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十四回"
+      ]
+    },
+    "jin-boats-retinue-ch34": {
+      "canonicalName": "金国官船随从",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "乘多艘官船与完颜洪烈一行抵达南湖，未给出个人姓名。",
+      "appearanceRefs": [
+        "第三十四回"
+      ]
+    },
+    "jin-retinue-ch35": {
+      "canonicalName": "完颜洪烈南湖随从",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "二三十人乘船登岸随王府高手行动，未给出个人姓名。",
+      "appearanceRefs": [
+        "第三十五回"
+      ]
+    },
+    "mongol-commanders-ch36": {
+      "canonicalName": "蒙古诸将与军士",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随成吉思汗征金、西征与升帐点将，具名将领已单列。",
+      "appearanceRefs": [
+        "第三十六回"
+      ]
+    },
+    "mongol-camp-guards-ch37": {
+      "canonicalName": "郭靖军营亲卫",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "守卫帅帐、传令并参与攻城，未给出个人姓名。",
+      "appearanceRefs": [
+        "第三十七回"
+      ]
+    },
+    "khwarazm-defenders-ch37": {
+      "canonicalName": "花剌子模守军",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "守卫撒麻尔罕与抵抗蒙古军，无法逐一区分。",
+      "appearanceRefs": [
+        "第三十七回"
+      ]
+    },
+    "li-zhichang": {
+      "canonicalName": "李志常",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十八回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十八回"
+      ]
+    },
+    "xia-zhicheng": {
+      "canonicalName": "夏志诚",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十八回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十八回"
+      ]
+    },
+    "yu-zhike": {
+      "canonicalName": "于志可",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十八回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十八回"
+      ]
+    },
+    "zhang-zhisu": {
+      "canonicalName": "张志素",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十八回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十八回"
+      ]
+    },
+    "wang-zhiming": {
+      "canonicalName": "王志明",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十八回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十八回"
+      ]
+    },
+    "song-defang": {
+      "canonicalName": "宋德方",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十八回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十八回"
+      ]
+    },
+    "qiu-disciples-remaining-ch38": {
+      "canonicalName": "丘处机其余十一名弟子",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "丘处机此行共携十八名弟子，除正文具名七人（含尹志平）外余者不可区分。",
+      "appearanceRefs": [
+        "第三十八回"
+      ]
+    },
+    "beggar-rescue-riders-ch38": {
+      "canonicalName": "黄蓉所率丐帮帮众",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "千余名帮众骑马候于宫外准备救郭靖，未给出个人姓名。",
+      "appearanceRefs": [
+        "第三十八回"
+      ]
+    },
+    "mongol-pursuit-army-ch38": {
+      "canonicalName": "追捕郭靖的蒙古军",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "奉成吉思汗命围捕郭靖，具名将领已单列。",
+      "appearanceRefs": [
+        "第三十八回"
+      ]
+    },
+    "yangguo": {
+      "canonicalName": "杨过",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "穆念慈之子在本回实际出场，郭靖为他取名杨过、字改之。",
+      "appearanceRefs": [
+        "第四十回"
+      ],
+      "aliases": [
+        "杨改之"
+      ]
+    },
+    "genghis-final-hunt-retinue-ch40": {
+      "canonicalName": "成吉思汗末次出猎从军",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随大汗与郭靖谈论英雄功罪，未给出个人姓名。",
+      "appearanceRefs": [
+        "第四十回"
+      ]
+    },
+    "wangchongyang": {
+      "canonicalName": "王重阳",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。",
+      "appearanceRefs": [
+        "第十一回",
+        "第十二回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十五回",
+        "第二十八回",
+        "第三十回",
+        "第三十一回",
+        "第三十四回",
+        "第三十五回"
+      ]
+    },
+    "fengheng": {
+      "canonicalName": "黄夫人",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。",
+      "appearanceRefs": [
+        "第十七回",
+        "第十八回",
+        "第十九回"
+      ]
+    },
+    "wu-mianfeng": {
+      "canonicalName": "武罡风",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。",
+      "appearanceRefs": [
+        "第十回",
+        "第三十回"
+      ]
+    },
+    "feng-mofeng": {
+      "canonicalName": "冯默风",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。",
+      "appearanceRefs": [
+        "第十回",
+        "第三十回"
+      ]
+    },
+    "ke-bixie": {
+      "canonicalName": "柯辟邪",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。",
+      "appearanceRefs": [
+        "第四回"
+      ]
+    },
+    "qiao-zhaizhu": {
+      "canonicalName": "乔寨主",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十二回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十二回"
+      ]
+    },
+    "shi-yanming": {
+      "canonicalName": "石彦明",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "第二十三回密室中的骸骨与金牌可归并为武功大夫石彦明，尸身实际进入场景。",
+      "appearanceRefs": [
+        "第二十三回"
+      ]
+    },
+    "motugen": {
+      "canonicalName": "莫图根",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十七回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十七回"
+      ]
+    },
+    "muhammad-khwarazm": {
+      "canonicalName": "摩诃末",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "花剌子模国王；第三十七回破城时亲自弃城逃走，属实际进入行动链。",
+      "appearanceRefs": [
+        "第三十六回",
+        "第三十七回",
+        "第三十八回"
+      ]
+    },
+    "li-quan": {
+      "canonicalName": "李全",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第四十回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第四十回"
+      ]
+    },
+    "yang-miaozhen": {
+      "canonicalName": "杨妙真",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第四十回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第四十回"
+      ],
+      "aliases": [
+        "杨大小姐"
+      ]
+    },
+    "shangguan-jiannan": {
+      "canonicalName": "上官剑南",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "作为铁掌帮前任帮主及裘千仞之师在帮史和劝诫中被追述，未进入当前场景。",
+      "appearanceRefs": [
+        "第三十二回",
+        "第三十九回"
+      ]
+    },
+    "wang-yanzhang": {
+      "canonicalName": "王彦章",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "只作为铁枪庙所祭五代名将被提及。",
+      "appearanceRefs": [
+        "第三十五回",
+        "第三十六回"
+      ]
+    },
+    "zhao-kuo": {
+      "canonicalName": "赵扩",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "只以当今宁宗之名被完颜洪烈言及。",
+      "appearanceRefs": [
+        "第二回"
+      ]
+    },
+    "huang-shang": {
+      "canonicalName": "黄裳",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "只在九阴真经来历中被追述。",
+      "appearanceRefs": [
+        "第十六回",
+        "第十七回",
+        "第二十五回",
+        "第三十一回"
+      ]
+    },
+    "shi-miyuan": {
+      "canonicalName": "史弥远",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "只以南宋宰相身份被传话或叙述。",
+      "appearanceRefs": [
+        "第十三回",
+        "第十六回",
+        "第二十五回",
+        "第四十回"
+      ]
+    },
+    "li-fu": {
+      "canonicalName": "李福",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "作为李全之兄及忠义军内乱死者被追述。",
+      "appearanceRefs": [
+        "第四十回"
+      ]
+    },
+    "liu-qi": {
+      "canonicalName": "刘锜",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "作为南宋抗金名将被叙述提及。",
+      "appearanceRefs": [
+        "第四十回"
+      ]
+    },
+    "yu-yunwen": {
+      "canonicalName": "虞允文",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "作为南宋抗金名将被叙述提及。",
+      "appearanceRefs": [
+        "第四十回"
+      ]
+    },
+    "zhang-zhijing": {
+      "canonicalName": "张志敬",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "仅在全真教第三代弟子举例中被提及。",
+      "appearanceRefs": [
+        "第三十五回"
+      ]
+    },
+    "wang-zhitan": {
+      "canonicalName": "王志坦",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "仅在全真教第三代弟子举例中被提及。",
+      "appearanceRefs": [
+        "第三十五回"
+      ]
+    },
+    "qi-zhicheng": {
+      "canonicalName": "祁志诚",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "仅在全真教第三代弟子举例中被提及。",
+      "appearanceRefs": [
+        "第三十五回"
+      ]
+    },
+    "zhang-zhixian": {
+      "canonicalName": "张志仙",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "仅在全真教第三代弟子举例中被提及。",
+      "appearanceRefs": [
+        "第三十五回"
+      ]
+    },
+    "zhao-zhijing": {
+      "canonicalName": "赵志敬",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "仅在全真教第三代弟子举例中被提及。",
+      "appearanceRefs": [
+        "第三十五回"
+      ]
+    },
+    "zhen-zhibing": {
+      "canonicalName": "甄志丙",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "仅在全真教第三代弟子举例中被提及，与本版实际行动的尹志平分离。",
+      "appearanceRefs": [
+        "第三十五回"
+      ]
+    },
+    "genghis-scribe-ch36": {
+      "canonicalName": "成吉思汗书记",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十六回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十六回"
+      ]
+    },
+    "qingzhou-gate-officer-ch40": {
+      "canonicalName": "青州守城官",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第四十回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第四十回"
+      ]
+    },
+    "mongol-vanguard-chiliarch-ch40": {
+      "canonicalName": "蒙古先锋千夫长",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第四十回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第四十回"
+      ]
+    },
+    "mongol-rear-myriarch-ch40": {
+      "canonicalName": "蒙古后队万夫长",
+      "entityKind": "unnamed-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第四十回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第四十回"
+      ]
+    }
+  },
+  "sweeps": [
+    {
+      "id": "full-book-reconciliation-1",
+      "focus": "公开人物索引、具名人物、别名和版本消歧反查",
+      "completedAt": "2026-08-27",
+      "baselineAppeared": 148,
+      "addedAppeared": 6,
+      "addedMentionedOnly": 15,
+      "addedCollectives": 0,
+      "additionRate": 0.04054054054054054,
+      "saturated": false,
+      "notes": "新增乔寨主、石彦明、莫图根、摩诃末、李全、杨妙真；新增比例高于1%，因此不计为饱和轮。"
+    },
+    {
+      "id": "full-book-reconciliation-2",
+      "focus": "称谓角色、组合展开、转场与章节尾部独立扫漏",
+      "completedAt": "2026-08-27",
+      "baselineAppeared": 154,
+      "addedAppeared": 4,
+      "addedMentionedOnly": 0,
+      "addedCollectives": 0,
+      "additionRate": 0.025974025974025976,
+      "saturated": false,
+      "notes": "新增西征书记及青州战事三个可区分称谓角色；新增比例高于1%，继续执行两轮独立饱和检查。"
+    },
+    {
+      "id": "saturation-check-1",
+      "focus": "40回首尾、场景转换、人名后缀与未归并称谓再扫",
+      "completedAt": "2026-08-27",
+      "baselineAppeared": 158,
+      "addedAppeared": 0,
+      "addedMentionedOnly": 0,
+      "addedCollectives": 0,
+      "additionRate": 0,
+      "saturated": true,
+      "notes": "无新增实际出场人物。"
+    },
+    {
+      "id": "saturation-check-2",
+      "focus": "已接受身份的全文反查、组合成员和仅提及分层复核",
+      "completedAt": "2026-08-27",
+      "baselineAppeared": 158,
+      "addedAppeared": 0,
+      "addedMentionedOnly": 0,
+      "addedCollectives": 0,
+      "additionRate": 0,
+      "saturated": true,
+      "notes": "连续第二轮无新增实际出场人物，满足低于1%的饱和条件。"
+    }
+  ]
+}

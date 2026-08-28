@@ -4,23 +4,28 @@
  * 风格：宣纸底、墨色五阶、朱砂红唯一强调色、书法标题、竖排点缀
  */
 import { useMemo, useRef, useState } from "react";
-import { Search, ChevronDown, X } from "lucide-react";
+import { Search, ChevronDown, ShieldCheck, X } from "lucide-react";
 import GraphCanvas from "@/components/GraphCanvas";
 import CharacterPanel from "@/components/CharacterPanel";
 import Legend from "@/components/Legend";
 import MusicPlayer from "@/components/MusicPlayer";
 import {
   BOOKS,
-  allCharacters,
+  BOOK_AUDITS,
+  RELATION_STYLES,
   characterMap,
-  getCharactersByBook,
+  getCharacterAliases,
+  getPeopleByBook,
   getRelationsByBook,
+  getVerifiedRelationsByBook,
   type BookId,
+  type RelationType,
 } from "@/data";
 import { Link, useSearchParams } from "react-router-dom";
 import { useDocumentMetadata } from "@/hooks/useDocumentMetadata";
 
 type Filter = BookId | "all";
+type GraphScope = "all" | "core" | "mentioned";
 
 interface HomeProps {
   initialBook?: Filter;
@@ -69,32 +74,92 @@ export default function Home({
     lockBook === "shediao" ? "可搜索、缩放和追踪关系的《射雕英雄传》互动人物图谱。" : "金庸十四部作品人物关系互动图谱。",
   );
   const [searchParams, setSearchParams] = useSearchParams();
+  const initialSelectedId = searchParams.get("character");
   const [bookFilter, setBookFilter] = useState<Filter>(lockBook ?? initialBook);
   const [selectedId, setSelectedId] = useState<string | null>(
-    searchParams.get("character"),
+    initialSelectedId,
   );
   const [query, setQuery] = useState("");
+  const [scopeFilter, setScopeFilter] = useState<GraphScope>(() => {
+    if (lockBook !== "shediao" || !initialSelectedId) return lockBook === "shediao" ? "core" : "all";
+    const initialCharacter = characterMap.get(initialSelectedId);
+    if (initialCharacter?.presence === "mentioned-only") return "mentioned";
+    return initialCharacter?.importance === "secondary" ? "all" : "core";
+  });
+  const [relationTypeFilter, setRelationTypeFilter] = useState<RelationType | "all">("all");
   const graphSectionRef = useRef<HTMLDivElement>(null);
 
-  const characters = useMemo(() => getCharactersByBook(bookFilter), [bookFilter]);
-  const relations = useMemo(() => getRelationsByBook(bookFilter), [bookFilter]);
+  const baseCharacters = useMemo(
+    () => getPeopleByBook(bookFilter),
+    [bookFilter],
+  );
+  const characters = useMemo(() => {
+    if (lockBook !== "shediao") return baseCharacters;
+    if (scopeFilter === "core") {
+      return baseCharacters.filter(
+        (character) =>
+          character.importance !== "secondary" &&
+          character.presence !== "mentioned-only",
+      );
+    }
+    if (scopeFilter === "mentioned") {
+      return baseCharacters.filter(
+        (character) => character.presence === "mentioned-only",
+      );
+    }
+    return baseCharacters.filter(
+      (character) => character.presence !== "mentioned-only",
+    );
+  }, [baseCharacters, lockBook, scopeFilter]);
+  const relationPool = useMemo(() => lockBook === "shediao"
+    ? getVerifiedRelationsByBook("shediao")
+    : getRelationsByBook(bookFilter), [bookFilter, lockBook]);
+  const availableRelationTypes = useMemo(
+    () => [...new Set<RelationType>(relationPool.map((relation) => relation.type))]
+      .sort((left, right) => RELATION_STYLES[left].label.localeCompare(RELATION_STYLES[right].label, "zh-CN")),
+    [relationPool],
+  );
+  const panelRelations = useMemo(
+    () => relationPool.filter(
+      (relation) => relationTypeFilter === "all" || relation.type === relationTypeFilter,
+    ),
+    [relationPool, relationTypeFilter],
+  );
+  const relations = useMemo(() => {
+    const visibleIds = new Set(characters.map((character) => character.id));
+    return panelRelations.filter(
+      (relation) =>
+        visibleIds.has(relation.source) && visibleIds.has(relation.target),
+    );
+  }, [characters, panelRelations]);
+  const coreCount = baseCharacters.filter(
+    (character) =>
+      character.importance !== "secondary" &&
+      character.presence !== "mentioned-only",
+  ).length;
+  const appearingCount = baseCharacters.filter(
+    (character) => character.presence === "appeared",
+  ).length;
+  const mentionedCount = baseCharacters.filter(
+    (character) => character.presence === "mentioned-only",
+  ).length;
 
   const searchResults = useMemo(() => {
     const q = query.trim();
     if (!q) return [];
-    return allCharacters
+    return baseCharacters
       .filter(
         (c) =>
           c.name.includes(q) ||
-          (c.alias && c.alias.includes(q)) ||
+          getCharacterAliases(c).some((alias) => alias.includes(q)) ||
           c.faction.includes(q),
       )
       .slice(0, 8);
-  }, [query]);
+  }, [baseCharacters, query]);
 
   const selectedChar = selectedId
-    ? (characters.find((character) => character.id === selectedId) ??
-      characterMap.get(selectedId) ??
+    ? (baseCharacters.find((character) => character.id === selectedId) ??
+      (lockBook ? null : characterMap.get(selectedId)) ??
       null)
     : null;
 
@@ -102,8 +167,18 @@ export default function Home({
   const handleNavigate = (id: string) => {
     const c = characterMap.get(id);
     if (!c) return;
-    if (bookFilter !== "all" && !c.books.includes(bookFilter)) {
+    if (!lockBook && bookFilter !== "all" && !c.books.includes(bookFilter)) {
       setBookFilter("all");
+    }
+    const bookCharacter = baseCharacters.find((character) => character.id === id);
+    if (lockBook === "shediao") {
+      setScopeFilter(
+        bookCharacter?.presence === "mentioned-only"
+          ? "mentioned"
+          : bookCharacter?.importance === "secondary"
+            ? "all"
+            : "core",
+      );
     }
     setSelectedId(id);
     setSearchParams({ character: id }, { replace: true });
@@ -120,6 +195,7 @@ export default function Home({
   };
 
   const totalRelations = useMemo(() => getRelationsByBook("all").length, []);
+  const totalPeople = getPeopleByBook("all").length;
 
   return (
     <div className="min-h-screen bg-background text-foreground font-serif-sc">
@@ -190,15 +266,21 @@ export default function Home({
               看尽江湖恩怨
             </h1>
 
-            <div className="mt-10 flex items-center gap-5">
+            <div className="mt-10 flex flex-wrap items-center gap-4">
               <button
                 onClick={scrollToGraph}
                 className="seal-chip rounded-sm bg-primary px-8 py-3.5 text-[15px] tracking-[0.2em] text-primary-foreground shadow-md shadow-primary/25 transition-all hover:shadow-lg hover:shadow-primary/30"
               >
                 展开图卷
               </button>
+              <Link
+                to="/game"
+                className="seal-chip rounded-sm border border-primary/45 bg-[#f8f1e5]/80 px-7 py-3.5 text-[15px] tracking-[0.2em] text-primary transition-colors hover:bg-primary/5"
+              >
+                江湖试炼
+              </Link>
               <div className="text-xs leading-relaxed tracking-wider text-muted-foreground">
-                {allCharacters.length} 位人物
+                {totalPeople} 位人物
                 <span className="mx-2 text-border">·</span>
                 {totalRelations} 段因缘
               </div>
@@ -300,8 +382,72 @@ export default function Home({
             })}
           </div>}
 
+          <div className={`pointer-events-auto flex w-full flex-col gap-2 sm:w-auto sm:items-end ${lockBook ? "sm:ml-auto" : ""}`}>
+            {lockBook === "shediao" && (
+              <div className="flex border border-border bg-[#f7f3e9]/95 p-1 text-xs shadow-sm" aria-label="人物显示范围">
+                {([
+                  ["core", `核心 ${coreCount}`],
+                  ["all", `全部出场 ${appearingCount}`],
+                  ["mentioned", `仅被提及 ${mentionedCount}`],
+                ] as const).map(([scope, label]) => (
+                  <button
+                    key={scope}
+                    onClick={() => {
+                      setScopeFilter(scope);
+                      handleSelect(null);
+                    }}
+                    className={`px-3 py-1.5 tracking-wider transition-colors ${
+                      scopeFilter === scope
+                        ? "bg-primary text-primary-foreground"
+                        : "text-muted-foreground hover:text-primary"
+                    }`}
+                    aria-pressed={scopeFilter === scope}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+            )}
+
+            {lockBook === "shediao" && (
+              <div className="flex w-full items-start gap-2 sm:justify-end">
+                <label className="sr-only" htmlFor="shediao-relation-filter">关系类型筛选</label>
+                <select
+                  id="shediao-relation-filter"
+                  aria-label="关系类型筛选"
+                  value={relationTypeFilter}
+                  onChange={(event) => setRelationTypeFilter(event.target.value as RelationType | "all")}
+                  className="min-w-0 flex-1 border border-border bg-[#f7f3e9]/95 px-3 py-2 text-xs text-foreground shadow-sm outline-none focus:border-primary sm:flex-none"
+                >
+                  <option value="all">全部关系 · {relationPool.length}</option>
+                  {availableRelationTypes.map((type) => (
+                    <option key={type} value={type}>
+                      {RELATION_STYLES[type].label} · {relationPool.filter((relation) => relation.type === type).length}
+                    </option>
+                  ))}
+                </select>
+                <details className="group relative shrink-0">
+                  <summary className="flex cursor-pointer list-none items-center gap-1.5 border border-border bg-[#f7f3e9]/95 px-3 py-2 text-xs text-muted-foreground shadow-sm hover:text-primary">
+                    <ShieldCheck size={14} /> 审计说明
+                  </summary>
+                  <div className="absolute right-0 top-full z-40 mt-1 w-72 border border-border bg-[#f7f3e9] p-4 text-xs leading-6 shadow-xl">
+                    <strong className="block text-sm text-foreground">指定版本核验完成</strong>
+                    <p className="mt-1 text-muted-foreground">{BOOK_AUDITS.shediao.edition}</p>
+                    <dl className="mt-3 grid grid-cols-2 gap-x-4 gap-y-1">
+                      <dt className="text-muted-foreground">逐回审计</dt><dd>{BOOK_AUDITS.shediao.unitsAudited}/{BOOK_AUDITS.shediao.unitsTotal} 回</dd>
+                      <dt className="text-muted-foreground">实际出场</dt><dd>{appearingCount} 人</dd>
+                      <dt className="text-muted-foreground">仅被提及</dt><dd>{mentionedCount} 人</dd>
+                      <dt className="text-muted-foreground">未决身份</dt><dd>{BOOK_AUDITS.shediao.unresolved}</dd>
+                      <dt className="text-muted-foreground">饱和扫漏</dt><dd>最后两轮 0 / 0</dd>
+                    </dl>
+                    <p className="mt-3 border-t border-border pt-3 text-muted-foreground">原著只在本地用于审计，不进入网站、仓库或部署产物。</p>
+                  </div>
+                </details>
+              </div>
+            )}
+
           {/* 搜索 */}
-          <div className="pointer-events-auto relative w-full sm:w-72">
+          <div className="relative w-full sm:w-72">
             <div
               className="flex items-center gap-2 border border-border bg-[#f7f3e9]/95 px-3.5 py-2.5 backdrop-blur-sm transition-colors focus-within:border-primary/60"
               style={{
@@ -347,6 +493,7 @@ export default function Home({
                 ))}
               </ul>
             )}
+          </div>
           </div>
         </div>
 
@@ -404,7 +551,7 @@ export default function Home({
         {/* 人物详情卷轴 */}
         <CharacterPanel
           character={selectedChar}
-          bookFilter={bookFilter}
+          relations={panelRelations}
           onClose={() => handleSelect(null)}
           onNavigate={handleNavigate}
         />
@@ -418,8 +565,9 @@ export default function Home({
             飞雪连天射白鹿，笑书神侠倚碧鸳
           </p>
           <p className="max-w-xl text-xs leading-relaxed tracking-wider text-muted-foreground">
-            本站人物与关系资料整理自金庸先生《天龙八部》《射雕英雄传》《神雕侠侣》《倚天屠龙记》《笑傲江湖》《鹿鼎记》等十四部经典作品，
-            特对各书中不显山不露水、却至关紧要的草莽群雄与世外高手进行了数据完备，致敬查良镛先生笔下波澜壮阔的侠义江湖。
+            {lockBook === "shediao"
+              ? "《射雕英雄传》已按用户提供的指定版本完成 40 回逐回审计、身份归并与两轮零新增扫漏；人物与关系均保留章节依据，不宣称超出该版本和审计口径的绝对零遗漏。"
+              : "本站覆盖金庸十四部经典作品；除《射雕英雄传》外，其余作品目前仍为人物与关系种子图谱，须按指定版本逐章审计后才会标记为完整。"}
           </p>
         </div>
       </footer>

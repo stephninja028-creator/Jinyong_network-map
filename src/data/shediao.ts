@@ -172,6 +172,14 @@ export const shediaoCharacters: Character[] = [
     bio: "王重阳师弟，天真烂漫的「老顽童」。被黄药师囚于桃花岛十五年，自创空明拳与双手互搏。与郭靖结为兄弟。与瑛姑一段孽缘生下一子。武痴本色，无意间武功已臻天下第一之境。",
     books: ["shediao", "shendiao"],
     importance: "major",
+    profiles: {
+      shediao: {
+        faction: "全真教",
+        role: "王重阳师弟 · 老顽童",
+        skills: ["空明拳", "双手互搏", "九阴真经"],
+        bio: "王重阳师弟，天真烂漫的「老顽童」。被黄药师困在桃花岛十五年，自创空明拳与双手互搏；与郭靖结为兄弟，并把自己与瑛姑、一灯之间的旧事带回江湖。",
+      },
+    },
   },
   {
     id: "qiuchuji",
@@ -183,6 +191,12 @@ export const shediaoCharacters: Character[] = [
     bio: "全真七子中武功最强、性情最烈者。牛家村与郭杨两家结缘，为两家孩子取名「靖」「康」以志靖康之耻。与江南七怪十八年之约成就一段江湖佳话。杨康之师。",
     books: ["shediao", "shendiao"],
     importance: "major",
+    entityKind: "named-person",
+    presence: "appeared",
+    clusterIds: ["quanzhen"],
+    firstAppearance: "第一回",
+    appearanceRefs: ["第一回"],
+    auditStatus: "candidate",
   },
   {
     id: "mayu",
@@ -238,6 +252,14 @@ export const shediaoCharacters: Character[] = [
     bio: "全真七子之一，性情耿直，随同门以天罡北斗阵应对强敌。其后开创华山派一脉，是全真武学向后世流传的重要人物。",
     books: ["shediao", "shendiao"],
     importance: "secondary",
+    profiles: {
+      shediao: {
+        faction: "全真教",
+        role: "全真七子之一",
+        skills: ["全真剑法", "天罡北斗阵"],
+        bio: "全真七子之一，道号广宁子。随同门以天罡北斗阵应对黄药师、欧阳锋等强敌，是维系全真教门人协作的重要一员。",
+      },
+    },
   },
   // ============ 江南七怪 ============
   {
@@ -250,6 +272,14 @@ export const shediaoCharacters: Character[] = [
     bio: "江南七怪之首，双目失明而侠肝义胆。为践与丘处机之约，赴蒙古寻郭靖授艺十余年。桃花岛惨案中六位弟妹罹难，仅他一人幸存。嫉恶如仇，晚年守护郭家后人。",
     books: ["shediao", "shendiao"],
     importance: "major",
+    profiles: {
+      shediao: {
+        faction: "江南七怪",
+        role: "江南七怪之首 · 郭靖之师",
+        skills: ["降魔杖法", "毒菱"],
+        bio: "江南七怪之首，双目失明而侠肝义胆。为践与丘处机之约，赴蒙古寻郭靖并授艺十余年；桃花岛惨案后成为七怪中唯一幸存者，仍以刚烈性情追查真相。",
+      },
+    },
   },
   {
     id: "zhucong",
@@ -320,11 +350,25 @@ export const shediaoCharacters: Character[] = [
   {
     id: "wanyanhonglie",
     name: "完颜洪烈",
+    alias: "颜烈 · 金国六王爷",
+    aliases: ["颜烈", "赵王", "六王爷"],
     faction: "金国",
     role: "金国六王爷 · 赵王",
     bio: "金国六王爷，觊觎包惜弱美色而设计害死杨铁心（未遂）、郭啸天，娶包惜弱为妃，抚养杨康十八年。图谋夺取《武穆遗书》灭宋。最终兵败被擒处死。",
     books: ["shediao"],
     importance: "major",
+    entityKind: "named-person",
+    presence: "appeared",
+    firstAppearance: "第一回",
+    appearanceRefs: ["第一回"],
+    auditStatus: "candidate",
+    evidence: [
+      {
+        ref: "第一回",
+        kind: "appears",
+        note: "以颜烈身份进入牛家村事件，并将包惜弱带离。",
+      },
+    ],
   },
   {
     id: "ouyangke",
@@ -369,6 +413,14 @@ export const shediaoCharacters: Character[] = [
     bio: "铁掌帮帮主，武功直迫五绝。打伤瑛姑之子，铸成大错。华山论剑之际被洪七公一番义正辞严喝破心防，随一灯大师出家，法号慈恩。",
     books: ["shediao", "shendiao"],
     importance: "major",
+    profiles: {
+      shediao: {
+        faction: "铁掌帮",
+        role: "铁掌帮帮主",
+        skills: ["铁掌功", "水上飘轻功"],
+        bio: "铁掌帮帮主，号称「铁掌水上飘」，武功直迫五绝。曾重伤瑛姑之子，又与完颜洪烈合作；第二次华山论剑时被洪七公喝破心防，终于正视自己一生所为。",
+      },
+    },
   },
   {
     id: "yinggu",
@@ -380,8 +432,62 @@ export const shediaoCharacters: Character[] = [
     bio: "本为南帝段智兴之妃刘瑛，与周伯通相恋生子。孩子被裘千仞打伤，段智兴拒救而夭，从此隐居黑沼苦研奇门之术，一心复仇。半生怨恨终在一灯的慈悲中化解。",
     books: ["shediao", "shendiao"],
     importance: "major",
+    profiles: {
+      shediao: {
+        faction: "黑沼",
+        role: "南帝旧妃 · 神算子",
+        skills: ["泥鳅功", "奇门算学"],
+        bio: "本为大理皇妃刘瑛，与周伯通相恋生子。孩子遭裘千仞重伤、一灯未施救而夭后，她隐居黑沼钻研奇门术数，一心寻找一灯复仇。",
+      },
+    },
   },
   // ============ 亲族与其他 ============
+  {
+    id: "zhang-shiwu",
+    name: "张十五",
+    faction: "民间",
+    role: "说话艺人",
+    bio: "途经牛家村的说话艺人，以《叶三姐节烈记》和宋金旧事引出乱世背景。他受郭啸天、杨铁心邀请饮酒议论时局，是全书第一个被明确点名并进入场景的人物。",
+    books: ["shediao"],
+    importance: "secondary",
+    entityKind: "named-person",
+    presence: "appeared",
+    clusterIds: ["niujiacun"],
+    firstAppearance: "第一回",
+    lastAppearance: "第一回",
+    appearanceRefs: ["第一回"],
+    auditStatus: "candidate",
+    evidence: [
+      {
+        ref: "第一回",
+        kind: "appears",
+        note: "在牛家村说书并与郭啸天、杨铁心饮酒谈论宋金旧事。",
+      },
+    ],
+  },
+  {
+    id: "wang-daoqian",
+    name: "王道乾",
+    faction: "南宋使臣 / 金国奸细",
+    role: "通敌官员",
+    bio: "奉命出使金国后暗中通敌，被丘处机追踪诛杀。其首级与心肝被带到牛家村，导致丘处机与郭啸天、杨铁心最初发生误会。",
+    books: ["shediao"],
+    importance: "secondary",
+    entityKind: "named-person",
+    presence: "appeared",
+    clusterIds: ["song-court"],
+    firstAppearance: "第一回",
+    lastAppearance: "第一回",
+    appearanceRefs: ["第一回"],
+    auditStatus: "candidate",
+    evidence: [
+      {
+        ref: "第一回",
+        kind: "appears",
+        note: "被丘处机诛杀后以遗体进入场景，其通敌身份由丘处机说明。",
+      },
+    ],
+  },
   {
     id: "guoxiaotian",
     name: "郭啸天",
@@ -391,6 +497,12 @@ export const shediaoCharacters: Character[] = [
     bio: "梁山好汉地佑星赛仁贵郭盛之后，与杨铁心结义。牛家村惨案中被完颜洪烈勾结官兵杀害，忠义传家。",
     books: ["shediao"],
     importance: "secondary",
+    entityKind: "named-person",
+    presence: "appeared",
+    clusterIds: ["niujiacun"],
+    firstAppearance: "第一回",
+    appearanceRefs: ["第一回"],
+    auditStatus: "candidate",
   },
   {
     id: "liping",
@@ -400,6 +512,12 @@ export const shediaoCharacters: Character[] = [
     bio: "郭啸天之妻，怀着郭靖逃亡至蒙古草原，含辛茹苦抚养其成人。为不使儿子受成吉思汗胁迫，自尽明志，刚烈过人。",
     books: ["shediao"],
     importance: "secondary",
+    entityKind: "named-person",
+    presence: "appeared",
+    clusterIds: ["niujiacun"],
+    firstAppearance: "第一回",
+    appearanceRefs: ["第一回"],
+    auditStatus: "candidate",
   },
   {
     id: "yangtiexin",
@@ -411,6 +529,12 @@ export const shediaoCharacters: Character[] = [
     bio: "杨家将之后，与郭啸天结义。牛家村之变后流落江湖，化名穆易，携养女穆念慈以比武招亲寻妻。十八年后与包惜弱重逢，双双自尽殉情。",
     books: ["shediao"],
     importance: "secondary",
+    entityKind: "named-person",
+    presence: "appeared",
+    clusterIds: ["niujiacun"],
+    firstAppearance: "第一回",
+    appearanceRefs: ["第一回"],
+    auditStatus: "candidate",
   },
   {
     id: "baoxiruo",
@@ -420,6 +544,12 @@ export const shediaoCharacters: Character[] = [
     bio: "杨铁心之妻，心善貌美，曾救下受伤的完颜洪烈，反致家破人亡。被骗嫁入赵王府十八年，始终不忘故夫。与杨铁心重逢后殉情自尽。",
     books: ["shediao"],
     importance: "secondary",
+    entityKind: "named-person",
+    presence: "appeared",
+    clusterIds: ["niujiacun"],
+    firstAppearance: "第一回",
+    appearanceRefs: ["第一回"],
+    auditStatus: "candidate",
   },
   {
     id: "chengjisihan",
@@ -467,6 +597,12 @@ export const shediaoCharacters: Character[] = [
     bio: "黄药师大弟子曲灵风的遗孤，智力如孩童。目睹铁枪庙之变，成为神雕中杨过探寻父亲死因的关键证人。",
     books: ["shediao", "shendiao"],
     importance: "secondary",
+    entityKind: "named-person",
+    presence: "appeared",
+    clusterIds: ["taohua-island", "niujiacun"],
+    firstAppearance: "第一回",
+    appearanceRefs: ["第一回"],
+    auditStatus: "candidate",
   },
   {
     id: "lumaofeng",
@@ -490,6 +626,14 @@ export const shediaoCharacters: Character[] = [
     bio: "归云庄庄主陆乘风之子，师从仙霞派枯木大师。行侠仗义，统领太湖群雄。在黄蓉撮合下，与程瑶迦结为夫妇。后被黄药师破例收为桃花岛门下第三代弟子，打破了旧规。",
     books: ["shediao", "shendiao"],
     importance: "secondary",
+    profiles: {
+      shediao: {
+        faction: "归云庄 / 仙霞派",
+        role: "归云庄少庄主",
+        skills: ["劈空掌", "仙霞派武功"],
+        bio: "陆乘风之子，师从仙霞派枯木大师，统领太湖群雄抗金。经黄蓉撮合与程瑶迦结为夫妇，后来获黄药师认可，续上桃花岛一门的传承。",
+      },
+    },
   },
   {
     id: "cheng-yaojia",
@@ -500,6 +644,14 @@ export const shediaoCharacters: Character[] = [
     bio: "宝应程家大小姐，师承全真教清静散人孙不二。曾遭欧阳克强掳，幸得郭靖、黄蓉行侠仗义相救，自此深念郭靖。后与归云庄少主陆冠英巧遇相识，在洪七公、黄蓉主持下结为连理。",
     books: ["shediao", "shendiao"],
     importance: "secondary",
+    profiles: {
+      shediao: {
+        faction: "全真教 / 宝应程家",
+        role: "孙不二弟子 · 程家小姐",
+        skills: ["全真剑法"],
+        bio: "宝应程家小姐，师从全真教孙不二。曾遭欧阳克强掳，得郭靖、黄蓉相救；后来与陆冠英相识，在洪七公与黄蓉主持下结为夫妇。",
+      },
+    },
   },
   {
     id: "sun-buer",
@@ -511,6 +663,14 @@ export const shediaoCharacters: Character[] = [
     bio: "全真教创教祖师王重阳的弟子，全真七子中唯一的女性，出家前为马钰之妻。绰号「清静散人」，执掌清静派。门下有程瑶迦等弟子，为人刚直端严。",
     books: ["shediao", "shendiao"],
     importance: "secondary",
+    profiles: {
+      shediao: {
+        faction: "全真教",
+        role: "全真七子之一 · 程瑶迦之师",
+        skills: ["全真剑法", "同归剑法"],
+        bio: "全真七子中唯一的女性，道号清静散人，出家前与马钰为夫妻。她性情刚直端严，收程瑶迦为徒，并与同门共同维护全真教。",
+      },
+    },
   },
   {
     id: "qu-lingfeng",
@@ -522,6 +682,13 @@ export const shediaoCharacters: Character[] = [
     bio: "黄药师大弟子，武功绝顶，深得师父器重。因陈玄风盗经事件受株连打断双腿、逐出岛去。化名曲三隐居牛家村，常夜入大内潜盗字画珍奇，欲献于师父消气复门。后与大内御前侍卫石彦明在密室同归于尽，遗下幼女傻姑。",
     books: ["shediao"],
     importance: "secondary",
+    aliases: ["曲三"],
+    entityKind: "named-person",
+    presence: "appeared",
+    clusterIds: ["taohua-island", "niujiacun"],
+    firstAppearance: "第一回",
+    appearanceRefs: ["第一回"],
+    auditStatus: "candidate",
   },
   {
     id: "duan-tiande",
@@ -531,6 +698,12 @@ export const shediaoCharacters: Character[] = [
     bio: "大宋临安府管军千总。受完颜洪烈重金贿赂，带领宋兵在牛家村捕杀郭杨两家，亲手杀害郭啸天。挟持孕中的李萍一路逃亡，行径卑劣狡诈。后投靠大金做马前卒，最终在嘉兴铁枪庙中，被探得真相的杨康一掌毙命。",
     books: ["shediao"],
     importance: "secondary",
+    entityKind: "named-person",
+    presence: "appeared",
+    clusterIds: ["song-court"],
+    firstAppearance: "第一回",
+    appearanceRefs: ["第一回"],
+    auditStatus: "candidate",
   },
   {
     id: "qiu-qianzhang",
@@ -562,6 +735,14 @@ export const shediaoCharacters: Character[] = [
     bio: "黄河帮帮主，绰号「鬼门龙王」，手下黄河四鬼名噪一时。为完颜洪烈麾下大将，心狠手辣。在铁枪庙中因杨康中毒发狂，其毒血沾染沙通天手腕，幸得欧阳锋砍断一臂保命。后被全真教囚于重阳宫面壁，终在神雕后期重获自由，改过自新。",
     books: ["shediao", "shendiao"],
     importance: "secondary",
+    profiles: {
+      shediao: {
+        faction: "金国赵王府 / 黄河帮",
+        role: "黄河帮帮主 · 赵王府高手",
+        skills: ["黄河帮武功"],
+        bio: "黄河帮帮主，绰号「鬼门龙王」，手下有黄河四鬼。受完颜洪烈招揽后多次与郭靖、黄蓉及全真教为敌，是赵王府江湖势力的重要打手。",
+      },
+    },
   },
   {
     id: "peng-lianhu",
@@ -573,6 +754,14 @@ export const shediaoCharacters: Character[] = [
     bio: "人称「千手人屠」，北方黑道首领，行劫四海。完颜洪烈招揽的骨干高手，轻功暗器极高。铁枪庙后被全真教终生禁锢在重阳宫，神雕后期逃脱，遇到杨过，终明善恶大义。",
     books: ["shediao", "shendiao"],
     importance: "secondary",
+    profiles: {
+      shediao: {
+        faction: "金国赵王府 / 江湖",
+        role: "黑道高手 · 赵王府门客",
+        skills: ["五行夺命枪", "毒针暗器"],
+        bio: "人称「千手人屠」，是完颜洪烈招揽的赵王府高手之一。善使枪法与暗器，行事狡黠狠辣，多次参与围攻郭靖、黄蓉等人。",
+      },
+    },
   },
   {
     id: "lingzhi-shangren",
@@ -584,6 +773,14 @@ export const shediaoCharacters: Character[] = [
     bio: "西藏密宗僧人，身披红袍，武功诡异。依附完颜洪烈，争强好胜且愚钝傲慢，屡次对全真、五绝等顶尖高手不敬，反遭重创。最终与沙通天等同囚于全真教重阳宫，晚年安分守己。",
     books: ["shediao", "shendiao"],
     importance: "secondary",
+    profiles: {
+      shediao: {
+        faction: "金国赵王府 / 西藏密宗",
+        role: "西藏僧人 · 赵王府门客",
+        skills: ["西藏大手印", "毒砂掌"],
+        bio: "来自西藏的红袍僧人，以大手印等功夫见长。受完颜洪烈招揽进入赵王府，争强好胜，多次卷入围攻郭靖、黄蓉与全真教人物的冲突。",
+      },
+    },
   },
   {
     id: "fengheng",
@@ -623,6 +820,14 @@ export const shediaoCharacters: Character[] = [
     bio: "丐帮污衣派长老，忠直刚毅，嫉恶如仇。深得洪七公、黄蓉器重，一直辅佐郭靖守卫襄阳。黄蓉退位后接任丐帮第二十代帮主，因资质有限只学会了打狗棒法的心法口诀和部分招式。后被霍都（化名何师我）暗算杀害，夺走了打狗棒，其死引发了杨过大闹襄阳送贺礼的一幕。",
     books: ["shediao", "shendiao"],
     importance: "major",
+    profiles: {
+      shediao: {
+        faction: "丐帮污衣派",
+        role: "丐帮长老",
+        skills: [],
+        bio: "丐帮污衣派长老，忠直刚毅。在帮主之争中支持黄蓉、反对杨康；后来又在蒙古西征军中传递消息，帮助郭靖与黄蓉重新取得联系。",
+      },
+    },
   },
   {
     id: "li-sheng",
@@ -726,11 +931,22 @@ export const shediaoCharacters: Character[] = [
   },
   {
     id: "boorchu",
+    name: "博尔朮",
+    alias: "博尔术",
+    faction: "蒙古",
+    role: "蒙古四杰之一 · 铁木真好友",
+    skills: ["精擅弓马"],
+    bio: "铁木真好友与蒙古四杰之一。第三回奉命与赤老温率队向北诱敌，第四回与木华黎、博尔忽、赤老温一同入帐；指定版本写作博尔朮，不是拖雷之师博尔忽。",
+    books: ["shediao"],
+    importance: "secondary",
+  },
+  {
+    id: "borokhula",
     name: "博尔忽",
     faction: "蒙古",
-    role: "蒙古大将 · 拖雷之师",
+    role: "蒙古四杰之一 · 拖雷之师",
     skills: ["精擅弓马"],
-    bio: "铁木真麾下大将，也是拖雷的师父。拖雷失踪时，他因未能看护好弟子而惶恐请命寻找；此后随铁木真征战，是蒙古阵营的重要将领之一。",
+    bio: "铁木真麾下大将、蒙古四杰之一，也是拖雷的师父。拖雷失踪时，他因未能看护好弟子而请命寻找；原种子数据曾误与博尔朮合并，现按指定版本拆分。",
     books: ["shediao"],
     importance: "secondary",
   },
@@ -781,9 +997,26 @@ export const shediaoRelations: Relation[] = [
   { source: "yangtiexin", target: "munianci", type: "family", label: "养父女" },
   { source: "huangyaoshi", target: "huangrong", type: "family", label: "父女" },
   { source: "wanyanhonglie", target: "yangkang", type: "family", label: "养父子" },
-  { source: "wanyanhonglie", target: "baoxiruo", type: "family", label: "强娶" },
+  {
+    source: "wanyanhonglie",
+    target: "baoxiruo",
+    type: "family",
+    label: "欺骗并强娶",
+    detail: "以颜烈身份隐瞒真相，利用牛家村之变带走包惜弱，后来将她安置于赵王府。",
+    confidence: 5,
+    evidenceRefs: ["第一回"],
+  },
   { source: "wanyanhonglie", target: "guoxiaotian", type: "enemy", label: "灭门元凶" },
   { source: "wanyanhonglie", target: "yangtiexin", type: "enemy", label: "夺妻之仇" },
+  {
+    source: "qiuchuji",
+    target: "wang-daoqian",
+    type: "enemy",
+    label: "追杀通敌者",
+    detail: "丘处机追踪并诛杀暗中勾结金人的王道乾。",
+    confidence: 5,
+    evidenceRefs: ["第一回"],
+  },
   // 师承
   { source: "hongqigong", target: "guojing", type: "master", label: "传降龙十八掌" },
   { source: "hongqigong", target: "huangrong", type: "master", label: "传打狗棒法·授帮主位" },
@@ -853,7 +1086,15 @@ export const shediaoRelations: Relation[] = [
 
   // 惨案恩怨线
   { source: "wanyanhonglie", target: "duan-tiande", type: "ally", label: "勾结指使" },
-  { source: "duan-tiande", target: "guoxiaotian", type: "enemy", label: "杀害" },
+  {
+    source: "duan-tiande",
+    target: "guoxiaotian",
+    type: "enemy",
+    label: "杀害",
+    detail: "段天德率官兵围捕郭杨两家，并在郭啸天受缚后将其重创致死。",
+    confidence: 5,
+    evidenceRefs: ["第一回"],
+  },
   { source: "duan-tiande", target: "liping", type: "enemy", label: "挟持逃亡" },
   { source: "yangkang", target: "duan-tiande", type: "enemy", label: "一掌击毙" },
 
@@ -901,6 +1142,8 @@ export const shediaoRelations: Relation[] = [
   { source: "senggum", target: "dushi", type: "family", label: "父子" },
   { source: "dushi", target: "huazheng", type: "lover", label: "婚约（未果）" },
   { source: "chengjisihan", target: "boorchu", type: "ally", label: "股肱之臣" },
+  { source: "chengjisihan", target: "borokhula", type: "ally", label: "股肱之臣" },
+  { source: "borokhula", target: "tuolei", type: "master", label: "师徒" },
   { source: "chengjisihan", target: "muqali", type: "ally", label: "股肱之臣" },
   { source: "kumu", target: "lu-guanying", type: "master", label: "师徒" },
   { source: "jiaomu", target: "kumu", type: "friend", label: "师门旧交" },

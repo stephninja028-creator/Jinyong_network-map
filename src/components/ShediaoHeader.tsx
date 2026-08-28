@@ -4,6 +4,7 @@ const navigation = [
   { to: "/shediao", label: "卷首" },
   { to: "/shediao/map", label: "人物图谱" },
   { to: "/shediao/topics/five-greats", label: "天下五绝" },
+  { to: "/game/shediao", label: "十问江湖" },
 ];
 
 export function ShediaoHeader() {
@@ -30,7 +31,10 @@ export function ShediaoHeader() {
           ))}
           <Link to="/" className="border-l border-border pl-5 text-muted-foreground hover:text-foreground">金庸宇宙</Link>
         </nav>
-        <Link to="/shediao/map" className="rounded-sm bg-primary px-3 py-2 text-xs tracking-widest text-primary-foreground sm:hidden">开图</Link>
+        <div className="flex items-center gap-2 sm:hidden">
+          <Link to="/shediao/map" className="border border-primary/35 px-2.5 py-2 text-[11px] tracking-widest text-primary">图谱</Link>
+          <Link to="/game/shediao" className="rounded-sm bg-primary px-2.5 py-2 text-[11px] tracking-widest text-primary-foreground">闯关</Link>
+        </div>
       </div>
     </header>
   );

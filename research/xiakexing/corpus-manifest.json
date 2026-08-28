@@ -1,0 +1,18 @@
+{
+  "work": "侠客行",
+  "creator": "金庸",
+  "edition": "第三次修订文本（世纪新修版体系；版权页待确认）",
+  "corpusAccess": "user-supplied-full-text",
+  "sourceFileName": "金庸-侠客行txt全本精校版.txt",
+  "sourceFormat": "txt",
+  "sourceEncoding": "gb18030",
+  "sourceSha256": "c1713bd6b9fc39c95d3efa45718ba0efdfd2b67f86d3e82d063910d64912fca6",
+  "sourceBytes": 771151,
+  "rawTextStoredInRepository": false,
+  "unitName": "回",
+  "unitsTotal": 20,
+  "unitsAudited": 0,
+  "inclusionRule": "在所选版本正文中进入场景、具有行动/对白或可被独立区分的人物。",
+  "exclusionRule": "仅被引用而未进入场景的人物、不可区分人群及作者评论不计入出场分母。",
+  "generatedAt": "2026-08-27T04:27:43.760Z"
+}

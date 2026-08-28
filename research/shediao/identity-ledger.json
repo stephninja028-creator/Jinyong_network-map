@@ -1,5 +1,5 @@
 {
-  "status": "machine-candidates-extracted",
+  "status": "verified",
   "candidates": [
     {
       "observedName": "郭靖",
@@ -8,9 +8,12 @@
       "aliases": [
         "北侠"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第一回",
         "第三回",
@@ -51,7 +54,8 @@
         "第三十八回",
         "第三十九回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "黄蓉",
@@ -60,9 +64,12 @@
       "aliases": [
         "女中诸葛"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第七回",
         "第八回",
@@ -98,7 +105,8 @@
         "第三十八回",
         "第三十九回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "杨康",
@@ -108,9 +116,12 @@
         "完颜康",
         "小王爷"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第一回",
         "第四回",
@@ -145,16 +156,20 @@
         "第三十八回",
         "第三十九回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "穆念慈",
       "proposedId": "munianci",
       "canonicalName": "穆念慈",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第八回",
         "第九回",
@@ -174,8 +189,10 @@
         "第三十五回",
         "第三十六回",
         "第三十九回",
-        "第四十回"
-      ]
+        "第四十回",
+        "第七回"
+      ],
+      "evidence": []
     },
     {
       "observedName": "黄药师",
@@ -184,9 +201,12 @@
       "aliases": [
         "东邪"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第六回",
         "第十回",
@@ -219,7 +239,8 @@
         "第三十八回",
         "第三十九回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "欧阳锋",
@@ -228,9 +249,12 @@
       "aliases": [
         "西毒"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第十回",
         "第十一回",
@@ -261,7 +285,8 @@
         "第三十八回",
         "第三十九回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "洪七公",
@@ -271,9 +296,12 @@
         "北丐",
         "九指神丐"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第十回",
         "第十一回",
@@ -305,7 +333,8 @@
         "第三十八回",
         "第三十九回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "一灯大师",
@@ -315,9 +344,12 @@
         "南帝",
         "段智兴"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第十回",
         "第十一回",
@@ -340,7 +372,8 @@
         "第三十七回",
         "第三十八回",
         "第三十九回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "王重阳",
@@ -349,32 +382,81 @@
       "aliases": [
         "中神通"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。",
       "appearanceRefs": [
-        "第二回",
-        "第六回",
-        "第十回",
         "第十一回",
         "第十二回",
-        "第十三回",
-        "第十四回",
-        "第十五回",
-        "第十六回",
         "第十七回",
         "第十八回",
         "第十九回",
-        "第二十回",
-        "第二十一回",
-        "第二十二回",
         "第二十五回",
         "第二十八回",
         "第三十回",
         "第三十一回",
-        "第三十三回",
         "第三十四回",
         "第三十五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十一回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        },
+        {
+          "ref": "第十二回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        },
+        {
+          "ref": "第十七回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        },
+        {
+          "ref": "第十八回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        },
+        {
+          "ref": "第十九回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        },
+        {
+          "ref": "第二十五回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        },
+        {
+          "ref": "第二十八回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        },
+        {
+          "ref": "第三十回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        },
+        {
+          "ref": "第三十一回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        },
+        {
+          "ref": "第三十四回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        },
+        {
+          "ref": "第三十五回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        }
       ]
     },
     {
@@ -384,9 +466,12 @@
       "aliases": [
         "老顽童"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第十二回",
         "第十三回",
@@ -415,7 +500,8 @@
         "第三十八回",
         "第三十九回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "丘处机",
@@ -424,42 +510,29 @@
       "aliases": [
         "长春子"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "quanzhen",
+      "decisionReason": "追杀王道乾、击退追兵并与郭杨二人结交。",
       "appearanceRefs": [
         "第一回",
         "第二回",
         "第三回",
-        "第四回",
-        "第五回",
-        "第六回",
-        "第七回",
-        "第八回",
-        "第九回",
-        "第十回",
         "第十一回",
-        "第十二回",
-        "第十三回",
-        "第十四回",
-        "第十六回",
-        "第十七回",
-        "第二十一回",
-        "第二十二回",
-        "第二十四回",
         "第二十五回",
-        "第二十六回",
-        "第二十七回",
-        "第二十九回",
-        "第三十一回",
-        "第三十二回",
         "第三十四回",
         "第三十五回",
-        "第三十六回",
-        "第三十七回",
         "第三十八回",
-        "第三十九回",
-        "第四十回"
+        "第三十九回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "追杀王道乾、击退追兵并与郭杨二人结交。"
+        }
       ]
     },
     {
@@ -469,9 +542,12 @@
       "aliases": [
         "丹阳子"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第六回",
         "第七回",
@@ -491,8 +567,10 @@
         "第三十四回",
         "第三十五回",
         "第三十七回",
-        "第三十九回"
-      ]
+        "第三十九回",
+        "第五回"
+      ],
+      "evidence": []
     },
     {
       "observedName": "王处一",
@@ -502,9 +580,12 @@
         "玉阳子",
         "铁脚仙"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第六回",
         "第七回",
@@ -522,7 +603,8 @@
         "第三十一回",
         "第三十四回",
         "第三十五回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "谭处端",
@@ -531,9 +613,12 @@
       "aliases": [
         "长真子"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第六回",
         "第二十五回",
@@ -541,7 +626,8 @@
         "第三十四回",
         "第三十五回",
         "第三十七回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "刘处玄",
@@ -550,15 +636,19 @@
       "aliases": [
         "长生子"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第六回",
         "第二十五回",
         "第三十四回",
         "第三十五回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "郝大通",
@@ -567,15 +657,19 @@
       "aliases": [
         "广宁子"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第六回",
         "第二十五回",
         "第三十四回",
         "第三十五回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "柯镇恶",
@@ -584,9 +678,12 @@
       "aliases": [
         "飞天蝙蝠"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第二回",
         "第三回",
@@ -607,7 +704,8 @@
         "第三十六回",
         "第三十七回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "朱聪",
@@ -616,9 +714,12 @@
       "aliases": [
         "妙手书生"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第二回",
         "第三回",
@@ -638,8 +739,10 @@
         "第二十八回",
         "第二十九回",
         "第三十四回",
-        "第三十五回"
-      ]
+        "第三十五回",
+        "第二十五回"
+      ],
+      "evidence": []
     },
     {
       "observedName": "韩宝驹",
@@ -648,9 +751,12 @@
       "aliases": [
         "马王神"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第二回",
         "第三回",
@@ -664,8 +770,10 @@
         "第二十六回",
         "第二十七回",
         "第三十四回",
-        "第三十五回"
-      ]
+        "第三十五回",
+        "第二十五回"
+      ],
+      "evidence": []
     },
     {
       "observedName": "南希仁",
@@ -674,9 +782,12 @@
       "aliases": [
         "南山樵子"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第二回",
         "第三回",
@@ -691,8 +802,11 @@
         "第二十六回",
         "第三十四回",
         "第三十五回",
-        "第三十六回"
-      ]
+        "第三十六回",
+        "第十五回",
+        "第二十五回"
+      ],
+      "evidence": []
     },
     {
       "observedName": "张阿生",
@@ -701,9 +815,12 @@
       "aliases": [
         "笑弥陀"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第二回",
         "第三回",
@@ -713,7 +830,8 @@
         "第七回",
         "第十一回",
         "第三十五回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "全金发",
@@ -722,9 +840,12 @@
       "aliases": [
         "闹市侠隐"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第二回",
         "第三回",
@@ -737,8 +858,10 @@
         "第十五回",
         "第二十六回",
         "第三十四回",
-        "第三十五回"
-      ]
+        "第三十五回",
+        "第二十五回"
+      ],
+      "evidence": []
     },
     {
       "observedName": "韩小莹",
@@ -747,9 +870,12 @@
       "aliases": [
         "越女剑"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第二回",
         "第三回",
@@ -763,43 +889,52 @@
         "第十七回",
         "第二十六回",
         "第三十四回",
-        "第三十五回"
-      ]
+        "第三十五回",
+        "第二十五回"
+      ],
+      "evidence": []
     },
     {
       "observedName": "完颜洪烈",
       "proposedId": "wanyanhonglie",
       "canonicalName": "完颜洪烈",
-      "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "aliases": [
+        "颜烈",
+        "赵王",
+        "六王爷"
+      ],
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "jin-court",
+      "decisionReason": "以颜烈身份获包惜弱救治，后又布局救走她。",
       "appearanceRefs": [
+        "第一回",
         "第二回",
         "第三回",
         "第四回",
         "第五回",
         "第六回",
+        "第七回",
         "第八回",
         "第九回",
         "第十回",
         "第十一回",
-        "第十五回",
-        "第十六回",
+        "第十三回",
+        "第十四回",
         "第二十二回",
         "第二十三回",
         "第二十四回",
-        "第二十五回",
-        "第二十六回",
-        "第二十七回",
-        "第二十八回",
-        "第三十二回",
-        "第三十三回",
         "第三十五回",
-        "第三十六回",
-        "第三十七回",
-        "第三十九回",
-        "第四十回"
+        "第三十六回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "以颜烈身份获包惜弱救治，后又布局救走她。"
+        }
       ]
     },
     {
@@ -809,9 +944,12 @@
       "aliases": [
         "小毒物"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第八回",
         "第九回",
@@ -838,7 +976,8 @@
         "第三十六回",
         "第三十七回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "梅超风",
@@ -847,9 +986,12 @@
       "aliases": [
         "铁尸"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第四回",
         "第五回",
@@ -874,8 +1016,10 @@
         "第三十回",
         "第三十三回",
         "第三十四回",
-        "第三十五回"
-      ]
+        "第三十五回",
+        "第九回"
+      ],
+      "evidence": []
     },
     {
       "observedName": "陈玄风",
@@ -884,9 +1028,12 @@
       "aliases": [
         "铜尸"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第四回",
         "第五回",
@@ -902,7 +1049,8 @@
         "第十九回",
         "第二十五回",
         "第三十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "裘千仞",
@@ -911,9 +1059,12 @@
       "aliases": [
         "铁掌水上飘"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第十三回",
         "第十四回",
@@ -929,8 +1080,10 @@
         "第三十二回",
         "第三十五回",
         "第三十八回",
-        "第三十九回"
-      ]
+        "第三十九回",
+        "第三十七回"
+      ],
+      "evidence": []
     },
     {
       "observedName": "瑛姑",
@@ -939,9 +1092,12 @@
       "aliases": [
         "神算子"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第二十九回",
         "第三十回",
@@ -950,6 +1106,51 @@
         "第三十三回",
         "第三十七回",
         "第三十九回"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "张十五",
+      "proposedId": "zhang-shiwu",
+      "canonicalName": "张十五",
+      "aliases": [],
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "在牛家村说书并与郭杨二人交谈。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "在牛家村说书并与郭杨二人交谈。"
+        }
+      ]
+    },
+    {
+      "observedName": "王道乾",
+      "proposedId": "wang-daoqian",
+      "canonicalName": "王道乾",
+      "aliases": [],
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "song-court",
+      "decisionReason": "遗体进入牛家村场景，身份由丘处机说明。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "遗体进入牛家村场景，身份由丘处机说明。"
+        }
       ]
     },
     {
@@ -957,17 +1158,21 @@
       "proposedId": "guoxiaotian",
       "canonicalName": "郭啸天",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "接待张十五、结识丘处机并抵抗围捕官兵。",
       "appearanceRefs": [
-        "第一回",
-        "第二回",
-        "第三回",
-        "第九回",
-        "第十回",
-        "第十一回",
-        "第十五回"
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "接待张十五、结识丘处机并抵抗围捕官兵。"
+        }
       ]
     },
     {
@@ -975,18 +1180,26 @@
       "proposedId": "liping",
       "canonicalName": "李萍",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "与包惜弱相处并在官兵围捕中被押走。",
       "appearanceRefs": [
         "第一回",
         "第二回",
         "第三回",
-        "第四回",
-        "第五回",
         "第六回",
         "第三十六回",
         "第三十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "与包惜弱相处并在官兵围捕中被押走。"
+        }
       ]
     },
     {
@@ -996,26 +1209,25 @@
       "aliases": [
         "穆易"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "接待张十五、结识丘处机并抵抗围捕官兵。",
       "appearanceRefs": [
         "第一回",
-        "第二回",
-        "第三回",
-        "第四回",
-        "第五回",
-        "第六回",
         "第七回",
-        "第八回",
         "第九回",
         "第十回",
-        "第十一回",
-        "第十二回",
-        "第十五回",
-        "第十六回",
-        "第二十五回",
-        "第二十六回"
+        "第十一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "接待张十五、结识丘处机并抵抗围捕官兵。"
+        }
       ]
     },
     {
@@ -1023,19 +1235,26 @@
       "proposedId": "baoxiruo",
       "canonicalName": "包惜弱",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "救治受伤青年，后被颜烈带离并前往长安。",
       "appearanceRefs": [
         "第一回",
         "第二回",
-        "第四回",
+        "第七回",
         "第九回",
         "第十回",
-        "第十一回",
-        "第十二回",
-        "第二十四回",
-        "第三十六回"
+        "第十一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "救治受伤青年，后被颜烈带离并前往长安。"
+        }
       ]
     },
     {
@@ -1045,9 +1264,12 @@
       "aliases": [
         "铁木真"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第三回",
         "第四回",
@@ -1070,16 +1292,20 @@
         "第三十八回",
         "第三十九回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "拖雷",
       "proposedId": "tuolei",
       "canonicalName": "拖雷",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第三回",
         "第四回",
@@ -1097,16 +1323,20 @@
         "第三十八回",
         "第三十九回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "华筝",
       "proposedId": "huazheng",
       "canonicalName": "华筝",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第五回",
         "第六回",
@@ -1126,16 +1356,20 @@
         "第三十八回",
         "第三十九回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "哲别",
       "proposedId": "zhebie",
       "canonicalName": "哲别",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第三回",
         "第四回",
@@ -1148,24 +1382,35 @@
         "第三十二回",
         "第三十六回",
         "第三十八回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "傻姑",
       "proposedId": "shagu",
       "canonicalName": "傻姑",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "曲三的年幼女儿可由后文稳定归并为傻姑。",
       "appearanceRefs": [
+        "第一回",
         "第二十三回",
         "第二十四回",
         "第二十五回",
         "第二十六回",
-        "第二十七回",
         "第三十五回",
         "第三十六回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "曲三的年幼女儿可由后文稳定归并为傻姑。"
+        }
       ]
     },
     {
@@ -1175,9 +1420,12 @@
       "aliases": [
         "五湖废人"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第十回",
         "第十三回",
@@ -1191,16 +1439,20 @@
         "第二十九回",
         "第三十回",
         "第三十六回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "陆冠英",
       "proposedId": "lu-guanying",
       "canonicalName": "陆冠英",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第十三回",
         "第十四回",
@@ -1210,23 +1462,28 @@
         "第二十五回",
         "第二十七回",
         "第三十六回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "程瑶迦",
       "proposedId": "cheng-yaojia",
       "canonicalName": "程瑶迦",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第十五回",
         "第二十四回",
         "第二十五回",
         "第二十七回",
         "第三十六回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "孙不二",
@@ -1235,9 +1492,12 @@
       "aliases": [
         "清静散人"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第六回",
         "第十五回",
@@ -1245,7 +1505,8 @@
         "第二十五回",
         "第三十四回",
         "第三十五回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "曲灵风",
@@ -1254,18 +1515,21 @@
       "aliases": [
         "曲三"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "酒店主人曲三可由后文稳定归并为曲灵风。",
       "appearanceRefs": [
-        "第一回",
-        "第九回",
-        "第十回",
-        "第十八回",
-        "第二十三回",
-        "第二十六回",
-        "第二十八回",
-        "第三十二回"
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "酒店主人曲三可由后文稳定归并为曲灵风。"
+        }
       ]
     },
     {
@@ -1273,19 +1537,26 @@
       "proposedId": "duan-tiande",
       "canonicalName": "段天德",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "带兵包围牛家村郭杨两家并参与追杀。",
       "appearanceRefs": [
         "第一回",
         "第二回",
         "第三回",
-        "第四回",
-        "第五回",
-        "第六回",
-        "第九回",
-        "第十五回",
-        "第二十五回"
+        "第十三回",
+        "第十四回",
+        "第十五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "带兵包围牛家村郭杨两家并参与追杀。"
+        }
       ]
     },
     {
@@ -1293,16 +1564,22 @@
       "proposedId": "qiu-qianzhang",
       "canonicalName": "裘千丈",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第二十八回",
         "第三十回",
         "第三十二回",
         "第三十四回",
-        "第三十五回"
-      ]
+        "第三十五回",
+        "第十三回",
+        "第十四回"
+      ],
+      "evidence": []
     },
     {
       "observedName": "梁子翁",
@@ -1311,9 +1588,12 @@
       "aliases": [
         "参仙老怪"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第七回",
         "第八回",
@@ -1332,7 +1612,8 @@
         "第三十五回",
         "第三十六回",
         "第三十九回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "沙通天",
@@ -1341,9 +1622,12 @@
       "aliases": [
         "鬼门龙王"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第六回",
         "第七回",
@@ -1366,7 +1650,8 @@
         "第三十六回",
         "第三十九回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "彭连虎",
@@ -1375,9 +1660,12 @@
       "aliases": [
         "千手人屠"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第七回",
         "第八回",
@@ -1398,7 +1686,8 @@
         "第三十六回",
         "第三十九回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "灵智上人",
@@ -1407,9 +1696,12 @@
       "aliases": [
         "大手印"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第七回",
         "第八回",
@@ -1422,8 +1714,11 @@
         "第三十三回",
         "第三十五回",
         "第三十九回",
-        "第四十回"
-      ]
+        "第四十回",
+        "第十回",
+        "第三十六回"
+      ],
+      "evidence": []
     },
     {
       "observedName": "黄夫人",
@@ -1432,13 +1727,33 @@
       "aliases": [
         "阿衡"
       ],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。",
       "appearanceRefs": [
         "第十七回",
         "第十八回",
         "第十九回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十七回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        },
+        {
+          "ref": "第十八回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        },
+        {
+          "ref": "第十九回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        }
       ]
     },
     {
@@ -1446,12 +1761,27 @@
       "proposedId": "wu-mianfeng",
       "canonicalName": "武罡风",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。",
       "appearanceRefs": [
         "第十回",
         "第三十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        },
+        {
+          "ref": "第三十回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        }
       ]
     },
     {
@@ -1459,12 +1789,27 @@
       "proposedId": "feng-mofeng",
       "canonicalName": "冯默风",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。",
       "appearanceRefs": [
         "第十回",
         "第三十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        },
+        {
+          "ref": "第三十回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        }
       ]
     },
     {
@@ -1472,9 +1817,12 @@
       "proposedId": "lu-youjiao",
       "canonicalName": "鲁有脚",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第二十六回",
         "第二十七回",
@@ -1485,16 +1833,20 @@
         "第三十八回",
         "第三十九回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "黎生",
       "proposedId": "li-sheng",
       "canonicalName": "黎生",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第十五回",
         "第十六回",
@@ -1503,33 +1855,48 @@
         "第二十六回",
         "第二十七回",
         "第二十八回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "余兆兴",
       "proposedId": "yu-zhaoxing",
       "canonicalName": "余兆兴",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第十五回",
         "第二十七回",
-        "第二十八回"
-      ]
+        "第二十八回",
+        "第十六回"
+      ],
+      "evidence": []
     },
     {
       "observedName": "柯辟邪",
       "proposedId": "ke-bixie",
       "canonicalName": "柯辟邪",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。",
       "appearanceRefs": [
-        "第四回",
-        "第十回"
+        "第四回"
+      ],
+      "evidence": [
+        {
+          "ref": "第四回",
+          "kind": "mentioned",
+          "note": "在指定版本中只通过回忆、传闻或身世说明出现，未进入当前场景。"
+        }
       ]
     },
     {
@@ -1537,23 +1904,31 @@
       "proposedId": "wanyan-hongxi",
       "canonicalName": "完颜洪熙",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第三回",
         "第四回",
-        "第五回"
-      ]
+        "第五回",
+        "第六回"
+      ],
+      "evidence": []
     },
     {
       "observedName": "朮赤",
       "proposedId": "jochi",
       "canonicalName": "朮赤",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第三回",
         "第五回",
@@ -1562,16 +1937,20 @@
         "第三十七回",
         "第三十八回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "察合台",
       "proposedId": "chagatai",
       "canonicalName": "察合台",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第三回",
         "第五回",
@@ -1579,16 +1958,20 @@
         "第三十六回",
         "第三十七回",
         "第三十八回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "窝阔台",
       "proposedId": "ogedei",
       "canonicalName": "窝阔台",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第三回",
         "第四回",
@@ -1597,62 +1980,78 @@
         "第三十六回",
         "第三十七回",
         "第三十八回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "桑昆",
       "proposedId": "senggum",
       "canonicalName": "桑昆",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第三回",
         "第四回",
         "第五回",
         "第六回",
         "第三十六回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "都史",
       "proposedId": "dushi",
       "canonicalName": "都史",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第四回",
         "第五回",
         "第六回",
         "第七回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "王罕",
       "proposedId": "toghrul",
       "canonicalName": "王罕",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第三回",
         "第四回",
         "第五回",
         "第六回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "札木合",
       "proposedId": "jamukha",
       "canonicalName": "札木合",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第三回",
         "第四回",
@@ -1660,27 +2059,44 @@
         "第六回",
         "第三十六回",
         "第四十回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "博尔忽",
       "proposedId": "boorchu",
-      "canonicalName": "博尔忽",
-      "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "canonicalName": "博尔朮",
+      "aliases": [
+        "博尔术"
+      ],
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "mongol-four-heroes",
+      "decisionReason": "铁木真好友与四杰之一；指定版本写作博尔朮，须与拖雷之师博尔忽分离。",
       "appearanceRefs": [
         "第三回",
         "第四回",
-        "第五回",
         "第六回",
-        "第十六回",
-        "第十八回",
-        "第二十五回",
-        "第二十六回",
-        "第三十六回",
-        "第三十八回"
+        "第三十六回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "appears",
+          "note": "铁木真好友与四杰之一；指定版本写作博尔朮，须与拖雷之师博尔忽分离。"
+        },
+        {
+          "ref": "第四回",
+          "kind": "appears",
+          "note": "铁木真好友与四杰之一；指定版本写作博尔朮，须与拖雷之师博尔忽分离。"
+        },
+        {
+          "ref": "第六回",
+          "kind": "appears",
+          "note": "铁木真好友与四杰之一；指定版本写作博尔朮，须与拖雷之师博尔忽分离。"
+        }
       ]
     },
     {
@@ -1688,43 +2104,5049 @@
       "proposedId": "muqali",
       "canonicalName": "木华黎",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第三回",
         "第四回",
         "第五回",
         "第六回",
         "第三十六回"
-      ]
+      ],
+      "evidence": []
     },
     {
       "observedName": "枯木大师",
       "proposedId": "kumu",
       "canonicalName": "枯木大师",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第十三回",
         "第十四回",
-        "第十五回"
-      ]
+        "第十五回",
+        "第二回"
+      ],
+      "evidence": []
     },
     {
       "observedName": "焦木大师",
       "proposedId": "jiaomu",
       "canonicalName": "焦木大师",
       "aliases": [],
-      "source": "existing-app-data",
-      "status": "machine-candidate",
-      "decisionReason": "正文中命中姓名或既有别名；仍需人工判断为实际出场或仅被提及。",
+      "source": "existing-app-data:shediao.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "",
+      "decisionReason": "已在人工复核章节确认实际进入场景。",
       "appearanceRefs": [
         "第二回",
         "第三回",
         "第三十四回"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "点苍渔隐",
+      "proposedId": "diancang-yuyin",
+      "canonicalName": "渔人",
+      "aliases": [],
+      "source": "existing-app-data:shendiao.ts",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "指定版本只称渔人，不引入后作名号或情节。",
+      "appearanceRefs": [
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十九回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十九回",
+          "kind": "appears",
+          "note": "指定版本只称渔人，不引入后作名号或情节。"
+        },
+        {
+          "ref": "第三十回",
+          "kind": "appears",
+          "note": "指定版本只称渔人，不引入后作名号或情节。"
+        }
+      ]
+    },
+    {
+      "observedName": "樵夫",
+      "proposedId": "qiaofu",
+      "canonicalName": "樵子",
+      "aliases": [
+        "樵夫"
+      ],
+      "source": "existing-app-data:shendiao.ts",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "指定版本以樵子、樵夫称之，本书未给出本名。",
+      "appearanceRefs": [
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十九回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十九回",
+          "kind": "appears",
+          "note": "指定版本以樵子、樵夫称之，本书未给出本名。"
+        },
+        {
+          "ref": "第三十回",
+          "kind": "appears",
+          "note": "指定版本以樵子、樵夫称之，本书未给出本名。"
+        }
+      ]
+    },
+    {
+      "observedName": "宫中追兵甲",
+      "proposedId": "palace-guard-a-ch1",
+      "canonicalName": "宫中追兵甲",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "imperial-palace",
+      "decisionReason": "追入曲三酒店后被铁弹击中胸口。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "追入曲三酒店后被铁弹击中胸口。"
+        }
+      ]
+    },
+    {
+      "observedName": "宫中追兵乙",
+      "proposedId": "palace-guard-b-ch1",
+      "canonicalName": "宫中追兵乙",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "imperial-palace",
+      "decisionReason": "追入曲三酒店后头顶被击中。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "追入曲三酒店后头顶被击中。"
+        }
+      ]
+    },
+    {
+      "observedName": "宫中追兵丙",
+      "proposedId": "palace-guard-c-ch1",
+      "canonicalName": "宫中追兵丙",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "imperial-palace",
+      "decisionReason": "逃离酒店时被曲三掷出的铁八卦击中。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "逃离酒店时被曲三掷出的铁八卦击中。"
+        }
+      ]
+    },
+    {
+      "observedName": "宋金追兵首领",
+      "proposedId": "song-jin-pursuit-leader-ch1",
+      "canonicalName": "宋金追兵首领",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "song-jin-pursuit",
+      "decisionReason": "率追兵围攻丘处机并在交手中被杀。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "率追兵围攻丘处机并在交手中被杀。"
+        }
+      ]
+    },
+    {
+      "observedName": "搜门追兵甲",
+      "proposedId": "song-jin-door-searcher-a-ch1",
+      "canonicalName": "搜门追兵甲",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "song-jin-pursuit",
+      "decisionReason": "进入郭家搜查时被丘处机掷出的首级击杀。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "进入郭家搜查时被丘处机掷出的首级击杀。"
+        }
+      ]
+    },
+    {
+      "observedName": "搜门追兵乙",
+      "proposedId": "song-jin-door-searcher-b-ch1",
+      "canonicalName": "搜门追兵乙",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "song-jin-pursuit",
+      "decisionReason": "与同伴一同进入郭家搜查，具备明确同场身份。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "与同伴一同进入郭家搜查，具备明确同场身份。"
+        }
+      ]
+    },
+    {
+      "observedName": "回箭毙命追兵",
+      "proposedId": "song-jin-returned-arrow-victim-ch1",
+      "canonicalName": "回箭毙命追兵",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "song-jin-pursuit",
+      "decisionReason": "参与放箭，随后被丘处机回掷的箭矢击中。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "参与放箭，随后被丘处机回掷的箭矢击中。"
+        }
+      ]
+    },
+    {
+      "observedName": "宣读文书军官",
+      "proposedId": "linan-warrant-officer-ch1",
+      "canonicalName": "宣读文书军官",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "在郭杨两家门外宣读抓捕文书。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "在郭杨两家门外宣读抓捕文书。"
+        }
+      ]
+    },
+    {
+      "observedName": "白马军官",
+      "proposedId": "white-horse-officer-ch1",
+      "canonicalName": "白马军官",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "追击杨铁心时被挑落马下。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "追击杨铁心时被挑落马下。"
+        }
+      ]
+    },
+    {
+      "observedName": "押李萍士兵甲",
+      "proposedId": "li-ping-guard-a-ch1",
+      "canonicalName": "押李萍士兵甲",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "押持李萍时与杨铁心交手并被杀。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "押持李萍时与杨铁心交手并被杀。"
+        }
+      ]
+    },
+    {
+      "observedName": "押李萍士兵乙",
+      "proposedId": "li-ping-guard-b-ch1",
+      "canonicalName": "押李萍士兵乙",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "押持李萍时与杨铁心交手并被杀。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "押持李萍时与杨铁心交手并被杀。"
+        }
+      ]
+    },
+    {
+      "observedName": "狼牙棒黑衣首领",
+      "proposedId": "jin-wolf-mace-leader-ch1",
+      "canonicalName": "狼牙棒黑衣首领",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "jin-forces",
+      "decisionReason": "率黑衣人伏击杨铁心，交手后被杀。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "率黑衣人伏击杨铁心，交手后被杀。"
+        }
+      ]
+    },
+    {
+      "observedName": "伏击弓箭手",
+      "proposedId": "jin-hidden-archer-ch1",
+      "canonicalName": "伏击弓箭手",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "jin-forces",
+      "decisionReason": "从暗处放箭射中杨铁心后背，属于场景行动者。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "从暗处放箭射中杨铁心后背，属于场景行动者。"
+        }
+      ]
+    },
+    {
+      "observedName": "挟持包惜弱军官",
+      "proposedId": "bao-carrying-officer-ch1",
+      "canonicalName": "挟持包惜弱军官",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "将包惜弱横置马上，后被杨铁心击杀。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "将包惜弱横置马上，后被杨铁心击杀。"
+        }
+      ]
+    },
+    {
+      "observedName": "验看包惜弱军官",
+      "proposedId": "bao-inspecting-officer-ch1",
+      "canonicalName": "验看包惜弱军官",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "验看包惜弱面貌并向同伴确认。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "验看包惜弱面貌并向同伴确认。"
+        }
+      ]
+    },
+    {
+      "observedName": "议赏军官",
+      "proposedId": "bao-reward-officer-ch1",
+      "canonicalName": "议赏军官",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "与同伴议论将包惜弱交付领赏。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "与同伴议论将包惜弱交付领赏。"
+        }
+      ]
+    },
+    {
+      "observedName": "吹角士兵",
+      "proposedId": "horn-blower-ch1",
+      "canonicalName": "吹角士兵",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "奉命吹响号角召集官兵。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "奉命吹响号角召集官兵。"
+        }
+      ]
+    },
+    {
+      "observedName": "乡间医生",
+      "proposedId": "rural-house-doctor-ch1",
+      "canonicalName": "乡间医生",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "commoners",
+      "decisionReason": "在借宿农家为包惜弱诊病。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "在借宿农家为包惜弱诊病。"
+        }
+      ]
+    },
+    {
+      "observedName": "借宿农家屋主",
+      "proposedId": "rural-house-owner-ch1",
+      "canonicalName": "借宿农家屋主",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "commoners",
+      "decisionReason": "提供农舍借宿并协助请医。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "提供农舍借宿并协助请医。"
+        }
+      ]
+    },
+    {
+      "observedName": "长安客店店伴",
+      "proposedId": "changan-inn-attendant-ch1",
+      "canonicalName": "长安客店店伴",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "commoners",
+      "decisionReason": "接待投店并多次为客房送物。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "接待投店并多次为客房送物。"
+        }
+      ]
+    },
+    {
+      "observedName": "嘉兴问路行人",
+      "proposedId": "jiaxing-passerby-ch1",
+      "canonicalName": "嘉兴问路行人",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "commoners",
+      "decisionReason": "回答颜烈关于投宿地点的询问。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "回答颜烈关于投宿地点的询问。"
+        }
+      ]
+    },
+    {
+      "observedName": "叶老汉",
+      "proposedId": "ye-laohan",
+      "canonicalName": "叶老汉",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "nested-story",
+      "decisionReason": "只存在于张十五讲述的叶家故事中。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只存在于张十五讲述的叶家故事中。"
+        }
+      ]
+    },
+    {
+      "observedName": "叶妈妈",
+      "proposedId": "ye-mama",
+      "canonicalName": "叶妈妈",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "nested-story",
+      "decisionReason": "只存在于张十五讲述的叶家故事中。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只存在于张十五讲述的叶家故事中。"
+        }
+      ]
+    },
+    {
+      "observedName": "叶三姐",
+      "proposedId": "ye-sanjie",
+      "canonicalName": "叶三姐",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "nested-story",
+      "decisionReason": "只存在于张十五讲述的叶家故事中。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只存在于张十五讲述的叶家故事中。"
+        }
+      ]
+    },
+    {
+      "observedName": "叶四郎",
+      "proposedId": "ye-silang",
+      "canonicalName": "叶四郎",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "nested-story",
+      "decisionReason": "只存在于张十五讲述的叶家故事中。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只存在于张十五讲述的叶家故事中。"
+        }
+      ]
+    },
+    {
+      "observedName": "叶家故事金兵军官",
+      "proposedId": "ye-jin-officer",
+      "canonicalName": "叶家故事金兵军官",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "unnamed-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "nested-story",
+      "decisionReason": "只存在于张十五讲述的叶家故事中。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只存在于张十五讲述的叶家故事中。"
+        }
+      ]
+    },
+    {
+      "observedName": "宋徽宗",
+      "proposedId": "song-huizong",
+      "canonicalName": "宋徽宗",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在宋金史事议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在宋金史事议论中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "宋钦宗",
+      "proposedId": "song-qinzong",
+      "canonicalName": "宋钦宗",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在宋金史事议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在宋金史事议论中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "赵构",
+      "proposedId": "song-gaozong-zhao-gou",
+      "canonicalName": "赵构",
+      "aliases": [
+        "宋高宗"
+      ],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在宋金史事议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在宋金史事议论中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "蔡京",
+      "proposedId": "cai-jing",
+      "canonicalName": "蔡京",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在奸臣名单中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在奸臣名单中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "朱勔",
+      "proposedId": "zhu-mian",
+      "canonicalName": "朱勔",
+      "aliases": [
+        "朱缅"
+      ],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "正文异体写作朱缅，只在奸臣名单中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "正文异体写作朱缅，只在奸臣名单中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "王黼",
+      "proposedId": "wang-fu",
+      "canonicalName": "王黼",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在奸臣名单中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在奸臣名单中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "童贯",
+      "proposedId": "tong-guan",
+      "canonicalName": "童贯",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在奸臣名单中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在奸臣名单中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "梁师成",
+      "proposedId": "liang-shicheng",
+      "canonicalName": "梁师成",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在奸臣名单中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在奸臣名单中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "高俅",
+      "proposedId": "gao-qiu",
+      "canonicalName": "高俅",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在奸臣名单中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在奸臣名单中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "李邦彦",
+      "proposedId": "li-bangyan",
+      "canonicalName": "李邦彦",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在宋廷人物议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在宋廷人物议论中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "李纲",
+      "proposedId": "li-gang",
+      "canonicalName": "李纲",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在宋廷人物议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在宋廷人物议论中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "郭京",
+      "proposedId": "guo-jing-sorcerer",
+      "canonicalName": "郭京",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "北宋术士郭京，只在史事议论中出现，须与郭靖消歧。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "北宋术士郭京，只在史事议论中出现，须与郭靖消歧。"
+        }
+      ]
+    },
+    {
+      "observedName": "韩世忠",
+      "proposedId": "han-shizhong",
+      "canonicalName": "韩世忠",
+      "aliases": [
+        "韩少保"
+      ],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在南宋史事议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在南宋史事议论中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "岳飞",
+      "proposedId": "yue-fei",
+      "canonicalName": "岳飞",
+      "aliases": [
+        "岳爷爷"
+      ],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在南宋史事与忠臣议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在南宋史事与忠臣议论中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "秦桧",
+      "proposedId": "qin-hui",
+      "canonicalName": "秦桧",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在岳飞旧事议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在岳飞旧事议论中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "宋孝宗",
+      "proposedId": "song-xiaozong",
+      "canonicalName": "宋孝宗",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在南宋帝王沿革议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在南宋帝王沿革议论中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "宋光宗",
+      "proposedId": "song-guangzong",
+      "canonicalName": "宋光宗",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在南宋帝王沿革议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在南宋帝王沿革议论中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "韩侂胄",
+      "proposedId": "han-tuozhou",
+      "canonicalName": "韩侂胄",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在当朝用兵议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在当朝用兵议论中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "临安赵府尹",
+      "proposedId": "linan-zhao-prefect-ch1",
+      "canonicalName": "临安赵府尹",
+      "aliases": [
+        "赵府尹",
+        "赵大人"
+      ],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "unnamed-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "抓捕文书所称发令者，没有进入现场。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "抓捕文书所称发令者，没有进入现场。"
+        }
+      ]
+    },
+    {
+      "observedName": "郭盛",
+      "proposedId": "guo-sheng",
+      "canonicalName": "郭盛",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-ancestry",
+      "decisionReason": "作为郭啸天先祖被说明，没有进入当前场景。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "作为郭啸天先祖被说明，没有进入当前场景。"
+        }
+      ]
+    },
+    {
+      "observedName": "杨再兴",
+      "proposedId": "yang-zaixing",
+      "canonicalName": "杨再兴",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-ancestry",
+      "decisionReason": "作为杨铁心先祖被说明，没有进入当前场景。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "作为杨铁心先祖被说明，没有进入当前场景。"
+        }
+      ]
+    },
+    {
+      "observedName": "岳翻",
+      "proposedId": "yue-fan",
+      "canonicalName": "岳翻",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在杨再兴旧事中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在杨再兴旧事中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "撒八孛堇",
+      "proposedId": "sa-ba-bojin",
+      "canonicalName": "撒八孛堇",
+      "aliases": [
+        "萨八孛堇"
+      ],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在杨再兴小商桥战事中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在杨再兴小商桥战事中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "杨老令公",
+      "proposedId": "yang-laolinggong",
+      "canonicalName": "杨老令公",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-legend",
+      "decisionReason": "只作为杨家将先人被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只作为杨家将先人被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "杨六郎",
+      "proposedId": "yang-liulang",
+      "canonicalName": "杨六郎",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-legend",
+      "decisionReason": "只作为杨家将先人被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只作为杨家将先人被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "金兀术",
+      "proposedId": "jin-wuzhu",
+      "canonicalName": "金兀术",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-history",
+      "decisionReason": "只在宋金战事议论中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在宋金战事议论中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "秦明",
+      "proposedId": "qin-ming",
+      "canonicalName": "秦明",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "mentioned-literature",
+      "decisionReason": "只作为《水浒传》人物和狼牙棒典故被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只作为《水浒传》人物和狼牙棒典故被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "黄大哥",
+      "proposedId": "huang-dage-ch1",
+      "canonicalName": "黄大哥",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "unnamed-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "曲三谈及的村人，没有进入当前场景。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "曲三谈及的村人，没有进入当前场景。"
+        }
+      ]
+    },
+    {
+      "observedName": "张木儿",
+      "proposedId": "zhang-muer-ch1",
+      "canonicalName": "张木儿",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "曲三谈及的村人，没有进入当前场景。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "曲三谈及的村人，没有进入当前场景。"
+        }
+      ]
+    },
+    {
+      "observedName": "曲灵风亡妻",
+      "proposedId": "qu-wife",
+      "canonicalName": "曲灵风亡妻",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "unnamed-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "只在曲三家庭背景中被提到，未进入场景。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在曲三家庭背景中被提到，未进入场景。"
+        }
+      ]
+    },
+    {
+      "observedName": "包惜弱之父",
+      "proposedId": "bao-father",
+      "canonicalName": "包惜弱之父",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "unnamed-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "bao-family",
+      "decisionReason": "只作为教包惜弱识字的父亲被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只作为教包惜弱识字的父亲被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "包惜弱之母",
+      "proposedId": "bao-mother",
+      "canonicalName": "包惜弱之母",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "unnamed-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "bao-family",
+      "decisionReason": "只在包惜弱思亲片段中被提及。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "mentioned",
+          "note": "只在包惜弱思亲片段中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "牛家村听书村民",
+      "proposedId": "niujiacun-villagers-ch1",
+      "canonicalName": "牛家村听书村民",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "niujiacun",
+      "decisionReason": "听书村民与孩童无法逐一稳定区分，保留组合实体。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "听书村民与孩童无法逐一稳定区分，保留组合实体。"
+        }
+      ]
+    },
+    {
+      "observedName": "宋金混合追兵",
+      "proposedId": "song-jin-pursuit-party-ch1",
+      "canonicalName": "宋金混合追兵",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "song-jin-pursuit",
+      "decisionReason": "可区分追兵已单列，其余队伍保留组合。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "可区分追兵已单列，其余队伍保留组合。"
+        }
+      ]
+    },
+    {
+      "observedName": "临安围捕官兵",
+      "proposedId": "linan-raid-soldiers-ch1",
+      "canonicalName": "临安围捕官兵",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "可区分官兵已单列，其余围捕队伍保留组合。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "可区分官兵已单列，其余围捕队伍保留组合。"
+        }
+      ]
+    },
+    {
+      "observedName": "颜烈黑衣人",
+      "proposedId": "wanyan-black-clad-rescuers-ch1",
+      "canonicalName": "颜烈黑衣人",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "jin-forces",
+      "decisionReason": "首领已单列，其余十余名黑衣人无法稳定区分。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第一回",
+          "kind": "appears",
+          "note": "首领已单列，其余十余名黑衣人无法稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "盖运聪",
+      "proposedId": "gai-yuncong",
+      "canonicalName": "盖运聪",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "jiaxing-authorities",
+      "decisionReason": "嘉兴府府尹，亲至客店向完颜洪烈行礼并处理失窃事件。",
+      "appearanceRefs": [
+        "第二回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二回",
+          "kind": "appears",
+          "note": "嘉兴府府尹，亲至客店向完颜洪烈行礼并处理失窃事件。"
+        }
+      ]
+    },
+    {
+      "observedName": "姜文通",
+      "proposedId": "jiang-wentong",
+      "canonicalName": "姜文通",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "jiaxing-authorities",
+      "decisionReason": "嘉兴县官员，与盖运聪一同进入客店拜见完颜洪烈。",
+      "appearanceRefs": [
+        "第二回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二回",
+          "kind": "appears",
+          "note": "嘉兴县官员，与盖运聪一同进入客店拜见完颜洪烈。"
+        }
+      ]
+    },
+    {
+      "observedName": "忽都虎",
+      "proposedId": "hudu-hu",
+      "canonicalName": "忽都虎",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commanders",
+      "decisionReason": "铁木真义弟，在土山周围率军拒敌。",
+      "appearanceRefs": [
+        "第三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "appears",
+          "note": "铁木真义弟，在土山周围率军拒敌。"
+        }
+      ]
+    },
+    {
+      "observedName": "博尔忽",
+      "proposedId": "borokhula",
+      "canonicalName": "博尔忽",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "mongol-four-heroes",
+      "decisionReason": "拖雷之师与蒙古四杰之一，和博尔朮是两个不同人物。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第十六回",
+        "第三十六回",
+        "第三十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "appears",
+          "note": "拖雷之师与蒙古四杰之一，和博尔朮是两个不同人物。"
+        },
+        {
+          "ref": "第四回",
+          "kind": "appears",
+          "note": "拖雷之师与蒙古四杰之一，和博尔朮是两个不同人物。"
+        },
+        {
+          "ref": "第五回",
+          "kind": "appears",
+          "note": "拖雷之师与蒙古四杰之一，和博尔朮是两个不同人物。"
+        },
+        {
+          "ref": "第六回",
+          "kind": "appears",
+          "note": "拖雷之师与蒙古四杰之一，和博尔朮是两个不同人物。"
+        }
+      ]
+    },
+    {
+      "observedName": "赤老温",
+      "proposedId": "chilaun",
+      "canonicalName": "赤老温",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "mongol-four-heroes",
+      "decisionReason": "蒙古四杰之一，参与战事并进入王罕帐中。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第六回",
+        "第三十六回",
+        "第三十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "appears",
+          "note": "蒙古四杰之一，参与战事并进入王罕帐中。"
+        },
+        {
+          "ref": "第四回",
+          "kind": "appears",
+          "note": "蒙古四杰之一，参与战事并进入王罕帐中。"
+        },
+        {
+          "ref": "第六回",
+          "kind": "appears",
+          "note": "蒙古四杰之一，参与战事并进入王罕帐中。"
+        }
+      ]
+    },
+    {
+      "observedName": "者勒米",
+      "proposedId": "jelme",
+      "canonicalName": "者勒米",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commanders",
+      "decisionReason": "铁木真猛将，在土山周围率军死守。",
+      "appearanceRefs": [
+        "第三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "appears",
+          "note": "铁木真猛将，在土山周围率军死守。"
+        }
+      ]
+    },
+    {
+      "observedName": "忽必来",
+      "proposedId": "qubilai-general",
+      "canonicalName": "忽必来",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commanders",
+      "decisionReason": "奉铁木真之命与速不台率队向南诱敌的将领；不是后世元世祖忽必烈。",
+      "appearanceRefs": [
+        "第三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "appears",
+          "note": "奉铁木真之命与速不台率队向南诱敌的将领；不是后世元世祖忽必烈。"
+        }
+      ]
+    },
+    {
+      "observedName": "速不台",
+      "proposedId": "subutai",
+      "canonicalName": "速不台",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commanders",
+      "decisionReason": "奉铁木真之命与忽必来率队向南诱敌。",
+      "appearanceRefs": [
+        "第三回",
+        "第三十六回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "appears",
+          "note": "奉铁木真之命与忽必来率队向南诱敌。"
+        }
+      ]
+    },
+    {
+      "observedName": "尹志平",
+      "proposedId": "yin-zhiping",
+      "canonicalName": "尹志平",
+      "aliases": [
+        "小道士"
+      ],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "quanzhen",
+      "decisionReason": "奉丘处机之命赴大漠试探郭靖武功，后与马钰身份线相互印证。",
+      "appearanceRefs": [
+        "第五回",
+        "第二十四回",
+        "第二十五回",
+        "第三十四回",
+        "第三十五回",
+        "第三十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第五回",
+          "kind": "appears",
+          "note": "奉丘处机之命赴大漠试探郭靖武功，后与马钰身份线相互印证。"
+        }
+      ]
+    },
+    {
+      "observedName": "沈青刚",
+      "proposedId": "shen-qinggang",
+      "canonicalName": "沈青刚",
+      "aliases": [
+        "断魂刀"
+      ],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yellow-river-four-ghosts",
+      "decisionReason": "黄河四鬼大师兄，参与围攻郭靖。",
+      "appearanceRefs": [
+        "第六回",
+        "第七回"
+      ],
+      "evidence": [
+        {
+          "ref": "第六回",
+          "kind": "appears",
+          "note": "黄河四鬼大师兄，参与围攻郭靖。"
+        },
+        {
+          "ref": "第七回",
+          "kind": "appears",
+          "note": "黄河四鬼大师兄，参与围攻郭靖。"
+        }
+      ]
+    },
+    {
+      "observedName": "吴青烈",
+      "proposedId": "wu-qinglie",
+      "canonicalName": "吴青烈",
+      "aliases": [
+        "追命枪"
+      ],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yellow-river-four-ghosts",
+      "decisionReason": "黄河四鬼二师兄，参与围攻郭靖。",
+      "appearanceRefs": [
+        "第六回",
+        "第七回"
+      ],
+      "evidence": [
+        {
+          "ref": "第六回",
+          "kind": "appears",
+          "note": "黄河四鬼二师兄，参与围攻郭靖。"
+        },
+        {
+          "ref": "第七回",
+          "kind": "appears",
+          "note": "黄河四鬼二师兄，参与围攻郭靖。"
+        }
+      ]
+    },
+    {
+      "observedName": "马青雄",
+      "proposedId": "ma-qingxiong",
+      "canonicalName": "马青雄",
+      "aliases": [
+        "夺魄鞭"
+      ],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yellow-river-four-ghosts",
+      "decisionReason": "黄河四鬼三师兄，参与围攻郭靖。",
+      "appearanceRefs": [
+        "第六回",
+        "第七回"
+      ],
+      "evidence": [
+        {
+          "ref": "第六回",
+          "kind": "appears",
+          "note": "黄河四鬼三师兄，参与围攻郭靖。"
+        },
+        {
+          "ref": "第七回",
+          "kind": "appears",
+          "note": "黄河四鬼三师兄，参与围攻郭靖。"
+        }
+      ]
+    },
+    {
+      "observedName": "钱青健",
+      "proposedId": "qian-qingjian",
+      "canonicalName": "钱青健",
+      "aliases": [
+        "丧门斧"
+      ],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yellow-river-four-ghosts",
+      "decisionReason": "黄河四鬼四师弟，参与围攻郭靖。",
+      "appearanceRefs": [
+        "第六回",
+        "第七回",
+        "第八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第六回",
+          "kind": "appears",
+          "note": "黄河四鬼四师弟，参与围攻郭靖。"
+        },
+        {
+          "ref": "第七回",
+          "kind": "appears",
+          "note": "黄河四鬼四师弟，参与围攻郭靖。"
+        },
+        {
+          "ref": "第八回",
+          "kind": "appears",
+          "note": "黄河四鬼四师弟，参与围攻郭靖。"
+        }
+      ]
+    },
+    {
+      "observedName": "侯通海",
+      "proposedId": "hou-tonghai",
+      "canonicalName": "侯通海",
+      "aliases": [
+        "三头蛟"
+      ],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yellow-river-gang",
+      "decisionReason": "沙通天师弟，先后在张家口和赵王府进入情节。",
+      "appearanceRefs": [
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第三十三回",
+        "第三十六回",
+        "第三十九回"
+      ],
+      "evidence": [
+        {
+          "ref": "第七回",
+          "kind": "appears",
+          "note": "沙通天师弟，先后在张家口和赵王府进入情节。"
+        },
+        {
+          "ref": "第八回",
+          "kind": "appears",
+          "note": "沙通天师弟，先后在张家口和赵王府进入情节。"
+        },
+        {
+          "ref": "第九回",
+          "kind": "appears",
+          "note": "沙通天师弟，先后在张家口和赵王府进入情节。"
+        },
+        {
+          "ref": "第十回",
+          "kind": "appears",
+          "note": "沙通天师弟，先后在张家口和赵王府进入情节。"
+        }
+      ]
+    },
+    {
+      "observedName": "简管家",
+      "proposedId": "jian-steward",
+      "canonicalName": "简管家",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-role",
+      "presence": "appeared",
+      "likelyCluster": "zhao-palace",
+      "decisionReason": "赵王府管家，被黄蓉截住并带路寻找药材。",
+      "appearanceRefs": [
+        "第九回"
+      ],
+      "evidence": [
+        {
+          "ref": "第九回",
+          "kind": "appears",
+          "note": "赵王府管家，被黄蓉截住并带路寻找药材。"
+        }
+      ]
+    },
+    {
+      "observedName": "嘉兴客店店小二",
+      "proposedId": "jiaxing-inn-attendant-ch2",
+      "canonicalName": "嘉兴客店店小二",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "jiaxing-commoners",
+      "decisionReason": "受朱聪提醒后向完颜洪烈索取房饭钱，有连续对白。",
+      "appearanceRefs": [
+        "第二回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二回",
+          "kind": "appears",
+          "note": "受朱聪提醒后向完颜洪烈索取房饭钱，有连续对白。"
+        }
+      ]
+    },
+    {
+      "observedName": "嘉兴客店掌柜",
+      "proposedId": "jiaxing-innkeeper-ch2",
+      "canonicalName": "嘉兴客店掌柜",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "jiaxing-commoners",
+      "decisionReason": "接待官差并参与失窃事件处置，有独立行动。",
+      "appearanceRefs": [
+        "第二回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二回",
+          "kind": "appears",
+          "note": "接待官差并参与失窃事件处置，有独立行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "嘉兴带头捕快",
+      "proposedId": "jiaxing-lead-constable-ch2",
+      "canonicalName": "嘉兴带头捕快",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "jiaxing-authorities",
+      "decisionReason": "带衙役进入客店盘问完颜洪烈并送信给府尹。",
+      "appearanceRefs": [
+        "第二回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二回",
+          "kind": "appears",
+          "note": "带衙役进入客店盘问完颜洪烈并送信给府尹。"
+        }
+      ]
+    },
+    {
+      "observedName": "法华寺知客僧",
+      "proposedId": "fahua-guest-monk-ch2",
+      "canonicalName": "法华寺知客僧",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "fahua-temple",
+      "decisionReason": "接待来寺众人并传递寺内消息，有独立对白。",
+      "appearanceRefs": [
+        "第二回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二回",
+          "kind": "appears",
+          "note": "接待来寺众人并传递寺内消息，有独立对白。"
+        }
+      ]
+    },
+    {
+      "observedName": "嘉兴府衙役",
+      "proposedId": "jiaxing-constables-ch2",
+      "canonicalName": "嘉兴府衙役",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "jiaxing-authorities",
+      "decisionReason": "带头捕快已单列，其余衙役无法稳定区分。",
+      "appearanceRefs": [
+        "第二回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二回",
+          "kind": "appears",
+          "note": "带头捕快已单列，其余衙役无法稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "临安军营士卒",
+      "proposedId": "linan-barracks-soldiers-ch2",
+      "canonicalName": "临安军营士卒",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "linan-authorities",
+      "decisionReason": "丘处机闯营时多名士卒参与阻拦，无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第二回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二回",
+          "kind": "appears",
+          "note": "丘处机闯营时多名士卒参与阻拦，无法逐一稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "法华寺僧众",
+      "proposedId": "fahua-monks-ch2",
+      "canonicalName": "法华寺僧众",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "fahua-temple",
+      "decisionReason": "寺中多名僧人参与迎客与战后处置，除知客僧外无法稳定区分。",
+      "appearanceRefs": [
+        "第二回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二回",
+          "kind": "appears",
+          "note": "寺中多名僧人参与迎客与战后处置，除知客僧外无法稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "北行运河船夫",
+      "proposedId": "canal-boatman-ch3",
+      "canonicalName": "北行运河船夫",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "commoners",
+      "decisionReason": "受段天德持刀胁迫开船北行，有独立动作。",
+      "appearanceRefs": [
+        "第三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "appears",
+          "note": "受段天德持刀胁迫开船北行，有独立动作。"
+        }
+      ]
+    },
+    {
+      "observedName": "扬州客店掌柜",
+      "proposedId": "yangzhou-innkeeper-ch3",
+      "canonicalName": "扬州客店掌柜",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "commoners",
+      "decisionReason": "被江南七怪询问段天德踪迹并因方言沟通不畅，有独立场景作用。",
+      "appearanceRefs": [
+        "第三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "appears",
+          "note": "被江南七怪询问段天德踪迹并因方言沟通不畅，有独立场景作用。"
+        }
+      ]
+    },
+    {
+      "observedName": "金蒙传译",
+      "proposedId": "mongol-interpreter-ch3",
+      "canonicalName": "金蒙传译",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "jin-envoy",
+      "decisionReason": "为完颜洪熙翻译乃蛮军来意，推动战事判断。",
+      "appearanceRefs": [
+        "第三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "appears",
+          "note": "为完颜洪熙翻译乃蛮军来意，推动战事判断。"
+        }
+      ]
+    },
+    {
+      "observedName": "蒙古哨兵",
+      "proposedId": "mongol-sentinel-ch3",
+      "canonicalName": "蒙古哨兵",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "mongol-army",
+      "decisionReason": "向完颜洪熙和铁木真报告敌军来意。",
+      "appearanceRefs": [
+        "第三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "appears",
+          "note": "向完颜洪熙和铁木真报告敌军来意。"
+        }
+      ]
+    },
+    {
+      "observedName": "大漠儿童",
+      "proposedId": "mongol-children-ch3",
+      "canonicalName": "大漠儿童",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commoners",
+      "decisionReason": "与郭靖、拖雷同场的其余儿童无法稳定区分。",
+      "appearanceRefs": [
+        "第三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "appears",
+          "note": "与郭靖、拖雷同场的其余儿童无法稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "照应李萍的蒙古邻人",
+      "proposedId": "mongol-neighbors-ch3",
+      "canonicalName": "照应李萍的蒙古邻人",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commoners",
+      "decisionReason": "多名牧民向李萍提供食物并与她交换生活物资，无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "appears",
+          "note": "多名牧民向李萍提供食物并与她交换生活物资，无法逐一稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "铁木真部蒙古军",
+      "proposedId": "temujin-army-ch3",
+      "canonicalName": "铁木真部蒙古军",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "mongol-army",
+      "decisionReason": "具名将领已单列，其余士卒按军队组合记录。",
+      "appearanceRefs": [
+        "第三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "appears",
+          "note": "具名将领已单列，其余士卒按军队组合记录。"
+        }
+      ]
+    },
+    {
+      "observedName": "乃蛮军",
+      "proposedId": "naiman-army-ch3",
+      "canonicalName": "乃蛮军",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "naiman",
+      "decisionReason": "进攻铁木真土山的军队无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "appears",
+          "note": "进攻铁木真土山的军队无法逐一稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "完颜兄弟金军",
+      "proposedId": "jin-envoy-army-ch3",
+      "canonicalName": "完颜兄弟金军",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "jin-army",
+      "decisionReason": "随完颜兄弟北上的万名金兵按军队组合记录。",
+      "appearanceRefs": [
+        "第三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "appears",
+          "note": "随完颜兄弟北上的万名金兵按军队组合记录。"
+        }
+      ]
+    },
+    {
+      "observedName": "完颜璟",
+      "proposedId": "wanyan-jing",
+      "canonicalName": "完颜璟",
+      "aliases": [
+        "金章宗"
+      ],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "jin-court",
+      "decisionReason": "只在说明完颜兄弟出使背景时被提及，没有进入场景。",
+      "appearanceRefs": [
+        "第三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三回",
+          "kind": "mentioned",
+          "note": "只在说明完颜兄弟出使背景时被提及，没有进入场景。"
+        }
+      ]
+    },
+    {
+      "observedName": "汤祖德",
+      "proposedId": "tang-zude",
+      "canonicalName": "汤祖德",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "zhao-palace",
+      "decisionReason": "赵王府亲兵队长，曾教授年幼杨康武艺并率卫队追捕。",
+      "appearanceRefs": [
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第八回",
+          "kind": "appears",
+          "note": "赵王府亲兵队长，曾教授年幼杨康武艺并率卫队追捕。"
+        },
+        {
+          "ref": "第九回",
+          "kind": "appears",
+          "note": "赵王府亲兵队长，曾教授年幼杨康武艺并率卫队追捕。"
+        },
+        {
+          "ref": "第十回",
+          "kind": "appears",
+          "note": "赵王府亲兵队长，曾教授年幼杨康武艺并率卫队追捕。"
+        }
+      ]
+    },
+    {
+      "observedName": "王罕亲兵卫士",
+      "proposedId": "toghrul-retinue-ch4",
+      "canonicalName": "王罕亲兵卫士",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "kerait",
+      "decisionReason": "护卫王罕并参与宴席，无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第四回"
+      ],
+      "evidence": [
+        {
+          "ref": "第四回",
+          "kind": "appears",
+          "note": "护卫王罕并参与宴席，无法逐一稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "王罕帐中女奴",
+      "proposedId": "toghrul-female-slaves-ch4",
+      "canonicalName": "王罕帐中女奴",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "kerait",
+      "decisionReason": "在宴席献歌舞，其中两人被完颜洪熙索取，原文未给独立身份。",
+      "appearanceRefs": [
+        "第四回"
+      ],
+      "evidence": [
+        {
+          "ref": "第四回",
+          "kind": "appears",
+          "note": "在宴席献歌舞，其中两人被完颜洪熙索取，原文未给独立身份。"
+        }
+      ]
+    },
+    {
+      "observedName": "王罕豹夫",
+      "proposedId": "leopard-handlers-ch4",
+      "canonicalName": "王罕豹夫",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "kerait",
+      "decisionReason": "四名大汉牵引两头猎豹，本回无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第四回"
+      ],
+      "evidence": [
+        {
+          "ref": "第四回",
+          "kind": "appears",
+          "note": "四名大汉牵引两头猎豹，本回无法逐一稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "大漠群童",
+      "proposedId": "mongol-children-ch4",
+      "canonicalName": "大漠群童",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commoners",
+      "decisionReason": "郭靖、拖雷、都史之外的儿童无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第四回"
+      ],
+      "evidence": [
+        {
+          "ref": "第四回",
+          "kind": "appears",
+          "note": "郭靖、拖雷、都史之外的儿童无法逐一稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "随都史豹夫",
+      "proposedId": "dushi-leopard-handler-ch5",
+      "canonicalName": "随都史豹夫",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "kerait",
+      "decisionReason": "受都史鞭打后仍牵豹前往攻击拖雷。",
+      "appearanceRefs": [
+        "第五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第五回",
+          "kind": "appears",
+          "note": "受都史鞭打后仍牵豹前往攻击拖雷。"
+        }
+      ]
+    },
+    {
+      "observedName": "报信豹夫",
+      "proposedId": "reporting-leopard-handler-ch5",
+      "canonicalName": "报信豹夫",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "kerait",
+      "decisionReason": "放下豹绳转身向铁木真报信，与另一豹夫行动可区分。",
+      "appearanceRefs": [
+        "第五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第五回",
+          "kind": "appears",
+          "note": "放下豹绳转身向铁木真报信，与另一豹夫行动可区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "传召华筝十夫长",
+      "proposedId": "mongol-tenman-ch5",
+      "canonicalName": "传召华筝十夫长",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "mongol-army",
+      "decisionReason": "奉铁木真之命骑马传召华筝，有独立对白。",
+      "appearanceRefs": [
+        "第五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第五回",
+          "kind": "appears",
+          "note": "奉铁木真之命骑马传召华筝，有独立对白。"
+        }
+      ]
+    },
+    {
+      "observedName": "识马老牧人",
+      "proposedId": "old-herdsman-ch5",
+      "canonicalName": "识马老牧人",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commoners",
+      "decisionReason": "辨认并讲述小红马来历，有连续说明。",
+      "appearanceRefs": [
+        "第五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第五回",
+          "kind": "appears",
+          "note": "辨认并讲述小红马来历，有连续说明。"
+        }
+      ]
+    },
+    {
+      "observedName": "大漠牧人",
+      "proposedId": "mongol-herders-ch5",
+      "canonicalName": "大漠牧人",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "mongol-commoners",
+      "decisionReason": "围观并协助驯马的其余牧人无法稳定区分。",
+      "appearanceRefs": [
+        "第五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第五回",
+          "kind": "appears",
+          "note": "围观并协助驯马的其余牧人无法稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "传令蒙古军士",
+      "proposedId": "mongol-soldiers-ch5",
+      "canonicalName": "传令蒙古军士",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "mongol-army",
+      "decisionReason": "除十夫长外的数名军士无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第五回",
+          "kind": "appears",
+          "note": "除十夫长外的数名军士无法逐一稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "桑昆追兵",
+      "proposedId": "senggum-pursuit-army-ch6",
+      "canonicalName": "桑昆追兵",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "kerait",
+      "decisionReason": "围攻铁木真一行的追兵按军队组合记录。",
+      "appearanceRefs": [
+        "第六回"
+      ],
+      "evidence": [
+        {
+          "ref": "第六回",
+          "kind": "appears",
+          "note": "围攻铁木真一行的追兵按军队组合记录。"
+        }
+      ]
+    },
+    {
+      "observedName": "铁木真亲随",
+      "proposedId": "temujin-retinue-ch6",
+      "canonicalName": "铁木真亲随",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "mongol-army",
+      "decisionReason": "随铁木真突围与传令的无名人员无法稳定区分。",
+      "appearanceRefs": [
+        "第六回"
+      ],
+      "evidence": [
+        {
+          "ref": "第六回",
+          "kind": "appears",
+          "note": "随铁木真突围与传令的无名人员无法稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "黄河四鬼",
+      "proposedId": "yellow-river-four-ghosts-group-ch6",
+      "canonicalName": "黄河四鬼",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "yellow-river-four-ghosts",
+      "decisionReason": "组合本身具有叙事称谓；沈青刚、吴青烈、马青雄、钱青健已逐一展开。",
+      "appearanceRefs": [
+        "第六回",
+        "第七回",
+        "第八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第六回",
+          "kind": "appears",
+          "note": "组合本身具有叙事称谓；沈青刚、吴青烈、马青雄、钱青健已逐一展开。"
+        },
+        {
+          "ref": "第七回",
+          "kind": "appears",
+          "note": "组合本身具有叙事称谓；沈青刚、吴青烈、马青雄、钱青健已逐一展开。"
+        },
+        {
+          "ref": "第八回",
+          "kind": "appears",
+          "note": "组合本身具有叙事称谓；沈青刚、吴青烈、马青雄、钱青健已逐一展开。"
+        }
+      ]
+    },
+    {
+      "observedName": "白驼山四名白衣女子",
+      "proposedId": "ouyang-white-clad-women-ch7",
+      "canonicalName": "白驼山四名白衣女子",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "white-camel-mountain",
+      "decisionReason": "四人同行并参与争马，原文未提供可持续个人身份。",
+      "appearanceRefs": [
+        "第七回"
+      ],
+      "evidence": [
+        {
+          "ref": "第七回",
+          "kind": "appears",
+          "note": "四人同行并参与争马，原文未提供可持续个人身份。"
+        }
+      ]
+    },
+    {
+      "observedName": "张家口饭店人员",
+      "proposedId": "zhangjiakou-inn-staff-ch7",
+      "canonicalName": "张家口饭店人员",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "zhangjiakou",
+      "decisionReason": "饭店店家与伙计承担接待功能，缺少跨段稳定个人身份。",
+      "appearanceRefs": [
+        "第七回"
+      ],
+      "evidence": [
+        {
+          "ref": "第七回",
+          "kind": "appears",
+          "note": "饭店店家与伙计承担接待功能，缺少跨段稳定个人身份。"
+        }
+      ]
+    },
+    {
+      "observedName": "比武招亲围观者",
+      "proposedId": "martial-contest-crowd-ch7",
+      "canonicalName": "比武招亲围观者",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "zhongdu",
+      "decisionReason": "围观和议论比武的人群不可逐一稳定区分。",
+      "appearanceRefs": [
+        "第七回"
+      ],
+      "evidence": [
+        {
+          "ref": "第七回",
+          "kind": "appears",
+          "note": "围观和议论比武的人群不可逐一稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "赵王府仆从亲兵",
+      "proposedId": "zhao-palace-retinue-ch7",
+      "canonicalName": "赵王府仆从亲兵",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "zhao-palace",
+      "decisionReason": "随杨康与完颜洪烈到场的仆从亲兵无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第七回"
+      ],
+      "evidence": [
+        {
+          "ref": "第七回",
+          "kind": "appears",
+          "note": "随杨康与完颜洪烈到场的仆从亲兵无法逐一稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "郭靖客店店伴",
+      "proposedId": "zhangjiakou-inn-attendant-ch8",
+      "canonicalName": "郭靖客店店伴",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "zhangjiakou",
+      "decisionReason": "为王处一准备水缸并转交黄蓉书信，有连续行动。",
+      "appearanceRefs": [
+        "第八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第八回",
+          "kind": "appears",
+          "note": "为王处一准备水缸并转交黄蓉书信，有连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "送信闲汉",
+      "proposedId": "letter-delivery-loafer-ch8",
+      "canonicalName": "送信闲汉",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "zhangjiakou",
+      "decisionReason": "受托把黄蓉书信交给客店店伴。",
+      "appearanceRefs": [
+        "第八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第八回",
+          "kind": "appears",
+          "note": "受托把黄蓉书信交给客店店伴。"
+        }
+      ]
+    },
+    {
+      "observedName": "赵王府宴席仆役",
+      "proposedId": "zhao-palace-servants-ch8",
+      "canonicalName": "赵王府宴席仆役",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "zhao-palace",
+      "decisionReason": "宴席侍候和收拾器皿的众仆无法逐一稳定区分。",
+      "appearanceRefs": [
+        "第八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第八回",
+          "kind": "appears",
+          "note": "宴席侍候和收拾器皿的众仆无法逐一稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "中都药铺人员",
+      "proposedId": "medicine-shop-staff-ch8",
+      "canonicalName": "中都药铺人员",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "zhongdu",
+      "decisionReason": "郭靖连续询问多家药铺，人员只承担重复答复功能。",
+      "appearanceRefs": [
+        "第八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第八回",
+          "kind": "appears",
+          "note": "郭靖连续询问多家药铺，人员只承担重复答复功能。"
+        }
+      ]
+    },
+    {
+      "observedName": "提灯送饭仆役",
+      "proposedId": "food-servant-a-ch9",
+      "canonicalName": "提灯送饭仆役",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "zhao-palace",
+      "decisionReason": "提风灯并与同伴议论被囚父女。",
+      "appearanceRefs": [
+        "第九回"
+      ],
+      "evidence": [
+        {
+          "ref": "第九回",
+          "kind": "appears",
+          "note": "提风灯并与同伴议论被囚父女。"
+        }
+      ]
+    },
+    {
+      "observedName": "提盒送饭仆役",
+      "proposedId": "food-servant-b-ch9",
+      "canonicalName": "提盒送饭仆役",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "zhao-palace",
+      "decisionReason": "提食盒送菜并与同伴持续对话。",
+      "appearanceRefs": [
+        "第九回"
+      ],
+      "evidence": [
+        {
+          "ref": "第九回",
+          "kind": "appears",
+          "note": "提食盒送菜并与同伴持续对话。"
+        }
+      ]
+    },
+    {
+      "observedName": "赵王府守卫",
+      "proposedId": "zhao-palace-guards-ch9",
+      "canonicalName": "赵王府守卫",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "zhao-palace",
+      "decisionReason": "牢房、香雪厅和巡逻守卫除汤祖德外无法稳定区分。",
+      "appearanceRefs": [
+        "第九回"
+      ],
+      "evidence": [
+        {
+          "ref": "第九回",
+          "kind": "appears",
+          "note": "牢房、香雪厅和巡逻守卫除汤祖德外无法稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "欧阳克白衣随从",
+      "proposedId": "ouyang-retinue-ch9",
+      "canonicalName": "欧阳克白衣随从",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "white-camel-mountain",
+      "decisionReason": "随欧阳克进入赵王府的女子本回未给个人身份。",
+      "appearanceRefs": [
+        "第九回"
+      ],
+      "evidence": [
+        {
+          "ref": "第九回",
+          "kind": "appears",
+          "note": "随欧阳克进入赵王府的女子本回未给个人身份。"
+        }
+      ]
+    },
+    {
+      "observedName": "赵王府追捕亲兵",
+      "proposedId": "zhao-palace-soldiers-ch10",
+      "canonicalName": "赵王府追捕亲兵",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "zhao-palace",
+      "decisionReason": "由汤祖德率领追捕郭黄与杨包，除队长外无法稳定区分。",
+      "appearanceRefs": [
+        "第十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十回",
+          "kind": "appears",
+          "note": "由汤祖德率领追捕郭黄与杨包，除队长外无法稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "欧阳克众姬",
+      "proposedId": "ouyang-white-clad-women-ch10",
+      "canonicalName": "欧阳克众姬",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "white-camel-mountain",
+      "decisionReason": "二十余名白衣女子共同入厅侍候，原文未提供个人身份。",
+      "appearanceRefs": [
+        "第十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十回",
+          "kind": "appears",
+          "note": "二十余名白衣女子共同入厅侍候，原文未提供个人身份。"
+        }
+      ]
+    },
+    {
+      "observedName": "陆乘风邀集好手",
+      "proposedId": "lu-chengfeng-allies-memory-ch10",
+      "canonicalName": "陆乘风邀集好手",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "mentioned-only",
+      "likelyCluster": "memory-only",
+      "decisionReason": "只存在于梅超风讲述的往事，当前叙事场景未出现。",
+      "appearanceRefs": [
+        "第十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十回",
+          "kind": "mentioned",
+          "note": "只存在于梅超风讲述的往事，当前叙事场景未出现。"
+        }
+      ]
+    },
+    {
+      "observedName": "赵王府花枪亲兵",
+      "proposedId": "zhao-spear-soldier-ch11",
+      "canonicalName": "赵王府花枪亲兵",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第十一回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第十一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十一回",
+          "kind": "appears",
+          "note": "在第十一回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "赵王府追兵",
+      "proposedId": "zhao-pursuit-soldiers-ch11",
+      "canonicalName": "赵王府追兵",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随完颜洪烈追赶杨铁心夫妇，除独立中枪的统领和被夺枪亲兵外无法稳定区分。",
+      "appearanceRefs": [
+        "第十一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十一回",
+          "kind": "appears",
+          "note": "随完颜洪烈追赶杨铁心夫妇，除独立中枪的统领和被夺枪亲兵外无法稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "梁子翁三名弟子",
+      "proposedId": "liang-disciples-ch12",
+      "canonicalName": "梁子翁三名弟子",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "三人随梁子翁围追郭靖，正文未给出可区分姓名。",
+      "appearanceRefs": [
+        "第十二回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十二回",
+          "kind": "appears",
+          "note": "三人随梁子翁围追郭靖，正文未给出可区分姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "姜庙镇店伴",
+      "proposedId": "jiangmiao-inn-attendant-ch12",
+      "canonicalName": "姜庙镇店伴",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第十二回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第十二回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十二回",
+          "kind": "appears",
+          "note": "在第十二回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "张寨主",
+      "proposedId": "zhang-zhaizhu",
+      "canonicalName": "张寨主",
+      "aliases": [
+        "张头领"
+      ],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第十三回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第十三回",
+        "第十四回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十三回",
+          "kind": "appears",
+          "note": "在第十三回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "归云庄领船人",
+      "proposedId": "guiyun-lead-boatman-ch13",
+      "canonicalName": "归云庄领船人",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第十三回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第十三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十三回",
+          "kind": "appears",
+          "note": "在第十三回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "归云庄船伙",
+      "proposedId": "guiyun-boatmen-ch13",
+      "canonicalName": "归云庄船伙",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "在太湖布阵、引路和押运，除领船人与后文张寨主外不可稳定区分。",
+      "appearanceRefs": [
+        "第十三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十三回",
+          "kind": "appears",
+          "note": "在太湖布阵、引路和押运，除领船人与后文张寨主外不可稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "归云庄庄丁童仆",
+      "proposedId": "guiyun-servants-ch13",
+      "canonicalName": "归云庄庄丁童仆",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "在庄内服侍、守押和传讯，正文未给出可稳定区分的个人身份。",
+      "appearanceRefs": [
+        "第十三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十三回",
+          "kind": "appears",
+          "note": "在庄内服侍、守押和传讯，正文未给出可稳定区分的个人身份。"
+        }
+      ]
+    },
+    {
+      "observedName": "归云庄宾客与庄仆",
+      "proposedId": "guiyun-guests-servants-ch14",
+      "canonicalName": "归云庄宾客与庄仆",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "庄内宴客、报讯与护庄人员无法跨段稳定区分。",
+      "appearanceRefs": [
+        "第十四回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十四回",
+          "kind": "appears",
+          "note": "庄内宴客、报讯与护庄人员无法跨段稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "欧阳克白衣姬妾",
+      "proposedId": "ouyang-women-ch15",
+      "canonicalName": "欧阳克白衣姬妾",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随欧阳克绑架程瑶迦并与丐帮弟子交手，未给出姓名。",
+      "appearanceRefs": [
+        "第十五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十五回",
+          "kind": "appears",
+          "note": "随欧阳克绑架程瑶迦并与丐帮弟子交手，未给出姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "黎生所属丐帮弟子",
+      "proposedId": "beggar-disciples-ch15",
+      "canonicalName": "黎生所属丐帮弟子",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随黎生对抗欧阳克，除黎生、余兆兴外不可稳定区分。",
+      "appearanceRefs": [
+        "第十五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十五回",
+          "kind": "appears",
+          "note": "随黎生对抗欧阳克，除黎生、余兆兴外不可稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "归云庄家丁",
+      "proposedId": "guiyun-household-ch15",
+      "canonicalName": "归云庄家丁",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "掌灯、取纸笔并处理庄中善后，无可跨段区分身份。",
+      "appearanceRefs": [
+        "第十五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十五回",
+          "kind": "appears",
+          "note": "掌灯、取纸笔并处理庄中善后，无可跨段区分身份。"
+        }
+      ]
+    },
+    {
+      "observedName": "追赶蒙古使者的金兵",
+      "proposedId": "mongol-envoy-pursuers-ch16",
+      "canonicalName": "追赶蒙古使者的金兵",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "十六名追兵随军行动，正文未给出个人姓名。",
+      "appearanceRefs": [
+        "第十六回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十六回",
+          "kind": "appears",
+          "note": "十六名追兵随军行动，正文未给出个人姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "欧阳克侍女随从",
+      "proposedId": "ouyang-retinue-ch16",
+      "canonicalName": "欧阳克侍女随从",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随欧阳克行动，未给出可稳定区分的身份。",
+      "appearanceRefs": [
+        "第十六回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十六回",
+          "kind": "appears",
+          "note": "随欧阳克行动，未给出可稳定区分的身份。"
+        }
+      ]
+    },
+    {
+      "observedName": "桃花岛哑船夫",
+      "proposedId": "peach-island-boatman-ch16",
+      "canonicalName": "桃花岛哑船夫",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第十六回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第十六回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十六回",
+          "kind": "appears",
+          "note": "在第十六回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "桃花岛哑仆领路者",
+      "proposedId": "peach-mute-guide-ch18",
+      "canonicalName": "桃花岛哑仆领路者",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第十八回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十八回",
+          "kind": "appears",
+          "note": "在第十八回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "西域驱蛇人",
+      "proposedId": "western-snake-handlers-ch18",
+      "canonicalName": "西域驱蛇人",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "十余名白衣男子持杆驱蛇，未给出个人姓名。",
+      "appearanceRefs": [
+        "第十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十八回",
+          "kind": "appears",
+          "note": "十余名白衣男子持杆驱蛇，未给出个人姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "黄药师座船领航哑仆",
+      "proposedId": "huang-ship-lead-sailor-ch19",
+      "canonicalName": "黄药师座船领航哑仆",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第十九回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第十九回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十九回",
+          "kind": "appears",
+          "note": "在第十九回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "黄药师座船哑仆",
+      "proposedId": "huang-ship-sailors-ch19",
+      "canonicalName": "黄药师座船哑仆",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "操船并侍候宾客，除领航者外无法稳定区分。",
+      "appearanceRefs": [
+        "第十九回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十九回",
+          "kind": "appears",
+          "note": "操船并侍候宾客，除领航者外无法稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "欧阳锋船上随从",
+      "proposedId": "ouyang-ship-retinue-ch19",
+      "canonicalName": "欧阳锋船上随从",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "服侍欧阳叔侄、处理蛇群与船务，未给出个人姓名。",
+      "appearanceRefs": [
+        "第十九回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十九回",
+          "kind": "appears",
+          "note": "服侍欧阳叔侄、处理蛇群与船务，未给出个人姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "欧阳船传话少女",
+      "proposedId": "ouyang-message-maid-ch20",
+      "canonicalName": "欧阳船传话少女",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十回",
+          "kind": "appears",
+          "note": "在第二十回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "欧阳船白衣少女",
+      "proposedId": "ouyang-white-maids-ch20",
+      "canonicalName": "欧阳船白衣少女",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "四名少女在船舱服侍，除传话者外无法稳定区分。",
+      "appearanceRefs": [
+        "第二十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十回",
+          "kind": "appears",
+          "note": "四名少女在船舱服侍，除传话者外无法稳定区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "欧阳船水手",
+      "proposedId": "ouyang-sailors-ch20",
+      "canonicalName": "欧阳船水手",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "操船、救火与处理沉船，未给出个人姓名。",
+      "appearanceRefs": [
+        "第二十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十回",
+          "kind": "appears",
+          "note": "操船、救火与处理沉船，未给出个人姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "黄蓉轻舟舟子",
+      "proposedId": "huang-rescue-boatmen-ch20",
+      "canonicalName": "黄蓉轻舟舟子",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "驾驶轻舟搜寻并救起郭靖等人，未给出姓名。",
+      "appearanceRefs": [
+        "第二十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十回",
+          "kind": "appears",
+          "note": "驾驶轻舟搜寻并救起郭靖等人，未给出姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "完颜洪烈随行亲兵",
+      "proposedId": "jin-retinue-ch22",
+      "canonicalName": "完颜洪烈随行亲兵",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随赵王一行迎接欧阳锋并服侍酒宴，未给出个人姓名。",
+      "appearanceRefs": [
+        "第二十二回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十二回",
+          "kind": "appears",
+          "note": "随赵王一行迎接欧阳锋并服侍酒宴，未给出个人姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "禁宫献诗酸儒",
+      "proposedId": "palace-flattering-scholar-ch23",
+      "canonicalName": "禁宫献诗酸儒",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十三回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十三回",
+          "kind": "appears",
+          "note": "在第二十三回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "牛家村卖瓜村民",
+      "proposedId": "niujiacun-melon-seller-ch23",
+      "canonicalName": "牛家村卖瓜村民",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十三回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十三回",
+          "kind": "appears",
+          "note": "在第二十三回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "黄药师舟子",
+      "proposedId": "huang-boatman-ch23",
+      "canonicalName": "黄药师舟子",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十三回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十三回",
+          "kind": "appears",
+          "note": "在第二十三回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "临安禁宫卫士与宫人",
+      "proposedId": "palace-guards-servants-ch23",
+      "canonicalName": "临安禁宫卫士与宫人",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "在御厨、翠寒堂与内库多处出现，无法稳定区分个人身份。",
+      "appearanceRefs": [
+        "第二十三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十三回",
+          "kind": "appears",
+          "note": "在御厨、翠寒堂与内库多处出现，无法稳定区分个人身份。"
+        }
+      ]
+    },
+    {
+      "observedName": "牛家村酒食村民",
+      "proposedId": "niujiacun-villagers-ch24",
+      "canonicalName": "牛家村酒食村民",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "为王府一行送酒食，未给出可区分姓名。",
+      "appearanceRefs": [
+        "第二十四回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十四回",
+          "kind": "appears",
+          "note": "为王府一行送酒食，未给出可区分姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "丐帮胖传信弟子",
+      "proposedId": "fat-beggar-messenger-ch25",
+      "canonicalName": "丐帮胖传信弟子",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十五回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十五回",
+          "kind": "appears",
+          "note": "在第二十五回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "丐帮瘦传信弟子",
+      "proposedId": "thin-beggar-messenger-ch25",
+      "canonicalName": "丐帮瘦传信弟子",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十五回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十五回",
+          "kind": "appears",
+          "note": "在第二十五回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "简长老",
+      "proposedId": "jian-elder",
+      "canonicalName": "简长老",
+      "aliases": [
+        "东路简长老"
+      ],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十六回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第三十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十六回",
+          "kind": "appears",
+          "note": "在第二十六回有可区分的对白或连续行动。"
+        },
+        {
+          "ref": "第二十七回",
+          "kind": "appears",
+          "note": "在第二十六回有可区分的对白或连续行动。"
+        },
+        {
+          "ref": "第二十八回",
+          "kind": "appears",
+          "note": "在第二十六回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "彭长老",
+      "proposedId": "peng-elder",
+      "canonicalName": "彭长老",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十六回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第四十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十六回",
+          "kind": "appears",
+          "note": "在第二十六回有可区分的对白或连续行动。"
+        },
+        {
+          "ref": "第二十七回",
+          "kind": "appears",
+          "note": "在第二十六回有可区分的对白或连续行动。"
+        },
+        {
+          "ref": "第二十八回",
+          "kind": "appears",
+          "note": "在第二十六回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "梁长老",
+      "proposedId": "liang-elder",
+      "canonicalName": "梁长老",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第二十六回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第三十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十六回",
+          "kind": "appears",
+          "note": "在第二十六回有可区分的对白或连续行动。"
+        },
+        {
+          "ref": "第二十七回",
+          "kind": "appears",
+          "note": "在第二十六回有可区分的对白或连续行动。"
+        },
+        {
+          "ref": "第二十八回",
+          "kind": "appears",
+          "note": "在第二十六回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "丐帮岳州集会弟子",
+      "proposedId": "beggar-gang-disciples-ch26",
+      "canonicalName": "丐帮岳州集会弟子",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随四大长老赴会与布阵，除具名长老及黎生、余兆兴外不可区分。",
+      "appearanceRefs": [
+        "第二十六回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十六回",
+          "kind": "appears",
+          "note": "随四大长老赴会与布阵，除具名长老及黎生、余兆兴外不可区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "轩辕台丐帮群丐",
+      "proposedId": "beggar-assembly-ch27",
+      "canonicalName": "轩辕台丐帮群丐",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "参加君山大会、哭祭与布阵，无法逐一区分。",
+      "appearanceRefs": [
+        "第二十七回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十七回",
+          "kind": "appears",
+          "note": "参加君山大会、哭祭与布阵，无法逐一区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "铁掌帮弟子",
+      "proposedId": "iron-palm-disciples-ch27",
+      "canonicalName": "铁掌帮弟子",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随裘千仞到轩辕台压阵，未给出个人姓名。",
+      "appearanceRefs": [
+        "第二十七回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十七回",
+          "kind": "appears",
+          "note": "随裘千仞到轩辕台压阵，未给出个人姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "君山丐帮帮众",
+      "proposedId": "beggar-assembly-ch28",
+      "canonicalName": "君山丐帮帮众",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "见证打狗棒法、改立帮主并处理后事，无法逐一区分。",
+      "appearanceRefs": [
+        "第二十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十八回",
+          "kind": "appears",
+          "note": "见证打狗棒法、改立帮主并处理后事，无法逐一区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "铁掌峰帮众",
+      "proposedId": "iron-palm-disciples-ch28",
+      "canonicalName": "铁掌峰帮众",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "守卫铁掌峰、放火和搜索闯入者，未给出个人姓名。",
+      "appearanceRefs": [
+        "第二十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十八回",
+          "kind": "appears",
+          "note": "守卫铁掌峰、放火和搜索闯入者，未给出个人姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "农夫",
+      "proposedId": "yideng-farmer",
+      "canonicalName": "农夫",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "一灯座下渔樵耕读之农夫，指定版本未称武三通。",
+      "appearanceRefs": [
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十九回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十九回",
+          "kind": "appears",
+          "note": "一灯座下渔樵耕读之农夫，指定版本未称武三通。"
+        },
+        {
+          "ref": "第三十回",
+          "kind": "appears",
+          "note": "一灯座下渔樵耕读之农夫，指定版本未称武三通。"
+        }
+      ]
+    },
+    {
+      "observedName": "书生",
+      "proposedId": "yideng-scholar",
+      "canonicalName": "书生",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "一灯座下渔樵耕读之书生，指定版本正文未称朱子柳。",
+      "appearanceRefs": [
+        "第三十回",
+        "第三十一回",
+        "第三十九回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十回",
+          "kind": "appears",
+          "note": "一灯座下渔樵耕读之书生，指定版本正文未称朱子柳。"
+        }
+      ]
+    },
+    {
+      "observedName": "一灯座下小沙弥",
+      "proposedId": "yideng-novice-ch30",
+      "canonicalName": "一灯座下小沙弥",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十回",
+        "第三十一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十回",
+          "kind": "appears",
+          "note": "在第三十回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "铁掌帮假哑艄公",
+      "proposedId": "iron-palm-false-mute-boatman-ch31",
+      "canonicalName": "铁掌帮假哑艄公",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十一回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十一回",
+          "kind": "appears",
+          "note": "在第三十一回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "溪边田中农人",
+      "proposedId": "riverside-farmers-ch31",
+      "canonicalName": "溪边田中农人",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "在穆念慈告警场景的远处劳作，不可区分个人身份。",
+      "appearanceRefs": [
+        "第三十一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十一回",
+          "kind": "appears",
+          "note": "在穆念慈告警场景的远处劳作，不可区分个人身份。"
+        }
+      ]
+    },
+    {
+      "observedName": "铁掌帮船夫",
+      "proposedId": "iron-palm-boatmen-ch32",
+      "canonicalName": "铁掌帮船夫",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "伪装舟子诱郭黄上船并在险滩加害，未给出姓名。",
+      "appearanceRefs": [
+        "第三十二回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十二回",
+          "kind": "appears",
+          "note": "伪装舟子诱郭黄上船并在险滩加害，未给出姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "梁子翁夜行弟子",
+      "proposedId": "liang-disciples-runners-ch32",
+      "canonicalName": "梁子翁夜行弟子",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "两人夜行交谈周伯通中计之事，正文未给出姓名。",
+      "appearanceRefs": [
+        "第三十二回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十二回",
+          "kind": "appears",
+          "note": "两人夜行交谈周伯通中计之事，正文未给出姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "梁子翁门下弟子",
+      "proposedId": "liang-disciples-ch33",
+      "canonicalName": "梁子翁门下弟子",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随梁子翁等围困周伯通与柯镇恶，未给出可区分姓名。",
+      "appearanceRefs": [
+        "第三十三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十三回",
+          "kind": "appears",
+          "note": "随梁子翁等围困周伯通与柯镇恶，未给出可区分姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "欧阳锋所杀忠孝书生",
+      "proposedId": "ouyang-slain-scholar-ch34",
+      "canonicalName": "欧阳锋所杀忠孝书生",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十四回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十四回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十四回",
+          "kind": "appears",
+          "note": "在第三十四回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "金国官船随从",
+      "proposedId": "jin-boats-retinue-ch34",
+      "canonicalName": "金国官船随从",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "乘多艘官船与完颜洪烈一行抵达南湖，未给出个人姓名。",
+      "appearanceRefs": [
+        "第三十四回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十四回",
+          "kind": "appears",
+          "note": "乘多艘官船与完颜洪烈一行抵达南湖，未给出个人姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "完颜洪烈南湖随从",
+      "proposedId": "jin-retinue-ch35",
+      "canonicalName": "完颜洪烈南湖随从",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "二三十人乘船登岸随王府高手行动，未给出个人姓名。",
+      "appearanceRefs": [
+        "第三十五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十五回",
+          "kind": "appears",
+          "note": "二三十人乘船登岸随王府高手行动，未给出个人姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "蒙古诸将与军士",
+      "proposedId": "mongol-commanders-ch36",
+      "canonicalName": "蒙古诸将与军士",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随成吉思汗征金、西征与升帐点将，具名将领已单列。",
+      "appearanceRefs": [
+        "第三十六回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十六回",
+          "kind": "appears",
+          "note": "随成吉思汗征金、西征与升帐点将，具名将领已单列。"
+        }
+      ]
+    },
+    {
+      "observedName": "郭靖军营亲卫",
+      "proposedId": "mongol-camp-guards-ch37",
+      "canonicalName": "郭靖军营亲卫",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "守卫帅帐、传令并参与攻城，未给出个人姓名。",
+      "appearanceRefs": [
+        "第三十七回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十七回",
+          "kind": "appears",
+          "note": "守卫帅帐、传令并参与攻城，未给出个人姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "花剌子模守军",
+      "proposedId": "khwarazm-defenders-ch37",
+      "canonicalName": "花剌子模守军",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "守卫撒麻尔罕与抵抗蒙古军，无法逐一区分。",
+      "appearanceRefs": [
+        "第三十七回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十七回",
+          "kind": "appears",
+          "note": "守卫撒麻尔罕与抵抗蒙古军，无法逐一区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "李志常",
+      "proposedId": "li-zhichang",
+      "canonicalName": "李志常",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十八回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十八回",
+          "kind": "appears",
+          "note": "在第三十八回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "夏志诚",
+      "proposedId": "xia-zhicheng",
+      "canonicalName": "夏志诚",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十八回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十八回",
+          "kind": "appears",
+          "note": "在第三十八回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "于志可",
+      "proposedId": "yu-zhike",
+      "canonicalName": "于志可",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十八回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十八回",
+          "kind": "appears",
+          "note": "在第三十八回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "张志素",
+      "proposedId": "zhang-zhisu",
+      "canonicalName": "张志素",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十八回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十八回",
+          "kind": "appears",
+          "note": "在第三十八回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "王志明",
+      "proposedId": "wang-zhiming",
+      "canonicalName": "王志明",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十八回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十八回",
+          "kind": "appears",
+          "note": "在第三十八回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "宋德方",
+      "proposedId": "song-defang",
+      "canonicalName": "宋德方",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十八回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十八回",
+          "kind": "appears",
+          "note": "在第三十八回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "丘处机其余十二名弟子",
+      "proposedId": "qiu-disciples-remaining-ch38",
+      "canonicalName": "丘处机其余十一名弟子",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "丘处机此行共携十八名弟子，除正文具名七人（含尹志平）外余者不可区分。",
+      "appearanceRefs": [
+        "第三十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十八回",
+          "kind": "appears",
+          "note": "丘处机此行共携十八名弟子，除正文具名七人（含尹志平）外余者不可区分。"
+        }
+      ]
+    },
+    {
+      "observedName": "黄蓉所率丐帮帮众",
+      "proposedId": "beggar-rescue-riders-ch38",
+      "canonicalName": "黄蓉所率丐帮帮众",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "千余名帮众骑马候于宫外准备救郭靖，未给出个人姓名。",
+      "appearanceRefs": [
+        "第三十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十八回",
+          "kind": "appears",
+          "note": "千余名帮众骑马候于宫外准备救郭靖，未给出个人姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "追捕郭靖的蒙古军",
+      "proposedId": "mongol-pursuit-army-ch38",
+      "canonicalName": "追捕郭靖的蒙古军",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "奉成吉思汗命围捕郭靖，具名将领已单列。",
+      "appearanceRefs": [
+        "第三十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十八回",
+          "kind": "appears",
+          "note": "奉成吉思汗命围捕郭靖，具名将领已单列。"
+        }
+      ]
+    },
+    {
+      "observedName": "杨过",
+      "proposedId": "yangguo",
+      "canonicalName": "杨过",
+      "aliases": [
+        "杨改之"
+      ],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "穆念慈之子在本回实际出场，郭靖为他取名杨过、字改之。",
+      "appearanceRefs": [
+        "第四十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第四十回",
+          "kind": "appears",
+          "note": "穆念慈之子在本回实际出场，郭靖为他取名杨过、字改之。"
+        }
+      ]
+    },
+    {
+      "observedName": "成吉思汗末次出猎从军",
+      "proposedId": "genghis-final-hunt-retinue-ch40",
+      "canonicalName": "成吉思汗末次出猎从军",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "collective",
+      "entityKind": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-collective",
+      "decisionReason": "随大汗与郭靖谈论英雄功罪，未给出个人姓名。",
+      "appearanceRefs": [
+        "第四十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第四十回",
+          "kind": "appears",
+          "note": "随大汗与郭靖谈论英雄功罪，未给出个人姓名。"
+        }
+      ]
+    },
+    {
+      "observedName": "乔寨主",
+      "proposedId": "qiao-zhaizhu",
+      "canonicalName": "乔寨主",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十二回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十二回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十二回",
+          "kind": "appears",
+          "note": "在第三十二回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "石彦明",
+      "proposedId": "shi-yanming",
+      "canonicalName": "石彦明",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "第二十三回密室中的骸骨与金牌可归并为武功大夫石彦明，尸身实际进入场景。",
+      "appearanceRefs": [
+        "第二十三回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二十三回",
+          "kind": "appears",
+          "note": "第二十三回密室中的骸骨与金牌可归并为武功大夫石彦明，尸身实际进入场景。"
+        }
+      ]
+    },
+    {
+      "observedName": "莫图根",
+      "proposedId": "motugen",
+      "canonicalName": "莫图根",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十七回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十七回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十七回",
+          "kind": "appears",
+          "note": "在第三十七回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "摩诃末",
+      "proposedId": "muhammad-khwarazm",
+      "canonicalName": "摩诃末",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "花剌子模国王；第三十七回破城时亲自弃城逃走，属实际进入行动链。",
+      "appearanceRefs": [
+        "第三十六回",
+        "第三十七回",
+        "第三十八回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十六回",
+          "kind": "appears",
+          "note": "花剌子模国王；第三十七回破城时亲自弃城逃走，属实际进入行动链。"
+        },
+        {
+          "ref": "第三十七回",
+          "kind": "appears",
+          "note": "花剌子模国王；第三十七回破城时亲自弃城逃走，属实际进入行动链。"
+        },
+        {
+          "ref": "第三十八回",
+          "kind": "appears",
+          "note": "花剌子模国王；第三十七回破城时亲自弃城逃走，属实际进入行动链。"
+        }
+      ]
+    },
+    {
+      "observedName": "李全",
+      "proposedId": "li-quan",
+      "canonicalName": "李全",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第四十回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第四十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第四十回",
+          "kind": "appears",
+          "note": "在第四十回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "杨妙真",
+      "proposedId": "yang-miaozhen",
+      "canonicalName": "杨妙真",
+      "aliases": [
+        "杨大小姐"
+      ],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第四十回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第四十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第四十回",
+          "kind": "appears",
+          "note": "在第四十回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "上官剑南",
+      "proposedId": "shangguan-jiannan",
+      "canonicalName": "上官剑南",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "作为铁掌帮前任帮主及裘千仞之师在帮史和劝诫中被追述，未进入当前场景。",
+      "appearanceRefs": [
+        "第三十二回",
+        "第三十九回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十二回",
+          "kind": "mentioned",
+          "note": "作为铁掌帮前任帮主及裘千仞之师在帮史和劝诫中被追述，未进入当前场景。"
+        },
+        {
+          "ref": "第三十九回",
+          "kind": "mentioned",
+          "note": "作为铁掌帮前任帮主及裘千仞之师在帮史和劝诫中被追述，未进入当前场景。"
+        }
+      ]
+    },
+    {
+      "observedName": "王彦章",
+      "proposedId": "wang-yanzhang",
+      "canonicalName": "王彦章",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "只作为铁枪庙所祭五代名将被提及。",
+      "appearanceRefs": [
+        "第三十五回",
+        "第三十六回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十五回",
+          "kind": "mentioned",
+          "note": "只作为铁枪庙所祭五代名将被提及。"
+        },
+        {
+          "ref": "第三十六回",
+          "kind": "mentioned",
+          "note": "只作为铁枪庙所祭五代名将被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "赵扩",
+      "proposedId": "zhao-kuo",
+      "canonicalName": "赵扩",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "只以当今宁宗之名被完颜洪烈言及。",
+      "appearanceRefs": [
+        "第二回"
+      ],
+      "evidence": [
+        {
+          "ref": "第二回",
+          "kind": "mentioned",
+          "note": "只以当今宁宗之名被完颜洪烈言及。"
+        }
+      ]
+    },
+    {
+      "observedName": "黄裳",
+      "proposedId": "huang-shang",
+      "canonicalName": "黄裳",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "只在九阴真经来历中被追述。",
+      "appearanceRefs": [
+        "第十六回",
+        "第十七回",
+        "第二十五回",
+        "第三十一回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十六回",
+          "kind": "mentioned",
+          "note": "只在九阴真经来历中被追述。"
+        },
+        {
+          "ref": "第十七回",
+          "kind": "mentioned",
+          "note": "只在九阴真经来历中被追述。"
+        },
+        {
+          "ref": "第二十五回",
+          "kind": "mentioned",
+          "note": "只在九阴真经来历中被追述。"
+        },
+        {
+          "ref": "第三十一回",
+          "kind": "mentioned",
+          "note": "只在九阴真经来历中被追述。"
+        }
+      ]
+    },
+    {
+      "observedName": "史弥远",
+      "proposedId": "shi-miyuan",
+      "canonicalName": "史弥远",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "只以南宋宰相身份被传话或叙述。",
+      "appearanceRefs": [
+        "第十三回",
+        "第十六回",
+        "第二十五回",
+        "第四十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第十三回",
+          "kind": "mentioned",
+          "note": "只以南宋宰相身份被传话或叙述。"
+        },
+        {
+          "ref": "第十六回",
+          "kind": "mentioned",
+          "note": "只以南宋宰相身份被传话或叙述。"
+        },
+        {
+          "ref": "第二十五回",
+          "kind": "mentioned",
+          "note": "只以南宋宰相身份被传话或叙述。"
+        },
+        {
+          "ref": "第四十回",
+          "kind": "mentioned",
+          "note": "只以南宋宰相身份被传话或叙述。"
+        }
+      ]
+    },
+    {
+      "observedName": "李福",
+      "proposedId": "li-fu",
+      "canonicalName": "李福",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "作为李全之兄及忠义军内乱死者被追述。",
+      "appearanceRefs": [
+        "第四十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第四十回",
+          "kind": "mentioned",
+          "note": "作为李全之兄及忠义军内乱死者被追述。"
+        }
+      ]
+    },
+    {
+      "observedName": "刘锜",
+      "proposedId": "liu-qi",
+      "canonicalName": "刘锜",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "作为南宋抗金名将被叙述提及。",
+      "appearanceRefs": [
+        "第四十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第四十回",
+          "kind": "mentioned",
+          "note": "作为南宋抗金名将被叙述提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "虞允文",
+      "proposedId": "yu-yunwen",
+      "canonicalName": "虞允文",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "作为南宋抗金名将被叙述提及。",
+      "appearanceRefs": [
+        "第四十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第四十回",
+          "kind": "mentioned",
+          "note": "作为南宋抗金名将被叙述提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "张志敬",
+      "proposedId": "zhang-zhijing",
+      "canonicalName": "张志敬",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "仅在全真教第三代弟子举例中被提及。",
+      "appearanceRefs": [
+        "第三十五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十五回",
+          "kind": "mentioned",
+          "note": "仅在全真教第三代弟子举例中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "王志坦",
+      "proposedId": "wang-zhitan",
+      "canonicalName": "王志坦",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "仅在全真教第三代弟子举例中被提及。",
+      "appearanceRefs": [
+        "第三十五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十五回",
+          "kind": "mentioned",
+          "note": "仅在全真教第三代弟子举例中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "祁志诚",
+      "proposedId": "qi-zhicheng",
+      "canonicalName": "祁志诚",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "仅在全真教第三代弟子举例中被提及。",
+      "appearanceRefs": [
+        "第三十五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十五回",
+          "kind": "mentioned",
+          "note": "仅在全真教第三代弟子举例中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "张志仙",
+      "proposedId": "zhang-zhixian",
+      "canonicalName": "张志仙",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "仅在全真教第三代弟子举例中被提及。",
+      "appearanceRefs": [
+        "第三十五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十五回",
+          "kind": "mentioned",
+          "note": "仅在全真教第三代弟子举例中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "赵志敬",
+      "proposedId": "zhao-zhijing",
+      "canonicalName": "赵志敬",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "仅在全真教第三代弟子举例中被提及。",
+      "appearanceRefs": [
+        "第三十五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十五回",
+          "kind": "mentioned",
+          "note": "仅在全真教第三代弟子举例中被提及。"
+        }
+      ]
+    },
+    {
+      "observedName": "甄志丙",
+      "proposedId": "zhen-zhibing",
+      "canonicalName": "甄志丙",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "mentioned-only",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "shediao-mentioned-only",
+      "decisionReason": "仅在全真教第三代弟子举例中被提及，与本版实际行动的尹志平分离。",
+      "appearanceRefs": [
+        "第三十五回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十五回",
+          "kind": "mentioned",
+          "note": "仅在全真教第三代弟子举例中被提及，与本版实际行动的尹志平分离。"
+        }
+      ]
+    },
+    {
+      "observedName": "成吉思汗书记",
+      "proposedId": "genghis-scribe-ch36",
+      "canonicalName": "成吉思汗书记",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第三十六回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第三十六回"
+      ],
+      "evidence": [
+        {
+          "ref": "第三十六回",
+          "kind": "appears",
+          "note": "在第三十六回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "青州守城官",
+      "proposedId": "qingzhou-gate-officer-ch40",
+      "canonicalName": "青州守城官",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第四十回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第四十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第四十回",
+          "kind": "appears",
+          "note": "在第四十回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "蒙古先锋千夫长",
+      "proposedId": "mongol-vanguard-chiliarch-ch40",
+      "canonicalName": "蒙古先锋千夫长",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第四十回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第四十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第四十回",
+          "kind": "appears",
+          "note": "在第四十回有可区分的对白或连续行动。"
+        }
+      ]
+    },
+    {
+      "observedName": "蒙古后队万夫长",
+      "proposedId": "mongol-rear-myriarch-ch40",
+      "canonicalName": "蒙古后队万夫长",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-person",
+      "presence": "appeared",
+      "likelyCluster": "shediao-scene-role",
+      "decisionReason": "在第四十回有可区分的对白或连续行动。",
+      "appearanceRefs": [
+        "第四十回"
+      ],
+      "evidence": [
+        {
+          "ref": "第四十回",
+          "kind": "appears",
+          "note": "在第四十回有可区分的对白或连续行动。"
+        }
       ]
     }
   ],

@@ -1,0 +1,18 @@
+{
+  "work": "连城诀",
+  "creator": "金庸",
+  "edition": "版本待确认（PDF无版权页；含12章及后记）",
+  "corpusAccess": "user-supplied-full-text",
+  "sourceFileName": "连城诀.pdf",
+  "sourceFormat": "pdf",
+  "sourceEncoding": "pdf-text-layer",
+  "sourceSha256": "48621fa5ce2476c3618605000a80b6b1c0ace581b4ed99d900497483ab89f191",
+  "sourceBytes": 3633391,
+  "rawTextStoredInRepository": false,
+  "unitName": "章",
+  "unitsTotal": 12,
+  "unitsAudited": 0,
+  "inclusionRule": "在所选版本正文中进入场景、具有行动/对白或可被独立区分的人物。",
+  "exclusionRule": "仅被引用而未进入场景的人物、不可区分人群及作者评论不计入出场分母。",
+  "generatedAt": "2026-08-27T04:27:43.770Z"
+}

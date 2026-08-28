@@ -1,7 +1,7 @@
 import { ArrowRight, Network, ScrollText, Users } from "lucide-react";
 import { Link } from "react-router-dom";
 import { ShediaoHeader } from "@/components/ShediaoHeader";
-import { getCharactersByBook, getRelationsByBook } from "@/data";
+import { getPeopleByBook, getVerifiedRelationsByBook } from "@/data";
 import { SHEDIAO_TOPICS } from "@/data/shediaoTopics";
 import { useDocumentMetadata } from "@/hooks/useDocumentMetadata";
 
@@ -17,8 +17,10 @@ export function ShediaoLanding() {
     "射雕英雄传人物图谱 · 江湖谱",
     "探索《射雕英雄传》人物、门派、师承与江湖因缘，进入郭靖、黄蓉和天下五绝的互动关系图。",
   );
-  const characterCount = getCharactersByBook("shediao").length;
-  const relationCount = getRelationsByBook("shediao").length;
+  const characterCount = getPeopleByBook("shediao").filter(
+    (character) => character.presence === "appeared",
+  ).length;
+  const relationCount = getVerifiedRelationsByBook("shediao").length;
 
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -33,10 +35,11 @@ export function ShediaoLanding() {
             <div className="mt-10 flex flex-wrap gap-3">
               <Link to="/shediao/map" className="inline-flex items-center gap-2 rounded-sm bg-primary px-6 py-3 text-sm tracking-widest text-primary-foreground shadow-md shadow-primary/20">展开人物图谱 <ArrowRight size={16} /></Link>
               <Link to="/shediao/topics/five-greats" className="rounded-sm border border-border bg-card/70 px-6 py-3 text-sm tracking-widest hover:border-primary/50">从天下五绝开始</Link>
+              <Link to="/game/shediao" className="rounded-sm border border-border bg-card/70 px-6 py-3 text-sm tracking-widest hover:border-primary/50">挑战十问江湖</Link>
             </div>
             <dl className="mt-14 flex gap-10 text-sm text-muted-foreground">
-              <div><dt className="text-3xl font-semibold text-foreground">{characterCount}</dt><dd className="mt-1 tracking-widest">位人物</dd></div>
-              <div><dt className="text-3xl font-semibold text-foreground">{relationCount}</dt><dd className="mt-1 tracking-widest">段因缘</dd></div>
+              <div><dt className="text-3xl font-semibold text-foreground">{characterCount}</dt><dd className="mt-1 tracking-widest">位实际出场</dd></div>
+              <div><dt className="text-3xl font-semibold text-foreground">{relationCount}</dt><dd className="mt-1 tracking-widest">条核验因缘</dd></div>
               <div><dt className="text-3xl font-semibold text-foreground">3</dt><dd className="mt-1 tracking-widest">个首发专题</dd></div>
             </dl>
           </div>

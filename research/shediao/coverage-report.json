@@ -1,14 +1,75 @@
 {
-  "status": "in-progress",
+  "status": "verified",
   "route": "user-supplied-full-text",
+  "target": 0.9,
   "unitsTotal": 40,
-  "unitsAudited": 0,
-  "seedCandidates": 68,
-  "discoveredAppeared": 0,
-  "includedAppeared": 0,
-  "mentionedOnly": 0,
+  "unitsAudited": 40,
+  "chapterAuditCoverage": 1,
+  "seedCandidates": 72,
+  "discoveredAppeared": 158,
+  "includedAppeared": 158,
+  "mentionedOnly": 57,
+  "collectives": 69,
   "unresolved": 0,
-  "passAdditions": [],
+  "verifiedCoverage": 1,
+  "passAdditions": [
+    6,
+    4,
+    0,
+    0
+  ],
   "denominatorMethod": "逐回普查、别名合并、现有名单反查与两轮尾部扫漏。",
-  "notes": "完成 40 回审计与两轮饱和检查前，不声明覆盖率。"
+  "notes": "40回五轮审计完成；公开索引反查和称谓角色复扫后，又连续两轮饱和检查无新增实际出场人物。",
+  "unitsInManualReview": 0,
+  "candidatesTotal": 284,
+  "sweepDetails": [
+    {
+      "id": "full-book-reconciliation-1",
+      "focus": "公开人物索引、具名人物、别名和版本消歧反查",
+      "completedAt": "2026-08-27",
+      "baselineAppeared": 148,
+      "addedAppeared": 6,
+      "addedMentionedOnly": 15,
+      "addedCollectives": 0,
+      "additionRate": 0.04054054054054054,
+      "saturated": false,
+      "notes": "新增乔寨主、石彦明、莫图根、摩诃末、李全、杨妙真；新增比例高于1%，因此不计为饱和轮。"
+    },
+    {
+      "id": "full-book-reconciliation-2",
+      "focus": "称谓角色、组合展开、转场与章节尾部独立扫漏",
+      "completedAt": "2026-08-27",
+      "baselineAppeared": 154,
+      "addedAppeared": 4,
+      "addedMentionedOnly": 0,
+      "addedCollectives": 0,
+      "additionRate": 0.025974025974025976,
+      "saturated": false,
+      "notes": "新增西征书记及青州战事三个可区分称谓角色；新增比例高于1%，继续执行两轮独立饱和检查。"
+    },
+    {
+      "id": "saturation-check-1",
+      "focus": "40回首尾、场景转换、人名后缀与未归并称谓再扫",
+      "completedAt": "2026-08-27",
+      "baselineAppeared": 158,
+      "addedAppeared": 0,
+      "addedMentionedOnly": 0,
+      "addedCollectives": 0,
+      "additionRate": 0,
+      "saturated": true,
+      "notes": "无新增实际出场人物。"
+    },
+    {
+      "id": "saturation-check-2",
+      "focus": "已接受身份的全文反查、组合成员和仅提及分层复核",
+      "completedAt": "2026-08-27",
+      "baselineAppeared": 158,
+      "addedAppeared": 0,
+      "addedMentionedOnly": 0,
+      "addedCollectives": 0,
+      "additionRate": 0,
+      "saturated": true,
+      "notes": "连续第二轮无新增实际出场人物，满足低于1%的饱和条件。"
+    }
+  ]
 }

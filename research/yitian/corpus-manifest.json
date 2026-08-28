@@ -1,0 +1,18 @@
+{
+  "work": "倚天屠龙记",
+  "creator": "金庸",
+  "edition": "第三次修订文本（世纪新修版体系；版权页待确认）",
+  "corpusAccess": "user-supplied-full-text",
+  "sourceFileName": "金庸-倚天屠龙记txt精校版 (1).txt",
+  "sourceFormat": "txt",
+  "sourceEncoding": "gb18030",
+  "sourceSha256": "6a834ea129c8afaf0aba01aa790a41f31fceead707aa852d586e335f38a52f97",
+  "sourceBytes": 2012328,
+  "rawTextStoredInRepository": false,
+  "unitName": "章",
+  "unitsTotal": 40,
+  "unitsAudited": 0,
+  "inclusionRule": "在所选版本正文中进入场景、具有行动/对白或可被独立区分的人物。",
+  "exclusionRule": "仅被引用而未进入场景的人物、不可区分人群及作者评论不计入出场分母。",
+  "generatedAt": "2026-08-27T04:27:43.717Z"
+}

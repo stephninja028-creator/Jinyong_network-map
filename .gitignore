@@ -6,3 +6,6 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# User-supplied copyrighted corpora stay local and must never enter Git.
+corpus-input/

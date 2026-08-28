@@ -17,7 +17,11 @@ const ORDER: RelationType[] = [
 ];
 
 export default function Legend() {
-  const [open, setOpen] = useState(true);
+  const [open, setOpen] = useState(() =>
+    typeof window === "undefined"
+      ? true
+      : window.matchMedia("(min-width: 768px)").matches,
+  );
 
   return (
     <div
@@ -31,6 +35,7 @@ export default function Legend() {
       <button
         onClick={() => setOpen((v) => !v)}
         className="flex w-full items-center justify-between px-3.5 py-2.5 transition-colors hover:bg-accent/40"
+        aria-expanded={open}
       >
         <span className="flex items-center gap-2.5">
           <span className="inline-block h-4 w-1 bg-primary/80" />

@@ -15,8 +15,37 @@
 - `chapter-ledger.jsonl`：逐回审计状态、人物与关系变化
 - `identity-ledger.json`：人物名、别名、合并及排除判断
 - `coverage-report.json`：覆盖率与两轮扫漏结果
+- `source-ledger.json`：语料与种子名单的来源、用途和版权边界
+- `manual-decisions.json`：逐回人工判断与身份归并；重新提取时保留
 
-完成全部 40 回、身份归并和两轮尾部扫漏前，不对外声明“完整”或具体覆盖率。
+每回必须依次完成姓名、称谓角色、组合展开、别名归并和尾部扫漏五轮。只有五轮均完成且状态为 `audited` 的回目，才计入人工审计完成数。
+
+## 校验账本
+
+```bash
+npm run audit:shediao:validate
+```
+
+若本地已有与清单哈希一致的原文，可附带路径同时复核全文哈希、40 回切分和逐回指纹：
+
+```bash
+npm run audit:shediao:validate -- /absolute/path/to/corpus.txt
+```
+
+当前 40 回均已完成五轮审计，身份归并与四轮全书复核完成：前两轮分别新增 6、4 位实际出场人物，因新增率高于 1% 不计为饱和轮；随后两轮均为 0 新增，满足连续两轮低于 1% 的门槛。最终账本记录 158 位实际出场人物、57 位仅被提及人物、69 个组合实体和 0 个未决身份。
+
+在指定版本和本项目审计口径下，覆盖报告现为 `verified`。这代表流程门槛已满足，不代表对文学文本作绝对零遗漏声明。
+
+## 当前原文状态
+
+项目当前已恢复清单中登记的《射雕英雄传》TXT，路径为 `corpus-input/金庸-射雕英雄传txt精校版 (3).txt`。校验器要求文件大小为 1,952,980 字节且 SHA-256 为 `bed85657394265e01db47fd64375c43af2e73ce6a7fedeb16d1c57c394c2a1a3`。
+
+逐回工作方式与批次校验规则见 `docs/BOOK_AUDIT_WORKFLOW.md`。第 1–40 回及全书扫漏均已完成；审计数据可用以下命令重新生成并校验应用层数据：
+
+```bash
+npm run audit:shediao:generate
+npm run audit:shediao:validate -- "corpus-input/金庸-射雕英雄传txt精校版 (3).txt"
+```
 
 ## 重新初始化
 

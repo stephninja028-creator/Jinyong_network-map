@@ -419,6 +419,17 @@ export default function GraphCanvas({
         <filter id="bg-blur" x="-50%" y="-50%" width="200%" height="200%">
           <feGaussianBlur stdDeviation="38" />
         </filter>
+        <marker
+          id="relation-arrow"
+          viewBox="0 0 8 8"
+          refX="7"
+          refY="4"
+          markerWidth="6"
+          markerHeight="6"
+          orient="auto-start-reverse"
+        >
+          <path d="M 0 0 L 8 4 L 0 8 z" fill={INK_MID} opacity={0.8} />
+        </marker>
       </defs>
       <g ref={gRef}>
         {/* ===== 最底层：小说水墨烟云背景 ===== */}
@@ -530,6 +541,7 @@ export default function GraphCanvas({
                   strokeWidth={baseW}
                   strokeDasharray={style.dash}
                   strokeLinecap="round"
+                  markerEnd={focusId && active ? "url(#relation-arrow)" : undefined}
                   opacity={0.85}
                 />
                 {focusId && active && (
@@ -745,7 +757,7 @@ export default function GraphCanvas({
 
     {/* ===== 右上角：水墨微缩导航图 (舆图) - 不起眼、不影响，且支持拖拽 ===== */}
     <div
-      className="absolute top-[120px] right-5 z-20 hidden flex-col items-end gap-1.5 md:flex"
+      className={`absolute right-5 z-20 hidden flex-col items-end gap-1.5 md:flex ${bookFilter === "shediao" ? "top-[220px]" : "top-[120px]"}`}
       style={{
         transform: `translate(${dragOffset.x}px, ${dragOffset.y}px)`,
         pointerEvents: "auto",

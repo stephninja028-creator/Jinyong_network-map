@@ -21,7 +21,53 @@ export type BookId =
 
 export type Importance = "protagonist" | "major" | "secondary";
 
-export interface CharacterProfile {
+export type Presence = "appeared" | "mentioned-only";
+export type EntityKind = "named-person" | "unnamed-individual" | "collective";
+export type AuditStatus = "unverified" | "candidate" | "verified";
+export type RelationDirection = "directed" | "bidirectional";
+export type CorpusAccess =
+  | "awaiting-corpus"
+  | "reference-only"
+  | "user-supplied-full-text"
+  | "licensed-full-text";
+export type CoverageStatus = "waiting" | "in-progress" | "verified";
+export type GameAvailability = "locked" | "preview" | "ready";
+export type EvidenceKind =
+  | "appears"
+  | "mentioned"
+  | "identity"
+  | "faction"
+  | "skill"
+  | "experience"
+  | "relationship";
+
+export interface Evidence {
+  ref: string;
+  kind: EvidenceKind;
+  note: string;
+  sourceIndex?: number;
+}
+
+export interface CharacterExperience {
+  title: string;
+  ref: string;
+  detail: string;
+}
+
+export interface CharacterBookMetadata {
+  aliases?: string[];
+  presence?: Presence;
+  entityKind?: EntityKind;
+  clusterIds?: string[];
+  experiences?: CharacterExperience[];
+  firstAppearance?: string;
+  lastAppearance?: string;
+  appearanceRefs?: string[];
+  evidence?: Evidence[];
+  auditStatus?: AuditStatus;
+}
+
+export interface CharacterProfile extends CharacterBookMetadata {
   faction: string;
   role: string;
   skills?: string[];
@@ -35,9 +81,16 @@ export type RelationType =
   | "sworn" // 结义 - 金褐线
   | "enemy" // 仇敌 - 灰色虚线
   | "friend" // 挚友/其他 - 淡墨线
-  | "ally"; // 同门/从属 - 淡墨细线
+  | "ally" // 同盟 - 淡墨细线
+  | "rival"
+  | "authority"
+  | "service"
+  | "secret"
+  | "betrayal"
+  | "investigation"
+  | "encounter";
 
-export interface Character {
+export interface Character extends CharacterBookMetadata {
   id: string;
   name: string;
   alias?: string; // 别号
@@ -51,6 +104,7 @@ export interface Character {
 }
 
 export interface Relation {
+  id?: string;
   source: string;
   target: string;
   type: RelationType;
@@ -58,7 +112,89 @@ export interface Relation {
   books?: BookId[]; // 关系发生或被重点呈现的作品
   stage?: string; // 关系所处阶段，如「蒙古少年时期」
   detail?: string; // 对关系变化的补充说明
+  confidence?: 1 | 2 | 3 | 4 | 5;
+  evidenceRefs?: string[];
+  sourceIndexes?: number[];
   spoiler?: boolean;
+  direction?: RelationDirection;
+  sourceRole?: string;
+  targetRole?: string;
+  quizLabel?: string;
+  auditStatus?: AuditStatus;
+  quizEligible?: boolean;
+}
+
+export interface ResolvedRelation extends Relation {
+  id: string;
+  direction: RelationDirection;
+  quizLabel: string;
+  auditStatus: AuditStatus;
+  quizEligible: boolean;
+}
+
+export interface BookAuditSummary {
+  bookId: BookId;
+  edition: string;
+  corpusAccess: CorpusAccess;
+  coverageStatus: CoverageStatus;
+  unitsTotal: number | null;
+  unitsAudited: number;
+  includedAppeared: number;
+  verifiedCoverage: number | null;
+  unresolved: number;
+  passAdditions: number[];
+  gameAvailability: GameAvailability;
+  note: string;
+}
+
+export interface QuizPathStep {
+  relationId: string;
+  from: string;
+  to: string;
+  label: string;
+  detail: string;
+  evidenceRefs: string[];
+}
+
+export interface QuizPath {
+  characterIds: string[];
+  steps: QuizPathStep[];
+}
+
+export interface QuizQuestion {
+  id: string;
+  bookId: BookId;
+  level: number;
+  pathLength: 1 | 2;
+  durationSeconds: 20 | 30;
+  startCharacterId: string;
+  endCharacterId: string;
+  acceptedPaths: QuizPath[];
+  candidateCharacterIds: string[];
+  relationOptions: string[];
+  preview: boolean;
+}
+
+export interface LevelProgress {
+  stars: 0 | 1 | 2 | 3;
+  bestRemainingMs: number;
+  failures: number;
+}
+
+export interface BookGameProgress {
+  levels: Record<string, LevelProgress>;
+  bestStreak: number;
+  endlessBest: number;
+  bestCampaignScore: number;
+  campaignCompletions: number;
+}
+
+export interface GameProgress {
+  schemaVersion: 1;
+  questionBankVersion: string;
+  books: Partial<Record<BookId, BookGameProgress>>;
+  spoilerAcknowledgements: BookId[];
+  huashanSpoilerAcknowledged: boolean;
 }
 
 export interface BookMeta {
@@ -194,5 +330,12 @@ export const RELATION_STYLES: Record<
   sworn: { label: "结义", color: "#96702e" },
   enemy: { label: "仇敌", color: "#9b9588", dash: "2 4" },
   friend: { label: "挚友", color: "#7d7869", dash: "10 5" },
-  ally: { label: "同门", color: "#a8a294", dash: "1 3" },
+  ally: { label: "同盟", color: "#a8a294", dash: "1 3" },
+  rival: { label: "竞逐", color: "#8a6f4d", dash: "8 3" },
+  authority: { label: "统属", color: "#4f5964", dash: "5 2" },
+  service: { label: "效力", color: "#66705d", dash: "3 3" },
+  secret: { label: "隐情", color: "#715b73", dash: "2 3" },
+  betrayal: { label: "背叛", color: "#8f3b32", dash: "2 2" },
+  investigation: { label: "追查", color: "#526d78", dash: "7 3" },
+  encounter: { label: "相逢", color: "#8c8474", dash: "1 4" },
 };

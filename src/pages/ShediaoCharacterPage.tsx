@@ -1,10 +1,11 @@
 import { ArrowLeft, ArrowRight, Landmark, Network, Swords } from "lucide-react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { ShediaoHeader } from "@/components/ShediaoHeader";
+import { CharacterRecordSections } from "@/components/CharacterRecordSections";
 import {
   characterMap,
   getCharacterForBook,
-  getRelationsOfCharacter,
+  getVerifiedRelationsOfCharacter,
   RELATION_STYLES,
 } from "@/data";
 import { useDocumentMetadata } from "@/hooks/useDocumentMetadata";
@@ -12,11 +13,12 @@ import { useDocumentMetadata } from "@/hooks/useDocumentMetadata";
 export function ShediaoCharacterPage() {
   const { id } = useParams();
   const baseCharacter = id ? characterMap.get(id) : undefined;
-  const character = baseCharacter?.books.includes("shediao")
+  const character = baseCharacter?.books.includes("shediao") &&
+    baseCharacter.entityKind !== "collective"
     ? getCharacterForBook(baseCharacter, "shediao")
     : undefined;
   const relations = character
-    ? getRelationsOfCharacter(character.id, "shediao")
+    ? getVerifiedRelationsOfCharacter(character.id, "shediao")
     : [];
   useDocumentMetadata(
     character ? `${character.name} · 射雕英雄传人物档案` : "射雕英雄传人物档案",
@@ -51,6 +53,9 @@ export function ShediaoCharacterPage() {
           <article>
             <p className="text-xs tracking-[0.4em] text-primary">生平纪略 · 无跨书剧透</p>
             <p className="mt-5 text-justify text-lg leading-9">{character.bio}</p>
+            <div className="mt-10 border-t border-border pt-8">
+              <CharacterRecordSections character={character} />
+            </div>
             <Link to={`/shediao/map?character=${character.id}`} className="mt-8 inline-flex items-center gap-2 border-b border-primary pb-2 text-sm tracking-widest text-primary"><Network size={16} /> 在图谱中定位</Link>
           </article>
           <aside>
@@ -63,9 +68,13 @@ export function ShediaoCharacterPage() {
                 const other = getCharacterForBook(otherBase, "shediao");
                 return (
                   <li key={`${relation.source}-${relation.target}-${relation.type}-${relation.label}`}>
-                    <Link to={`/shediao/characters/${other.id}`} className="group flex items-center justify-between border-b border-border py-3">
-                      <span><strong className="font-medium group-hover:text-primary">{other.name}</strong><small className="ml-2 text-muted-foreground">{relation.label}</small></span>
-                      <ArrowRight size={14} style={{ color: RELATION_STYLES[relation.type].color }} />
+                    <Link to={`/shediao/characters/${other.id}`} className="group block border-b border-border py-3">
+                      <span className="flex items-center justify-between">
+                        <span><strong className="font-medium group-hover:text-primary">{other.name}</strong><small className="ml-2 text-muted-foreground">{relation.direction === "bidirectional" ? "↔" : relation.source === character.id ? "→" : "←"} {relation.label}</small></span>
+                        <ArrowRight size={14} style={{ color: RELATION_STYLES[relation.type].color }} />
+                      </span>
+                      {relation.detail && <span className="mt-1 block text-xs leading-5 text-muted-foreground">{relation.detail}</span>}
+                      {relation.evidenceRefs && relation.evidenceRefs.length > 0 && <span className="mt-1 block text-[11px] text-primary/80">据 {relation.evidenceRefs.join("、")}</span>}
                     </Link>
                   </li>
                 );

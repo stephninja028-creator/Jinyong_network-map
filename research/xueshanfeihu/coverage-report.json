@@ -1,0 +1,18 @@
+{
+  "status": "in-progress",
+  "route": "user-supplied-full-text",
+  "target": 0.9,
+  "unitsTotal": 10,
+  "unitsAudited": 0,
+  "chapterAuditCoverage": 0,
+  "seedCandidates": 0,
+  "discoveredAppeared": 0,
+  "includedAppeared": 0,
+  "mentionedOnly": 0,
+  "collectives": 0,
+  "unresolved": 0,
+  "verifiedCoverage": null,
+  "passAdditions": [],
+  "denominatorMethod": "逐回普查、别名合并、双源名单反查与两轮尾部扫漏。",
+  "notes": "完成全部章节审计与两轮饱和检查前，不声明覆盖率。"
+}

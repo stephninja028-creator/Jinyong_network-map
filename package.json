@@ -8,8 +8,11 @@
     "build": "vite build",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
+    "audit:init": "node scripts/init-book-audit.mjs",
     "audit:shediao:init": "node scripts/build-shediao-audit.mjs",
     "audit:shediao:extract": "node scripts/extract-shediao-candidates.mjs",
+    "audit:shediao:validate": "node scripts/validate-shediao-audit.mjs",
+    "audit:shediao:generate": "node scripts/generate-shediao-audit-data.mjs",
     "lint": "tsc --noEmit",
     "test": "vitest run"
   },

@@ -96,6 +96,13 @@
   }
 }
 
+@media (min-width: 64rem) {
+  .game-lobby-hero-grid {
+    grid-template-columns: minmax(0, 1fr) 420px;
+    align-items: center;
+  }
+}
+
 /* 入场动画：墨滴晕染纸面效果 */
 @keyframes ink-drop {
   from {
@@ -125,4 +132,18 @@
 
 @utility animate-bounce {
   animation: bounce 1.2s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

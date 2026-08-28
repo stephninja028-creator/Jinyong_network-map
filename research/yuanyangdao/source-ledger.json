@@ -1,0 +1,14 @@
+{
+  "work": "鸳鸯刀",
+  "sources": [
+    {
+      "id": "user-corpus",
+      "type": "user-supplied-full-text",
+      "title": "金庸-鸳鸯刀txt精校版.txt",
+      "storedInRepository": false
+    }
+  ],
+  "requirements": [
+    "补充至少两个独立公开人物来源，用于种子名单反查。"
+  ]
+}

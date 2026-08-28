@@ -9,6 +9,9 @@
 - `/shediao/map`：《射雕英雄传》纯净关系图
 - `/shediao/characters/:id`：可分享人物档案
 - `/shediao/topics/:slug`：天下五绝、江南七怪、全真七子专题
+- `/game`：从《射雕英雄传》开始的十四部线性大关
+- `/game/:bookId`：单书十题关系链积分挑战；满分 1000，达到 600 分通关
+- `/game/huashan`：跨书“华山论剑”入口
 
 《射雕》视图使用分作品人物档案和关系范围，默认不混入《神雕侠侣》的生平与关系剧透。
 
@@ -48,5 +51,7 @@ npm run build
 - `src/pages/`
 - `src/components/`
 - `src/data/`
+
+原著文件放入本地 `corpus-input/` 目录，该目录不进入 Git。审计账本和覆盖率报告位于 `research/`。
 
 正式发布前仍应完成内容校对、版权评估和部署环境的 SPA 路由回退验证。
