@@ -9,6 +9,7 @@ import {
   getRelationsByBook,
   type BookId,
   type GameProgress,
+  type QuizPath,
 } from "@/data";
 import { GameChallenge, type QuestionResult } from "@/components/game/GameChallenge";
 import {
@@ -38,6 +39,23 @@ function isBookId(value: string | undefined): value is BookId {
 
 function totalScore(results: QuestionResult[]): number {
   return results.reduce((sum, result) => sum + result.score, 0);
+}
+
+function getResultLabel(result?: QuestionResult): string {
+  if (result?.outcome === "correct") return "答对";
+  if (result?.outcome === "timeout") return "超时";
+  if (result?.outcome === "incorrect") return "答错";
+  return "未记录";
+}
+
+function formatAnswerPath(path: QuizPath, characterNames: Map<string, string>): string {
+  return path.characterIds
+    .map((characterId, index) => {
+      const characterName = characterNames.get(characterId) ?? characterId;
+      if (index === 0) return characterName;
+      return ` —〔${path.steps[index - 1]?.label ?? "关系"}〕→ ${characterName}`;
+    })
+    .join("");
 }
 
 export default function BookGamePage() {
@@ -204,6 +222,12 @@ function BookGameContent({ bookId }: { bookId: BookId }) {
     const cleared = score >= CAMPAIGN_PASS_SCORE;
     const nextBook = nextBookId ? BOOKS.find((item) => item.id === nextBookId) : null;
     const nextAudit = nextBookId ? BOOK_AUDITS[nextBookId] : null;
+    const resultByQuestionId = new Map<string, QuestionResult>(
+      completedResults.map((result) => [result.questionId, result]),
+    );
+    const characterNames = new Map<string, string>(
+      characters.map((character) => [character.id, character.name]),
+    );
 
     return (
       <main className="flex min-h-screen items-center justify-center bg-[#e9e4da] px-5 py-12 text-foreground">
@@ -237,6 +261,45 @@ function BookGameContent({ bookId }: { bookId: BookId }) {
           <p className="mx-auto mt-7 max-w-xl text-xs leading-6 text-foreground/60">
             每题只有一次提交机会。答对基础分 60，按剩余时间最多奖励 40；答错或超时为 0 分。
           </p>
+
+          <details className="mx-auto mt-6 max-w-2xl rounded-sm border border-border bg-white/35 text-left">
+            <summary className="cursor-pointer select-none px-5 py-4 text-center text-sm font-semibold tracking-widest text-primary hover:bg-primary/5">
+              查看本轮全部答案
+            </summary>
+            <ol className="border-t border-border px-4 py-2 sm:px-6">
+              {bank.map((question, questionIndex) => {
+                const resultLabel = getResultLabel(resultByQuestionId.get(question.id));
+                const startName = characterNames.get(question.startCharacterId) ?? question.startCharacterId;
+                const endName = characterNames.get(question.endCharacterId) ?? question.endCharacterId;
+                return (
+                  <li key={question.id} className="border-b border-border/70 py-5 last:border-b-0">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <h2 className="text-sm font-semibold">
+                        第 {questionIndex + 1} 题 · {startName} → {endName}
+                      </h2>
+                      <span className={`rounded-full px-2.5 py-1 text-[11px] ${resultLabel === "答对" ? "bg-[#e4f0df] text-[#486044]" : "bg-primary/10 text-primary"}`}>
+                        {resultLabel}
+                      </span>
+                    </div>
+                    <ul className="mt-3 space-y-2">
+                      {question.acceptedPaths.map((path, pathIndex) => (
+                        <li
+                          key={`${path.characterIds.join("-")}-${path.steps.map((step) => step.label).join("-")}`}
+                          className="break-words rounded-sm bg-[#f7f0e4] px-3 py-2.5 text-sm leading-6 text-foreground/75"
+                        >
+                          {question.acceptedPaths.length > 1 && (
+                            <span className="mr-2 text-xs text-muted-foreground">解法 {pathIndex + 1}</span>
+                          )}
+                          {formatAnswerPath(path, characterNames)}
+                        </li>
+                      ))}
+                    </ul>
+                  </li>
+                );
+              })}
+            </ol>
+          </details>
+
           {cleared && nextBook && (
             <p className="mx-auto mt-3 max-w-xl text-sm leading-6 text-foreground/70">
               下一关《{nextBook.title}》已满足进度条件{nextAudit?.gameAvailability === "locked" ? "，内容仍在建设中。" : "，现在可以进入。"}
