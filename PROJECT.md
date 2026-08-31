@@ -14,7 +14,7 @@
 - 第一阶段核心：射雕三部曲。
 - 基准文本：用户提供的 2002 年第三次修订文本，属世纪新修版体系。
 - 正文范围：40 回；附录不计入正文审计分母。
-- 当前阶段：《射雕英雄传》已上线；《神雕侠侣》《倚天屠龙记》已完成本地审计、正式题库、独立页面与双端验收，等待张明亮确认后再提交、推送和部署。
+- 当前阶段：射雕三部曲均已完成指定版本审计、正式题库、独立页面、双端验收并上线 GitHub Pages。
 
 ## 第一阶段产品定义
 
@@ -116,8 +116,8 @@ npm run build
 
 ## Git 与发布规则
 
-- 当前开发分支：`codex/shendiao-productization`。
-- 《射雕》首发生产分支：`codex/shediao-productization`；推送后由 GitHub Actions 自动发布到 GitHub Pages，不改动包含另一条独立功能线的远端 `main`。
+- 当前开发分支：`codex/shendiao-productization`；射雕三部曲上线提交为 `fabfe32`。
+- GitHub Pages 生产分支：`codex/shediao-productization`；推送后由 GitHub Actions 自动发布，不改动包含另一条独立功能线的远端 `main`。
 - 生产地址：`https://stephninja028-creator.github.io/Jinyong_network-map/`。
 - 仓库为公开仓库；用户提供的原著语料继续只保留在本地，不进入 Git 或部署产物。
 - 未经张明亮明确确认，不提交、不推送、不部署；《射雕》首发已于 2026-08-28 获得确认。
