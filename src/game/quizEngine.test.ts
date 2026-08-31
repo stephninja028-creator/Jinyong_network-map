@@ -19,21 +19,24 @@ describe("relationship-chain question engine", () => {
     expect(getScoreTitle(900)).toBe("一代宗师");
   });
 
-  it("builds the formal bank only from evidenced audited relations", () => {
-    const bank = generateQuestionBank(
-      "shediao",
-      getCharactersByBook("shediao"),
-      getRelationsByBook("shediao"),
-      "verified",
-    );
-    expect(bank).toHaveLength(10);
-    expect(bank.every((question) => question.preview === false)).toBe(true);
-    expect(bank.slice(0, 5).every((question) => question.pathLength === 1)).toBe(true);
-    expect(bank.slice(5).every((question) => question.pathLength === 2)).toBe(true);
-    for (const question of bank) {
-      for (const path of question.acceptedPaths) {
-        for (const step of path.steps) {
-          expect(step.evidenceRefs.length).toBeGreaterThan(0);
+  it("builds formal banks for the audited trilogy only from evidenced relations", () => {
+    for (const bookId of ["shediao", "shendiao", "yitian"] as const) {
+      for (let run = 0; run < 100; run += 1) {
+        const bank = generateQuestionBank(
+          bookId,
+          getCharactersByBook(bookId),
+          getRelationsByBook(bookId),
+          "verified",
+          { seed: `${bookId}-qa-${run}` },
+        );
+        expect(bank, `${bookId} run ${run}`).toHaveLength(10);
+        expect(bank.every((question) => question.preview === false)).toBe(true);
+        expect(bank.slice(0, 5).every((question) => question.pathLength === 1)).toBe(true);
+        expect(bank.slice(5).every((question) => question.pathLength === 2)).toBe(true);
+        for (const question of bank) {
+          for (const path of question.acceptedPaths) {
+            for (const step of path.steps) expect(step.evidenceRefs.length).toBeGreaterThan(0);
+          }
         }
       }
     }

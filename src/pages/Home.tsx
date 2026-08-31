@@ -9,6 +9,7 @@ import GraphCanvas from "@/components/GraphCanvas";
 import CharacterPanel from "@/components/CharacterPanel";
 import Legend from "@/components/Legend";
 import MusicPlayer from "@/components/MusicPlayer";
+import { BookHeader } from "@/components/BookHeader";
 import {
   BOOKS,
   BOOK_AUDITS,
@@ -69,9 +70,10 @@ export default function Home({
   lockBook,
   showHero = true,
 }: HomeProps) {
+  const lockedBook = lockBook ? BOOKS.find((book) => book.id === lockBook) : undefined;
   useDocumentMetadata(
-    lockBook === "shediao" ? "射雕英雄传完整人物关系图 · 江湖谱" : "江湖谱 · 金庸武侠人物关系图卷",
-    lockBook === "shediao" ? "可搜索、缩放和追踪关系的《射雕英雄传》互动人物图谱。" : "金庸十四部作品人物关系互动图谱。",
+    lockedBook ? `${lockedBook.title}完整人物关系图 · 江湖谱` : "江湖谱 · 金庸武侠人物关系图卷",
+    lockedBook ? `可搜索、缩放和追踪关系的《${lockedBook.title}》互动人物图谱。` : "金庸十四部作品人物关系互动图谱。",
   );
   const [searchParams, setSearchParams] = useSearchParams();
   const initialSelectedId = searchParams.get("character");
@@ -81,7 +83,7 @@ export default function Home({
   );
   const [query, setQuery] = useState("");
   const [scopeFilter, setScopeFilter] = useState<GraphScope>(() => {
-    if (lockBook !== "shediao" || !initialSelectedId) return lockBook === "shediao" ? "core" : "all";
+    if (!lockBook || !initialSelectedId) return lockBook ? "core" : "all";
     const initialCharacter = characterMap.get(initialSelectedId);
     if (initialCharacter?.presence === "mentioned-only") return "mentioned";
     return initialCharacter?.importance === "secondary" ? "all" : "core";
@@ -94,7 +96,7 @@ export default function Home({
     [bookFilter],
   );
   const characters = useMemo(() => {
-    if (lockBook !== "shediao") return baseCharacters;
+    if (!lockBook) return baseCharacters;
     if (scopeFilter === "core") {
       return baseCharacters.filter(
         (character) =>
@@ -111,8 +113,8 @@ export default function Home({
       (character) => character.presence !== "mentioned-only",
     );
   }, [baseCharacters, lockBook, scopeFilter]);
-  const relationPool = useMemo(() => lockBook === "shediao"
-    ? getVerifiedRelationsByBook("shediao")
+  const relationPool = useMemo(() => lockBook
+    ? getVerifiedRelationsByBook(lockBook)
     : getRelationsByBook(bookFilter), [bookFilter, lockBook]);
   const availableRelationTypes = useMemo(
     () => [...new Set<RelationType>(relationPool.map((relation) => relation.type))]
@@ -171,7 +173,7 @@ export default function Home({
       setBookFilter("all");
     }
     const bookCharacter = baseCharacters.find((character) => character.id === id);
-    if (lockBook === "shediao") {
+    if (lockBook) {
       setScopeFilter(
         bookCharacter?.presence === "mentioned-only"
           ? "mentioned"
@@ -303,20 +305,7 @@ export default function Home({
         </button>
       </section>}
 
-      {!showHero && lockBook === "shediao" && (
-        <header className="flex items-center justify-between border-b border-border/70 bg-[#f2ede2] px-5 py-4 sm:px-10">
-          <Link to="/shediao" className="flex items-center gap-3" aria-label="返回射雕英雄传首页">
-            <SealLogo className="h-9 w-9" />
-            <div>
-              <p className="font-brush text-xl">射雕人物图谱</p>
-              <p className="text-[10px] tracking-[0.25em] text-muted-foreground">侠之大者 · 为国为民</p>
-            </div>
-          </Link>
-          <Link to="/" className="text-xs tracking-widest text-muted-foreground hover:text-primary">
-            金庸宇宙
-          </Link>
-        </header>
-      )}
+      {!showHero && lockBook && <BookHeader bookId={lockBook} />}
 
       {/* ============ 画卷过渡：卷轴分隔 ============ */}
       {showHero && <div className="relative z-10 -mt-10 flex items-center justify-center gap-4 pb-2">
@@ -383,7 +372,7 @@ export default function Home({
           </div>}
 
           <div className={`pointer-events-auto flex w-full flex-col gap-2 sm:w-auto sm:items-end ${lockBook ? "sm:ml-auto" : ""}`}>
-            {lockBook === "shediao" && (
+            {lockBook && (
               <div className="flex border border-border bg-[#f7f3e9]/95 p-1 text-xs shadow-sm" aria-label="人物显示范围">
                 {([
                   ["core", `核心 ${coreCount}`],
@@ -409,7 +398,7 @@ export default function Home({
               </div>
             )}
 
-            {lockBook === "shediao" && (
+            {lockBook && (
               <div className="flex w-full items-start gap-2 sm:justify-end">
                 <label className="sr-only" htmlFor="shediao-relation-filter">关系类型筛选</label>
                 <select
@@ -432,12 +421,12 @@ export default function Home({
                   </summary>
                   <div className="absolute right-0 top-full z-40 mt-1 w-72 border border-border bg-[#f7f3e9] p-4 text-xs leading-6 shadow-xl">
                     <strong className="block text-sm text-foreground">指定版本核验完成</strong>
-                    <p className="mt-1 text-muted-foreground">{BOOK_AUDITS.shediao.edition}</p>
+                    <p className="mt-1 text-muted-foreground">{BOOK_AUDITS[lockBook].edition}</p>
                     <dl className="mt-3 grid grid-cols-2 gap-x-4 gap-y-1">
-                      <dt className="text-muted-foreground">逐回审计</dt><dd>{BOOK_AUDITS.shediao.unitsAudited}/{BOOK_AUDITS.shediao.unitsTotal} 回</dd>
+                      <dt className="text-muted-foreground">逐章审计</dt><dd>{BOOK_AUDITS[lockBook].unitsAudited}/{BOOK_AUDITS[lockBook].unitsTotal} {lockBook === "yitian" ? "章" : "回"}</dd>
                       <dt className="text-muted-foreground">实际出场</dt><dd>{appearingCount} 人</dd>
                       <dt className="text-muted-foreground">仅被提及</dt><dd>{mentionedCount} 人</dd>
-                      <dt className="text-muted-foreground">未决身份</dt><dd>{BOOK_AUDITS.shediao.unresolved}</dd>
+                      <dt className="text-muted-foreground">未决身份</dt><dd>{BOOK_AUDITS[lockBook].unresolved}</dd>
                       <dt className="text-muted-foreground">饱和扫漏</dt><dd>最后两轮 0 / 0</dd>
                     </dl>
                     <p className="mt-3 border-t border-border pt-3 text-muted-foreground">原著只在本地用于审计，不进入网站、仓库或部署产物。</p>
@@ -565,9 +554,9 @@ export default function Home({
             飞雪连天射白鹿，笑书神侠倚碧鸳
           </p>
           <p className="max-w-xl text-xs leading-relaxed tracking-wider text-muted-foreground">
-            {lockBook === "shediao"
-              ? "《射雕英雄传》已按用户提供的指定版本完成 40 回逐回审计、身份归并与两轮零新增扫漏；人物与关系均保留章节依据，不宣称超出该版本和审计口径的绝对零遗漏。"
-              : "本站覆盖金庸十四部经典作品；除《射雕英雄传》外，其余作品目前仍为人物与关系种子图谱，须按指定版本逐章审计后才会标记为完整。"}
+            {lockedBook
+              ? `《${lockedBook.title}》已按用户提供的指定版本完成全书逐章审计、身份归并与两轮零新增扫漏；人物与关系均保留章节依据。`
+              : "本站覆盖金庸十四部经典作品；完成指定版本逐章审计的作品会标记为正式图谱与题库。"}
           </p>
         </div>
       </footer>

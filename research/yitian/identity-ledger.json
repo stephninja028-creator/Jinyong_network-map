@@ -1,7 +1,3934 @@
 {
-  "work": "倚天屠龙记",
-  "candidates": [],
-  "aliases": [],
+  "status": "verified",
+  "candidates": [
+    {
+      "observedName": "张无忌",
+      "proposedId": "zhangwuji",
+      "canonicalName": "张无忌",
+      "aliases": [
+        "张教主",
+        "曾阿牛"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第八章",
+        "第十一章",
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第十五章",
+        "第十六章",
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "赵敏",
+      "proposedId": "zhaomin",
+      "canonicalName": "赵敏",
+      "aliases": [
+        "绍敏郡主",
+        "敏敏特穆尔"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "周芷若",
+      "proposedId": "zhouzhiruo",
+      "canonicalName": "周芷若",
+      "aliases": [
+        "周掌门"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十一章",
+        "第十二章",
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "小昭",
+      "proposedId": "xiaozhao",
+      "canonicalName": "小昭",
+      "aliases": [
+        "波斯教主"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十五章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "殷离",
+      "proposedId": "yinli",
+      "canonicalName": "殷离",
+      "aliases": [
+        "蛛儿"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十五章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十二章",
+        "第三十四章",
+        "第三十五章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "张三丰",
+      "proposedId": "zhangsanfeng",
+      "canonicalName": "张三丰",
+      "aliases": [
+        "张真人",
+        "张君宝"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二章",
+        "第三章",
+        "第四章",
+        "第五章",
+        "第六章",
+        "第七章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第十五章",
+        "第十六章",
+        "第十七章",
+        "第十八章",
+        "第二十章",
+        "第二十二章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十二章",
+        "第三十四章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "宋远桥",
+      "proposedId": "songyuanqiao",
+      "canonicalName": "宋远桥",
+      "aliases": [
+        "大侠",
+        "武当大弟子"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第三章",
+        "第四章",
+        "第五章",
+        "第七章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十四章",
+        "第十五章",
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "俞莲舟",
+      "proposedId": "yulianzhou",
+      "canonicalName": "俞莲舟",
+      "aliases": [
+        "二侠",
+        "武当掌门"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-census",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章",
+        "第四章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十四章",
+        "第十五章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十四章",
+        "第二十五章",
+        "第二十七章",
+        "第三十一章",
+        "第三十二章",
+        "第三十四章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "俞岱岩",
+      "proposedId": "yudaiyan",
+      "canonicalName": "俞岱岩",
+      "aliases": [
+        "三侠"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章",
+        "第四章",
+        "第五章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第三十四章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "张松溪",
+      "proposedId": "zhangsongxi",
+      "canonicalName": "张松溪",
+      "aliases": [
+        "四侠"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章",
+        "第四章",
+        "第九章",
+        "第十章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十四章",
+        "第二十五章",
+        "第二十七章",
+        "第三十二章",
+        "第三十四章",
+        "第三十七章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "张翠山",
+      "proposedId": "zhangcuishan",
+      "canonicalName": "张翠山",
+      "aliases": [
+        "银钩铁划",
+        "五侠"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章",
+        "第四章",
+        "第五章",
+        "第六章",
+        "第七章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第十五章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十四章",
+        "第二十五章",
+        "第二十八章",
+        "第三十一章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "殷梨亭",
+      "proposedId": "yinliting",
+      "canonicalName": "殷梨亭",
+      "aliases": [
+        "六侠"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章",
+        "第四章",
+        "第五章",
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十二章",
+        "第十四章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十二章",
+        "第三十四章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "莫声谷",
+      "proposedId": "moshenggu",
+      "canonicalName": "莫声谷",
+      "aliases": [
+        "七侠"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章",
+        "第四章",
+        "第五章",
+        "第七章",
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十四章",
+        "第二十五章",
+        "第二十七章",
+        "第三十二章",
+        "第三十四章",
+        "第三十七章",
+        "第三十八章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "宋青书",
+      "proposedId": "songqingshu",
+      "canonicalName": "宋青书",
+      "aliases": [
+        "玉面孟尝"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十八章",
+        "第二十章",
+        "第二十二章",
+        "第二十七章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "灭绝师太",
+      "proposedId": "miejueshishai",
+      "canonicalName": "灭绝师太",
+      "aliases": [
+        "灭绝掌门"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十三章",
+        "第十四章",
+        "第十六章",
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十二章",
+        "第二十三章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十二章",
+        "第三十四章",
+        "第三十七章",
+        "第三十八章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "纪晓芙",
+      "proposedId": "jixiaofu",
+      "canonicalName": "纪晓芙",
+      "aliases": [
+        "纪女侠"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第十一章",
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十二章",
+        "第二十三章",
+        "第二十五章",
+        "第二十九章",
+        "第三十一章",
+        "第三十八章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "杨不悔",
+      "proposedId": "yangbuhui",
+      "canonicalName": "杨不悔",
+      "aliases": [
+        "不悔妹妹"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十二章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第十五章",
+        "第十七章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十五章",
+        "第三十四章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "丁敏君",
+      "proposedId": "dingminjun",
+      "canonicalName": "丁敏君",
+      "aliases": [
+        "毒手无盐"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十一章",
+        "第十二章",
+        "第十三章",
+        "第十六章",
+        "第十七章",
+        "第十八章",
+        "第二十二章",
+        "第二十八章",
+        "第三十四章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "孤鸿子",
+      "proposedId": "guhongzi",
+      "canonicalName": "孤鸿子",
+      "aliases": [
+        "孤鸿子师兄"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-census",
+      "decisionReason": "指定版本正文在第十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十三章",
+        "第十七章",
+        "第三十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "阳顶天",
+      "proposedId": "yangdingtian",
+      "canonicalName": "阳顶天",
+      "aliases": [
+        "阳教主"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章",
+        "第十七章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十六章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "阳夫人",
+      "proposedId": "yangfuren",
+      "canonicalName": "阳夫人",
+      "aliases": [
+        "阳教主夫人"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-census",
+      "decisionReason": "指定版本正文在第十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十六章",
+        "第三十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "杨逍",
+      "proposedId": "yangxiao",
+      "canonicalName": "杨逍",
+      "aliases": [
+        "光明左使"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十三章",
+        "第十四章",
+        "第十七章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "范遥",
+      "proposedId": "fanya",
+      "canonicalName": "范遥",
+      "aliases": [
+        "苦头陀"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "谢逊",
+      "proposedId": "xiexun",
+      "canonicalName": "谢逊",
+      "aliases": [
+        "金毛狮王"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章",
+        "第六章",
+        "第七章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第十五章",
+        "第十六章",
+        "第十七章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "殷天正",
+      "proposedId": "yintianzheng",
+      "canonicalName": "殷天正",
+      "aliases": [
+        "白眉鹰王"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第六章",
+        "第七章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十八章",
+        "第三十章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十八章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "韦一笑",
+      "proposedId": "weiyixiao",
+      "canonicalName": "韦一笑",
+      "aliases": [
+        "青翼蝠王"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第三十章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "黛绮丝",
+      "proposedId": "daiqisi",
+      "canonicalName": "黛绮丝",
+      "aliases": [
+        "紫衫龙王",
+        "金花婆婆"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-census",
+      "decisionReason": "指定版本正文在第十二章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十二章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十七章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "韩千叶",
+      "proposedId": "hanqianye",
+      "canonicalName": "韩千叶",
+      "aliases": [
+        "银叶先生"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十三章",
+        "第十八章",
+        "第二十八章",
+        "第三十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "殷野王",
+      "proposedId": "yinyinye",
+      "canonicalName": "殷野王",
+      "aliases": [
+        "天鹰少主"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第八章",
+        "第十章",
+        "第十八章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十八章",
+        "第二十九章",
+        "第三十三章",
+        "第三十四章",
+        "第三十六章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "殷素素",
+      "proposedId": "yinsusu",
+      "canonicalName": "殷素素",
+      "aliases": [
+        "紫微堂主"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章",
+        "第六章",
+        "第七章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十二章",
+        "第十八章",
+        "第二十章",
+        "第二十一章",
+        "第二十四章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "察罕特穆尔",
+      "proposedId": "ruyangwang",
+      "canonicalName": "察罕特穆尔",
+      "aliases": [
+        "汝阳王"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第三十章",
+        "第三十一章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "王保保",
+      "proposedId": "wangbaobao",
+      "canonicalName": "王保保",
+      "aliases": [
+        "扩廓帖木儿",
+        "库库特穆尔"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十六章",
+        "第二十七章",
+        "第三十四章",
+        "第三十五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "鹿杖客",
+      "proposedId": "luzhangke",
+      "canonicalName": "鹿杖客",
+      "aliases": [
+        "玄冥二老之师兄"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第三十一章",
+        "第三十四章",
+        "第三十六章",
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "鹤笔翁",
+      "proposedId": "hebiweng",
+      "canonicalName": "鹤笔翁",
+      "aliases": [
+        "玄冥二老之师弟"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十六章",
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "方东白",
+      "proposedId": "fangdongbai",
+      "canonicalName": "方东白",
+      "aliases": [
+        "阿大",
+        "八臂神剑"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "阿二",
+      "proposedId": "aer",
+      "canonicalName": "阿二",
+      "aliases": [
+        "西域金刚门高手"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十四章",
+        "第二十五章",
+        "第二十七章",
+        "第三十三章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "阿三",
+      "proposedId": "asan",
+      "canonicalName": "阿三",
+      "aliases": [
+        "西域金刚门高手"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第三十三章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "刚相",
+      "proposedId": "gangxiang",
+      "canonicalName": "刚相",
+      "aliases": [
+        "空相"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十四章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "空见",
+      "proposedId": "kongjian",
+      "canonicalName": "空见",
+      "aliases": [
+        "空见神僧"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四章",
+        "第五章",
+        "第七章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十三章",
+        "第二十六章",
+        "第二十八章",
+        "第三十三章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "空闻",
+      "proposedId": "kongwen",
+      "canonicalName": "空闻",
+      "aliases": [
+        "少林方丈"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章",
+        "第六章",
+        "第七章",
+        "第十章",
+        "第十五章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十三章",
+        "第二十四章",
+        "第二十七章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "渡厄",
+      "proposedId": "due",
+      "canonicalName": "渡厄",
+      "aliases": [
+        "三渡之首"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十六章",
+        "第三十八章",
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "渡劫",
+      "proposedId": "dujie",
+      "canonicalName": "渡劫",
+      "aliases": [
+        "三渡老僧"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十六章",
+        "第三十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "渡难",
+      "proposedId": "dunan",
+      "canonicalName": "渡难",
+      "aliases": [
+        "三渡老僧"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十六章",
+        "第三十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "成昆",
+      "proposedId": "chengkun",
+      "canonicalName": "成昆",
+      "aliases": [
+        "混元霹雳手",
+        "圆真"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第七章",
+        "第八章",
+        "第九章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十六章",
+        "第二十七章",
+        "第三十章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "史火龙",
+      "proposedId": "shihuilong",
+      "canonicalName": "史火龙",
+      "aliases": [
+        "史帮主"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十七章",
+        "第三十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "陈友谅",
+      "proposedId": "chenyouliang",
+      "canonicalName": "陈友谅",
+      "aliases": [
+        "陈长老"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十八章",
+        "第二十九章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十七章",
+        "第三十八章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "何太冲",
+      "proposedId": "hetaichong",
+      "canonicalName": "何太冲",
+      "aliases": [
+        "铁琴先生"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章",
+        "第十章",
+        "第十四章",
+        "第十五章",
+        "第十六章",
+        "第十八章",
+        "第二十一章",
+        "第二十二章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第三十六章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "班淑娴",
+      "proposedId": "banshanxian",
+      "canonicalName": "班淑娴",
+      "aliases": [
+        "班大娘"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第十四章",
+        "第十五章",
+        "第十六章",
+        "第十八章",
+        "第二十一章",
+        "第二十二章",
+        "第二十七章",
+        "第三十六章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "鲜于通",
+      "proposedId": "xianyutong",
+      "canonicalName": "鲜于通",
+      "aliases": [
+        "神机子"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十二章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十二章",
+        "第二十一章",
+        "第二十二章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "宗维侠",
+      "proposedId": "zongweixia",
+      "canonicalName": "宗维侠",
+      "aliases": [
+        "崆峒二老"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第八章",
+        "第十章",
+        "第二十章",
+        "第二十一章",
+        "第三十七章",
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "何足道",
+      "proposedId": "hetandao",
+      "canonicalName": "何足道",
+      "aliases": [
+        "昆仑三圣"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二章",
+        "第三章",
+        "第八章",
+        "第十四章",
+        "第十五章",
+        "第十六章",
+        "第二十一章",
+        "第二十二章",
+        "第二十四章",
+        "第三十章",
+        "第三十五章",
+        "第三十六章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "朱长龄",
+      "proposedId": "zhuchangling",
+      "canonicalName": "朱长龄",
+      "aliases": [
+        "三手人屠"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五章",
+        "第十六章",
+        "第十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "朱九真",
+      "proposedId": "zhujiuzhen",
+      "canonicalName": "朱九真",
+      "aliases": [
+        "九真姑娘"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五章",
+        "第十六章",
+        "第二十三章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "卫璧",
+      "proposedId": "weibi",
+      "canonicalName": "卫璧",
+      "aliases": [
+        "卫大少爷"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五章",
+        "第十六章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "武青婴",
+      "proposedId": "wuqingying",
+      "canonicalName": "武青婴",
+      "aliases": [
+        "雪岭双姝"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五章",
+        "第十六章",
+        "第二十八章",
+        "第三十一章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "胡青牛",
+      "proposedId": "huqingniu",
+      "canonicalName": "胡青牛",
+      "aliases": [
+        "蝶谷医仙"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十一章",
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第十六章",
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十一章",
+        "第二十二章",
+        "第二十四章",
+        "第二十五章",
+        "第二十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "王难姑",
+      "proposedId": "wangnangu",
+      "canonicalName": "王难姑",
+      "aliases": [
+        "毒仙"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十三章",
+        "第十四章",
+        "第十六章",
+        "第十七章",
+        "第二十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "朱元璋",
+      "proposedId": "zhuyuanzhang",
+      "canonicalName": "朱元璋",
+      "aliases": [
+        "朱重八",
+        "大明皇帝"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章",
+        "第十九章",
+        "第二十五章",
+        "第三十一章",
+        "第三十四章",
+        "第三十六章",
+        "第三十七章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "常遇春",
+      "proposedId": "changyuchun",
+      "canonicalName": "常遇春",
+      "aliases": [
+        "常将军"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十一章",
+        "第十二章",
+        "第二十五章",
+        "第三十四章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "周颠",
+      "proposedId": "zhou_dian",
+      "canonicalName": "周颠",
+      "aliases": [
+        "周疯子"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十八章",
+        "第三十四章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "彭莹玉",
+      "proposedId": "pengyingyu",
+      "canonicalName": "彭莹玉",
+      "aliases": [
+        "彭和尚"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十一章",
+        "第十二章",
+        "第十三章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十三章",
+        "第二十五章",
+        "第三十一章",
+        "第三十四章",
+        "第三十六章",
+        "第三十七章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "庄铮",
+      "proposedId": "zhuangzheng",
+      "canonicalName": "庄铮",
+      "aliases": [
+        "庄旗使"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十八章",
+        "第二十三章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "黄衫女子",
+      "proposedId": "huangshannv",
+      "canonicalName": "黄衫女子",
+      "aliases": [
+        "黄衫女"
+      ],
+      "source": "existing-app-data:yitian.ts",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-census",
+      "decisionReason": "指定版本正文在第三十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三章",
+        "第三十八章",
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "金花婆婆",
+      "proposedId": "yitian-census-011",
+      "canonicalName": "金花婆婆",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "merged",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "identity-alias",
+      "decisionReason": "指定版本正文表明该表层名归并至 daiqisi。",
+      "appearanceRefs": [],
+      "evidence": [],
+      "mergedInto": "daiqisi"
+    },
+    {
+      "observedName": "空智",
+      "proposedId": "yitian-census-022",
+      "canonicalName": "空智",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第六章",
+        "第七章",
+        "第十章",
+        "第十五章",
+        "第十七章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十三章",
+        "第二十四章",
+        "第二十七章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "说不得",
+      "proposedId": "yitian-census-034",
+      "canonicalName": "说不得",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四章",
+        "第六章",
+        "第十章",
+        "第十六章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第三十四章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "都大锦",
+      "proposedId": "yitian-census-037",
+      "canonicalName": "都大锦",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章",
+        "第四章",
+        "第五章",
+        "第九章",
+        "第十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "无色",
+      "proposedId": "yitian-census-041",
+      "canonicalName": "无色",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二章",
+        "第五章",
+        "第九章",
+        "第十章",
+        "第十六章",
+        "第二十一章",
+        "第二十二章",
+        "第二十六章",
+        "第二十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "觉远",
+      "proposedId": "yitian-census-043",
+      "canonicalName": "觉远",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二章",
+        "第九章",
+        "第十章",
+        "第十五章",
+        "第十六章",
+        "第二十四章",
+        "第二十五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "空性",
+      "proposedId": "yitian-census-044",
+      "canonicalName": "空性",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第六章",
+        "第七章",
+        "第十章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十六章",
+        "第三十六章",
+        "第三十七章",
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "西华子",
+      "proposedId": "yitian-census-046",
+      "canonicalName": "西华子",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第八章",
+        "第九章",
+        "第十章",
+        "第二十一章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "韩林儿",
+      "proposedId": "yitian-census-048",
+      "canonicalName": "韩林儿",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十六章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "白龟寿",
+      "proposedId": "yitian-census-052",
+      "canonicalName": "白龟寿",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章",
+        "第六章",
+        "第九章",
+        "第十一章",
+        "第二十二章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "简捷",
+      "proposedId": "yitian-census-054",
+      "canonicalName": "简捷",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十二章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第三十一章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "掌棒龙头",
+      "proposedId": "yitian-census-055",
+      "canonicalName": "掌棒龙头",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-individual",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十七章",
+        "第三十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "常金鹏",
+      "proposedId": "yitian-census-056",
+      "canonicalName": "常金鹏",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "高老者",
+      "proposedId": "yitian-census-058",
+      "canonicalName": "高老者",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十一章",
+        "第二十二章",
+        "第三十七章",
+        "第三十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "徐达",
+      "proposedId": "yitian-census-060",
+      "canonicalName": "徐达",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章",
+        "第二十五章",
+        "第三十四章",
+        "第三十六章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "詹春",
+      "proposedId": "yitian-census-061",
+      "canonicalName": "詹春",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "执法长老",
+      "proposedId": "yitian-census-064",
+      "canonicalName": "执法长老",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-individual",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十一章",
+        "第三十三章",
+        "第三十七章",
+        "第三十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "传功长老",
+      "proposedId": "yitian-census-065",
+      "canonicalName": "传功长老",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-individual",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十一章",
+        "第三十三章",
+        "第三十七章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "掌钵龙头",
+      "proposedId": "yitian-census-067",
+      "canonicalName": "掌钵龙头",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-individual",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十七章",
+        "第三十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "圆音",
+      "proposedId": "yitian-census-069",
+      "canonicalName": "圆音",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四章",
+        "第十章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "矮老者",
+      "proposedId": "yitian-census-071",
+      "canonicalName": "矮老者",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二十一章",
+        "第二十二章",
+        "第三十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "妙风使",
+      "proposedId": "yitian-census-072",
+      "canonicalName": "妙风使",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十九章",
+        "第三十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "薛公远",
+      "proposedId": "yitian-census-073",
+      "canonicalName": "薛公远",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十二章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第二十一章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "武烈",
+      "proposedId": "yitian-census-074",
+      "canonicalName": "武烈",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五章",
+        "第十六章",
+        "第十八章",
+        "第二十八章",
+        "第三十一章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "冷谦",
+      "proposedId": "yitian-census-077",
+      "canonicalName": "冷谦",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十九章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "流云使",
+      "proposedId": "yitian-census-078",
+      "canonicalName": "流云使",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十九章",
+        "第三十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "唐文亮",
+      "proposedId": "yitian-census-079",
+      "canonicalName": "唐文亮",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章",
+        "第十章",
+        "第二十章",
+        "第二十一章",
+        "第二十六章",
+        "第三十七章",
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "吴劲草",
+      "proposedId": "yitian-census-080",
+      "canonicalName": "吴劲草",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十八章",
+        "第二十三章",
+        "第二十五章",
+        "第三十七章",
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "五姑",
+      "proposedId": "yitian-census-081",
+      "canonicalName": "五姑",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "易三娘",
+      "proposedId": "yitian-census-082",
+      "canonicalName": "易三娘",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五章",
+        "第三十六章",
+        "第三十七章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "司徒千钟",
+      "proposedId": "yitian-census-083",
+      "canonicalName": "司徒千钟",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十七章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "圆业",
+      "proposedId": "yitian-census-084",
+      "canonicalName": "圆业",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四章",
+        "第十章",
+        "第二十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "辉月使",
+      "proposedId": "yitian-census-085",
+      "canonicalName": "辉月使",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十九章",
+        "第三十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "苏习之",
+      "proposedId": "yitian-census-086",
+      "canonicalName": "苏习之",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "姚清泉",
+      "proposedId": "yitian-census-087",
+      "canonicalName": "姚清泉",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "卫天望",
+      "proposedId": "yitian-census-088",
+      "canonicalName": "卫天望",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "夏胄",
+      "proposedId": "yitian-census-089",
+      "canonicalName": "夏胄",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十七章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "潘天耕",
+      "proposedId": "yitian-census-090",
+      "canonicalName": "潘天耕",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "明月",
+      "proposedId": "yitian-census-092",
+      "canonicalName": "明月",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第十八章",
+        "第二十三章",
+        "第二十四章",
+        "第三十一章",
+        "第三十八章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "祁天彪",
+      "proposedId": "yitian-census-093",
+      "canonicalName": "祁天彪",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章",
+        "第十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "杜百当",
+      "proposedId": "yitian-census-094",
+      "canonicalName": "杜百当",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "殷无福",
+      "proposedId": "yitian-census-095",
+      "canonicalName": "殷无福",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "贝锦仪",
+      "proposedId": "yitian-census-096",
+      "canonicalName": "贝锦仪",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第十三章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "常敬之",
+      "proposedId": "yitian-census-097",
+      "canonicalName": "常敬之",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第二十一章",
+        "第三十七章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "高则成",
+      "proposedId": "yitian-census-098",
+      "canonicalName": "高则成",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章",
+        "第六章",
+        "第八章",
+        "第九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "乔福",
+      "proposedId": "yitian-census-099",
+      "canonicalName": "乔福",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "史红石",
+      "proposedId": "yitian-census-100",
+      "canonicalName": "史红石",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "汤和",
+      "proposedId": "yitian-census-101",
+      "canonicalName": "汤和",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章",
+        "第二十五章",
+        "第三十四章",
+        "第三十六章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "殷无禄",
+      "proposedId": "yitian-census-102",
+      "canonicalName": "殷无禄",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "郑长老",
+      "proposedId": "yitian-census-103",
+      "canonicalName": "郑长老",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-individual",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十八章",
+        "第三十一章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "静慧",
+      "proposedId": "yitian-census-105",
+      "canonicalName": "静慧",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "卫四娘",
+      "proposedId": "yitian-census-106",
+      "canonicalName": "卫四娘",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第八章",
+        "第九章",
+        "第十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "方天劳",
+      "proposedId": "yitian-census-107",
+      "canonicalName": "方天劳",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "蒋涛",
+      "proposedId": "yitian-census-108",
+      "canonicalName": "蒋涛",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "excluded",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "edition-mismatch",
+      "decisionReason": "公开索引候选未在指定版本正文中检出，排除于本版人口分母之外。",
+      "appearanceRefs": [],
+      "evidence": []
+    },
+    {
+      "observedName": "云鹤",
+      "proposedId": "yitian-census-109",
+      "canonicalName": "云鹤",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "邓愈",
+      "proposedId": "yitian-census-110",
+      "canonicalName": "邓愈",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章",
+        "第二十五章",
+        "第三十四章",
+        "第三十六章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "马法通",
+      "proposedId": "yitian-census-111",
+      "canonicalName": "马法通",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "麦鲸",
+      "proposedId": "yitian-census-112",
+      "canonicalName": "麦鲸",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "泉建男",
+      "proposedId": "yitian-census-113",
+      "canonicalName": "泉建男",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "乌旺阿普",
+      "proposedId": "yitian-census-114",
+      "canonicalName": "乌旺阿普",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十六章",
+        "第二十七章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "静玄师太",
+      "proposedId": "yitian-census-116",
+      "canonicalName": "静玄师太",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第十五章",
+        "第十七章",
+        "第二十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "麦少帮主",
+      "proposedId": "yitian-census-117",
+      "canonicalName": "麦少帮主",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "小凤",
+      "proposedId": "yitian-census-118",
+      "canonicalName": "小凤",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "殷无寿",
+      "proposedId": "yitian-census-119",
+      "canonicalName": "殷无寿",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第十八章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "程坛主",
+      "proposedId": "yitian-census-120",
+      "canonicalName": "程坛主",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-individual",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第八章",
+        "第九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "封坛主",
+      "proposedId": "yitian-census-121",
+      "canonicalName": "封坛主",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-individual",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第八章",
+        "第九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "寿南山",
+      "proposedId": "yitian-census-122",
+      "canonicalName": "寿南山",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "辛然",
+      "proposedId": "yitian-census-123",
+      "canonicalName": "辛然",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十二章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十二章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "圆心",
+      "proposedId": "yitian-census-124",
+      "canonicalName": "圆心",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四章",
+        "第十章",
+        "第二十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "德成",
+      "proposedId": "yitian-census-125",
+      "canonicalName": "德成",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "宫九佳",
+      "proposedId": "yitian-census-126",
+      "canonicalName": "宫九佳",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章",
+        "第十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "过三拳",
+      "proposedId": "yitian-census-127",
+      "canonicalName": "过三拳",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "贺老三",
+      "proposedId": "yitian-census-128",
+      "canonicalName": "贺老三",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "花云",
+      "proposedId": "yitian-census-129",
+      "canonicalName": "花云",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章",
+        "第二十五章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "孙三毁",
+      "proposedId": "yitian-census-130",
+      "canonicalName": "孙三毁",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章",
+        "第二十六章",
+        "第二十七章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "哈总管",
+      "proposedId": "yitian-census-131",
+      "canonicalName": "哈总管",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十七章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "秦老五",
+      "proposedId": "yitian-census-132",
+      "canonicalName": "秦老五",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "吴良",
+      "proposedId": "yitian-census-133",
+      "canonicalName": "吴良",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章",
+        "第二十五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "静迦",
+      "proposedId": "yitian-census-134",
+      "canonicalName": "静迦",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十七章",
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "静虚师太",
+      "proposedId": "yitian-census-135",
+      "canonicalName": "静虚师太",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章",
+        "第十章",
+        "第十七章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "静照",
+      "proposedId": "yitian-census-136",
+      "canonicalName": "静照",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "李四摧",
+      "proposedId": "yitian-census-137",
+      "canonicalName": "李四摧",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章",
+        "第二十六章",
+        "第二十七章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "孟正鸿",
+      "proposedId": "yitian-census-138",
+      "canonicalName": "孟正鸿",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "邵鹤",
+      "proposedId": "yitian-census-139",
+      "canonicalName": "邵鹤",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "元广波",
+      "proposedId": "yitian-census-140",
+      "canonicalName": "元广波",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "季长老",
+      "proposedId": "yitian-census-142",
+      "canonicalName": "季长老",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "unnamed-individual",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十八章",
+        "第三十一章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "无相禅师",
+      "proposedId": "yitian-census-143",
+      "canonicalName": "无相禅师",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "静空",
+      "proposedId": "yitian-census-144",
+      "canonicalName": "静空",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章",
+        "第三十四章",
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "灵虚",
+      "proposedId": "yitian-census-145",
+      "canonicalName": "灵虚",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十四章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "摩诃巴思",
+      "proposedId": "yitian-census-146",
+      "canonicalName": "摩诃巴思",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十六章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "唐洋",
+      "proposedId": "yitian-census-147",
+      "canonicalName": "唐洋",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章",
+        "第三十七章",
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "吴祯",
+      "proposedId": "yitian-census-148",
+      "canonicalName": "吴祯",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章",
+        "第二十五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "钱二败",
+      "proposedId": "yitian-census-150",
+      "canonicalName": "钱二败",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章",
+        "第二十五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "苏梦清",
+      "proposedId": "yitian-census-151",
+      "canonicalName": "苏梦清",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十七章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "天鸣方丈",
+      "proposedId": "yitian-census-152",
+      "canonicalName": "天鸣方丈",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "闻苍松",
+      "proposedId": "yitian-census-153",
+      "canonicalName": "闻苍松",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十二章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十二章",
+        "第二十三章",
+        "第二十五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "叶长青",
+      "proposedId": "yitian-census-154",
+      "canonicalName": "叶长青",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十七章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "张中",
+      "proposedId": "yitian-census-155",
+      "canonicalName": "张中",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十九章",
+        "第二十二章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "赵一伤",
+      "proposedId": "yitian-census-156",
+      "canonicalName": "赵一伤",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章",
+        "第二十七章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "卜泰",
+      "proposedId": "yitian-census-157",
+      "canonicalName": "卜泰",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十六章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "欧阳牧之",
+      "proposedId": "yitian-census-158",
+      "canonicalName": "欧阳牧之",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十七章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "郝密",
+      "proposedId": "yitian-census-159",
+      "canonicalName": "郝密",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十六章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "胡青羊",
+      "proposedId": "yitian-census-160",
+      "canonicalName": "胡青羊",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十一章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "平等宝树王",
+      "proposedId": "yitian-census-161",
+      "canonicalName": "平等宝树王",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "邵燕",
+      "proposedId": "yitian-census-162",
+      "canonicalName": "邵燕",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "excluded",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "edition-mismatch",
+      "decisionReason": "公开索引候选未在指定版本正文中检出，排除于本版人口分母之外。",
+      "appearanceRefs": [],
+      "evidence": []
+    },
+    {
+      "observedName": "太虚子",
+      "proposedId": "yitian-census-163",
+      "canonicalName": "太虚子",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十九章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "王八衰",
+      "proposedId": "yitian-census-164",
+      "canonicalName": "王八衰",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "吴六破",
+      "proposedId": "yitian-census-165",
+      "canonicalName": "吴六破",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "小虹",
+      "proposedId": "yitian-census-166",
+      "canonicalName": "小虹",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "常胜宝树王",
+      "proposedId": "yitian-census-167",
+      "canonicalName": "常胜宝树王",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十章",
+        "第四十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "俱明宝树王",
+      "proposedId": "yitian-census-169",
+      "canonicalName": "俱明宝树王",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "刘敖",
+      "proposedId": "yitian-census-170",
+      "canonicalName": "刘敖",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "齐心宝树王",
+      "proposedId": "yitian-census-171",
+      "canonicalName": "齐心宝树王",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "小玲",
+      "proposedId": "yitian-census-172",
+      "canonicalName": "小玲",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三章",
+        "第三十五章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "郑七灭",
+      "proposedId": "yitian-census-173",
+      "canonicalName": "郑七灭",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章"
+      ],
+      "evidence": []
+    },
+    {
+      "observedName": "周五输",
+      "proposedId": "yitian-census-174",
+      "canonicalName": "周五输",
+      "aliases": [],
+      "source": "manual-chapter-review",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章"
+      ],
+      "evidence": []
+    }
+  ],
   "unresolved": [],
+  "merges": [],
   "exclusions": []
 }

@@ -1,4 +1,5687 @@
 {
   "work": "神雕侠侣",
-  "decisions": []
+  "identities": {
+    "wu-sanniang": {
+      "canonicalName": "武三娘",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "aliases": []
+    },
+    "li-zhichang": {
+      "canonicalName": "李志常",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十四回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十八回"
+      ],
+      "aliases": []
+    },
+    "shi-bowei": {
+      "canonicalName": "史伯威",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回",
+        "第三十四回",
+        "第三十六回"
+      ],
+      "aliases": []
+    },
+    "yelv-jin": {
+      "canonicalName": "耶律晋",
+      "status": "excluded",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "edition-mismatch",
+      "decisionReason": "双源索引候选，指定第三版正文无此名；本版相应人物为耶律铸。",
+      "appearanceRefs": []
+    },
+    "shi-jiqiang": {
+      "canonicalName": "史季强",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回",
+        "第三十四回",
+        "第三十五回"
+      ],
+      "aliases": []
+    },
+    "liu-chuxuan": {
+      "canonicalName": "刘处玄",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第七回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第七回",
+        "第十回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回"
+      ],
+      "aliases": []
+    },
+    "wang-zhitan": {
+      "canonicalName": "王志坦",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十五回",
+        "第二十六回",
+        "第二十八回"
+      ],
+      "aliases": []
+    },
+    "song-defang": {
+      "canonicalName": "宋德方",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第六回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第六回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十八回"
+      ],
+      "aliases": []
+    },
+    "shi-zhongmeng": {
+      "canonicalName": "史仲猛",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回",
+        "第三十四回",
+        "第三十五回"
+      ],
+      "aliases": []
+    },
+    "shen-zhifan": {
+      "canonicalName": "申志凡",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第八回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第八回",
+        "第九回",
+        "第二十五回"
+      ],
+      "aliases": []
+    },
+    "yelv-chucai": {
+      "canonicalName": "耶律楚材",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第九回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九回",
+        "第十回",
+        "第二十四回"
+      ],
+      "aliases": []
+    },
+    "xiaolian-gui": {
+      "canonicalName": "笑脸鬼",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回"
+      ],
+      "aliases": []
+    },
+    "qi-zhicheng": {
+      "canonicalName": "祁志诚",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十五回",
+        "第二十八回"
+      ],
+      "aliases": []
+    },
+    "zhang-zhiguang": {
+      "canonicalName": "张志光",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五回"
+      ],
+      "aliases": []
+    },
+    "qinglingzi": {
+      "canonicalName": "青灵子",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十七回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十七回"
+      ],
+      "aliases": []
+    },
+    "ding-daquan": {
+      "canonicalName": "丁大全",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回",
+        "第三十五回"
+      ],
+      "aliases": []
+    },
+    "zicong": {
+      "canonicalName": "子聪",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第十六回",
+        "第二十四回",
+        "第三十八回"
+      ],
+      "aliases": [
+        "刘侃",
+        "刘秉忠"
+      ]
+    },
+    "shashen-gui": {
+      "canonicalName": "煞神鬼",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回",
+        "第三十四回",
+        "第三十五回"
+      ],
+      "aliases": []
+    },
+    "diaosi-gui": {
+      "canonicalName": "吊死鬼",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回",
+        "第三十六回"
+      ],
+      "aliases": []
+    },
+    "song-wu": {
+      "canonicalName": "宋五",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回"
+      ],
+      "aliases": []
+    },
+    "lan-tianhe": {
+      "canonicalName": "蓝天和",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十六回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十六回"
+      ],
+      "aliases": []
+    },
+    "cui-zhifang": {
+      "canonicalName": "崔志方",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第四回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四回"
+      ],
+      "aliases": []
+    },
+    "xiao-wang-jiangjun": {
+      "canonicalName": "小王将军",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回"
+      ],
+      "aliases": []
+    },
+    "xiao-bangtou": {
+      "canonicalName": "小棒头",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五回",
+        "第三十六回"
+      ],
+      "aliases": []
+    },
+    "tong-dahai": {
+      "canonicalName": "童大海",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十六回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十六回"
+      ],
+      "aliases": []
+    },
+    "shengyin-shitai": {
+      "canonicalName": "圣因师太",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五回",
+        "第三十六回"
+      ],
+      "aliases": []
+    },
+    "saduo": {
+      "canonicalName": "萨多",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十四回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十四回"
+      ],
+      "aliases": []
+    },
+    "renchuzi": {
+      "canonicalName": "人厨子",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五回",
+        "第三十六回"
+      ],
+      "aliases": []
+    },
+    "chen-dafang": {
+      "canonicalName": "陈大方",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回"
+      ],
+      "aliases": []
+    },
+    "zhang-yimang": {
+      "canonicalName": "张一氓",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五回",
+        "第三十六回"
+      ],
+      "aliases": []
+    },
+    "wang-shisan": {
+      "canonicalName": "王十三",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第十一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十一回"
+      ],
+      "aliases": []
+    },
+    "wang-weizhong": {
+      "canonicalName": "王惟忠",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回"
+      ],
+      "aliases": []
+    },
+    "jueyuan": {
+      "canonicalName": "觉远",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第四十回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四十回"
+      ],
+      "aliases": [
+        "觉远大师"
+      ]
+    },
+    "agen": {
+      "canonicalName": "阿根",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一回"
+      ],
+      "aliases": []
+    },
+    "wuchang-gui": {
+      "canonicalName": "无常鬼",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回",
+        "第三十五回"
+      ],
+      "aliases": []
+    },
+    "sangmen-gui": {
+      "canonicalName": "丧门鬼",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回"
+      ],
+      "aliases": []
+    },
+    "han-wugou": {
+      "canonicalName": "韩无垢",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五回",
+        "第三十六回"
+      ],
+      "aliases": []
+    },
+    "eerduo": {
+      "canonicalName": "鄂尔多",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十回"
+      ],
+      "aliases": []
+    },
+    "hongqiao-gui": {
+      "canonicalName": "红俏鬼",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回"
+      ],
+      "aliases": []
+    },
+    "taozhai-gui": {
+      "canonicalName": "讨债鬼",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回"
+      ],
+      "aliases": []
+    },
+    "lei-meng": {
+      "canonicalName": "雷猛",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第十二回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十二回"
+      ],
+      "aliases": []
+    },
+    "jiusisheng": {
+      "canonicalName": "九死生",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五回"
+      ],
+      "aliases": []
+    },
+    "cuiming-gui": {
+      "canonicalName": "催命鬼",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回"
+      ],
+      "aliases": []
+    },
+    "zhang-ershu": {
+      "canonicalName": "张二叔",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第十九回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十九回"
+      ],
+      "aliases": []
+    },
+    "shi-mengjie": {
+      "canonicalName": "史孟捷",
+      "status": "merged",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "identity-alias",
+      "decisionReason": "指定版本正文表明该表层名归并至 shi-shaojie。",
+      "appearanceRefs": [],
+      "mergedInto": "shi-shaojie"
+    },
+    "gourou-toutuo": {
+      "canonicalName": "狗肉头陀",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五回"
+      ],
+      "aliases": []
+    },
+    "huang-yipao": {
+      "canonicalName": "黄一炮",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十六回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十六回"
+      ],
+      "aliases": [
+        "黄一砲"
+      ]
+    },
+    "tanhua-dashi": {
+      "canonicalName": "昙华大师",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十七回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十七回"
+      ],
+      "aliases": []
+    },
+    "zhao-laojueye": {
+      "canonicalName": "赵老爵爷",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五回",
+        "第三十七回"
+      ],
+      "aliases": []
+    },
+    "longya-toutuo": {
+      "canonicalName": "聋哑头陀",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五回"
+      ],
+      "aliases": []
+    },
+    "he-shiwo": {
+      "canonicalName": "何师我",
+      "status": "merged",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "identity-alias",
+      "decisionReason": "指定版本正文表明该表层名归并至 huodu。",
+      "appearanceRefs": [],
+      "mergedInto": "huodu"
+    },
+    "yelv-zhu": {
+      "canonicalName": "耶律铸",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第九回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九回",
+        "第十回",
+        "第二十四回",
+        "第二十九回",
+        "第三十六回"
+      ],
+      "aliases": []
+    },
+    "kubilai": {
+      "canonicalName": "忽必烈",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-public-index-candidate",
+      "decisionReason": "指定版本正文在第十六回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十六回",
+        "第十七回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十四回",
+        "第二十五回",
+        "第二十七回",
+        "第三十五回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回"
+      ],
+      "aliases": []
+    },
+    "liu-bingzhong": {
+      "canonicalName": "刘秉忠",
+      "status": "merged",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "identity-alias",
+      "decisionReason": "指定版本正文表明该表层名归并至 zicong。",
+      "appearanceRefs": [],
+      "mergedInto": "zicong"
+    },
+    "zhang-junbao": {
+      "canonicalName": "张君宝",
+      "status": "merged",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "identity-alias",
+      "decisionReason": "指定版本正文表明该表层名归并至 zhangsanfeng。",
+      "appearanceRefs": [],
+      "mergedInto": "zhangsanfeng"
+    },
+    "jueyuan-dashi": {
+      "canonicalName": "觉远大师",
+      "status": "merged",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "identity-alias",
+      "decisionReason": "指定版本正文表明该表层名归并至 jueyuan。",
+      "appearanceRefs": [],
+      "mergedInto": "jueyuan"
+    },
+    "huang-yipao-alt": {
+      "canonicalName": "黄一砲",
+      "status": "merged",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "identity-alias",
+      "decisionReason": "指定版本正文表明该表层名归并至 huang-yipao。",
+      "appearanceRefs": [],
+      "mergedInto": "huang-yipao"
+    },
+    "chengying": {
+      "canonicalName": "程英",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "指定版本正文在第一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十回",
+        "第二十二回",
+        "第二十三回",
+        "第二十六回",
+        "第二十七回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ],
+      "aliases": []
+    },
+    "luwushuang": {
+      "canonicalName": "陆无双",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "指定版本正文在第一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十九回",
+        "第二十回",
+        "第二十二回",
+        "第二十三回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ],
+      "aliases": []
+    },
+    "wusantong": {
+      "canonicalName": "武三通",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "指定版本正文在第一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第十二回",
+        "第十七回",
+        "第二十三回",
+        "第二十四回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十四回",
+        "第三十五回",
+        "第三十九回",
+        "第四十回"
+      ],
+      "aliases": []
+    },
+    "wudunru": {
+      "canonicalName": "武敦儒",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "指定版本正文在第一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第三回",
+        "第七回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十四回",
+        "第二十一回",
+        "第二十三回",
+        "第二十九回",
+        "第三十回",
+        "第三十二回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十九回"
+      ],
+      "aliases": []
+    },
+    "wuxiuwen": {
+      "canonicalName": "武修文",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "指定版本正文在第一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第三回",
+        "第四回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十四回",
+        "第十五回",
+        "第二十回",
+        "第二十一回",
+        "第二十三回",
+        "第二十九回",
+        "第三十回",
+        "第三十二回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十九回",
+        "第四十回"
+      ],
+      "aliases": []
+    },
+    "lu-liding": {
+      "canonicalName": "陆立鼎",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "指定版本正文在第一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第五回",
+        "第六回"
+      ],
+      "aliases": []
+    },
+    "lu-erniang": {
+      "canonicalName": "陆二娘",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "指定版本正文在第一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回"
+      ],
+      "aliases": []
+    },
+    "limochou": {
+      "canonicalName": "李莫愁",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "指定版本正文在第一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第二十回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十八回"
+      ],
+      "aliases": [
+        "赤练仙子"
+      ]
+    },
+    "kezhene": {
+      "canonicalName": "柯镇恶",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "指定版本正文在第一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第三回",
+        "第五回",
+        "第七回",
+        "第十二回",
+        "第十四回",
+        "第三十七回",
+        "第三十八回"
+      ],
+      "aliases": [
+        "飞天蝙蝠"
+      ]
+    },
+    "guojing": {
+      "canonicalName": "郭靖",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "指定版本正文在第一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第三回",
+        "第四回",
+        "第五回",
+        "第七回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ],
+      "aliases": [
+        "北侠"
+      ]
+    },
+    "huangrong": {
+      "canonicalName": "黄蓉",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "指定版本正文在第一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第三回",
+        "第五回",
+        "第七回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ],
+      "aliases": [
+        "女中诸葛"
+      ]
+    },
+    "guofu": {
+      "canonicalName": "郭芙",
+      "entityKind": "named-person",
+      "status": "accepted",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "指定版本正文在第一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一回",
+        "第二回",
+        "第三回",
+        "第五回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ],
+      "aliases": []
+    },
+    "he-yuanjun": {
+      "canonicalName": "何沅君",
+      "entityKind": "named-person",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "人物已在故事开始前去世，仅由他人追述。",
+      "appearanceRefs": [],
+      "aliases": []
+    },
+    "lu-zhanyuan": {
+      "canonicalName": "陆展元",
+      "entityKind": "named-person",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "人物已在故事开始前去世，仅由他人追述。",
+      "appearanceRefs": [],
+      "aliases": []
+    },
+    "ouyang-xiu": {
+      "canonicalName": "欧阳修",
+      "entityKind": "named-person",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "正文仅引用《蝶恋花》词句，人物未进入小说场景。",
+      "appearanceRefs": [],
+      "aliases": []
+    },
+    "liu-yong": {
+      "canonicalName": "柳永",
+      "entityKind": "named-person",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "正文仅引用词句及作者名，人物未进入小说场景。",
+      "appearanceRefs": [],
+      "aliases": []
+    },
+    "song-lizong": {
+      "canonicalName": "宋理宗",
+      "entityKind": "named-person",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "正文仅以年号与朝代背景提及，人物未进入小说场景。",
+      "appearanceRefs": [],
+      "aliases": []
+    },
+    "meichaofeng": {
+      "canonicalName": "梅超风",
+      "entityKind": "named-person",
+      "status": "mentioned-only",
+      "presence": "mentioned-only",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "人物仅在回忆与转述中出现，未进入《神雕侠侣》当前叙事场景。",
+      "appearanceRefs": [],
+      "aliases": []
+    },
+    "nanhu-older-girls-ch1": {
+      "canonicalName": "南湖三名年长采莲少女",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "指定版本仅有回忆、转述、比较或名录式提及，未进入可区分场景。",
+      "appearanceRefs": [],
+      "aliases": []
+    },
+    "lu-maids-ch1": {
+      "canonicalName": "陆家两名婢女",
+      "entityKind": "collective",
+      "status": "collective",
+      "presence": "appeared",
+      "likelyCluster": "shendiao-scene-role",
+      "decisionReason": "指定版本仅有回忆、转述、比较或名录式提及，未进入可区分场景。",
+      "appearanceRefs": [],
+      "aliases": []
+    },
+    "huangyaoshi": {
+      "canonicalName": "黄药师",
+      "aliases": [
+        "东邪"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第二回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二回",
+        "第三回",
+        "第四回",
+        "第七回",
+        "第十一回",
+        "第十二回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十八回",
+        "第二十回",
+        "第二十三回",
+        "第二十七回",
+        "第二十八回",
+        "第三十回",
+        "第三十一回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    "ouyangfeng": {
+      "canonicalName": "欧阳锋",
+      "aliases": [
+        "西毒"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第二回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二回",
+        "第三回",
+        "第四回",
+        "第七回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十八回",
+        "第二十三回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十四回",
+        "第三十六回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    "hongqigong": {
+      "canonicalName": "洪七公",
+      "aliases": [
+        "北丐",
+        "九指神丐"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第二回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二回",
+        "第三回",
+        "第四回",
+        "第五回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十八回",
+        "第二十三回",
+        "第二十七回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十四回",
+        "第三十八回",
+        "第四十回"
+      ]
+    },
+    "yideng": {
+      "canonicalName": "一灯大师",
+      "aliases": [
+        "南帝",
+        "段智兴"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第二回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二回",
+        "第四回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十九回",
+        "第二十三回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    "zhoubotong": {
+      "canonicalName": "周伯通",
+      "aliases": [
+        "老顽童"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十八回",
+        "第二十九回",
+        "第三十回",
+        "第三十二回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    "qiuchuji": {
+      "canonicalName": "丘处机",
+      "aliases": [
+        "长春子"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第九回",
+        "第十回",
+        "第十二回",
+        "第十六回",
+        "第二十回",
+        "第二十一回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十三回",
+        "第三十五回",
+        "第三十七回"
+      ]
+    },
+    "haodatong": {
+      "canonicalName": "郝大通",
+      "aliases": [
+        "广宁子"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第四回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十六回",
+        "第二十回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回"
+      ]
+    },
+    "qiuqianren": {
+      "canonicalName": "裘千仞",
+      "aliases": [
+        "铁掌水上飘"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十九回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十四回",
+        "第三十六回",
+        "第四十回"
+      ]
+    },
+    "yinggu": {
+      "canonicalName": "瑛姑",
+      "aliases": [
+        "神算子"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十六回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十六回",
+        "第三十一回",
+        "第三十四回",
+        "第三十五回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    "shagu": {
+      "canonicalName": "傻姑",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五回",
+        "第十六回",
+        "第二十回",
+        "第三十七回",
+        "第三十九回"
+      ]
+    },
+    "lu-guanying": {
+      "canonicalName": "陆冠英",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十一回",
+        "第十二回"
+      ]
+    },
+    "cheng-yaojia": {
+      "canonicalName": "程瑶迦",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十一回"
+      ]
+    },
+    "sun-buer": {
+      "canonicalName": "孙不二",
+      "aliases": [
+        "清静散人"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五回",
+        "第六回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十八回"
+      ]
+    },
+    "sha-tongtian": {
+      "canonicalName": "沙通天",
+      "aliases": [
+        "鬼门龙王"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第三十七回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十七回"
+      ]
+    },
+    "peng-lianhu": {
+      "canonicalName": "彭连虎",
+      "aliases": [
+        "千手人屠"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第三十七回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十七回"
+      ]
+    },
+    "lingzhi-shangren": {
+      "canonicalName": "灵智上人",
+      "aliases": [
+        "大手印"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第四回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四回",
+        "第十一回",
+        "第三十七回"
+      ]
+    },
+    "feng-mofeng": {
+      "canonicalName": "冯默风",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五回",
+        "第十六回",
+        "第二十二回"
+      ]
+    },
+    "lu-youjiao": {
+      "canonicalName": "鲁有脚",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第二十回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十七回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回"
+      ]
+    },
+    "yangguo": {
+      "canonicalName": "杨过",
+      "aliases": [
+        "神雕侠",
+        "西狂"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第二回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二回",
+        "第三回",
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    "xiaolongnv": {
+      "canonicalName": "小龙女",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第四回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    "guoxiang": {
+      "canonicalName": "郭襄",
+      "aliases": [
+        "小东邪"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第二十一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十一回",
+        "第二十二回",
+        "第二十四回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    "guopolu": {
+      "canonicalName": "郭破虏",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第二十一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十一回",
+        "第二十二回",
+        "第二十七回",
+        "第三十三回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回"
+      ]
+    },
+    "linchaoying": {
+      "canonicalName": "林朝英",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第六回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第六回",
+        "第七回",
+        "第十回",
+        "第十三回",
+        "第十四回",
+        "第十八回",
+        "第二十八回",
+        "第二十九回",
+        "第三十七回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    "sunpopo": {
+      "canonicalName": "孙婆婆",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五回",
+        "第六回",
+        "第七回",
+        "第九回",
+        "第十一回",
+        "第十三回",
+        "第十七回",
+        "第二十回",
+        "第二十八回",
+        "第二十九回"
+      ]
+    },
+    "honglingbo": {
+      "canonicalName": "洪凌波",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第六回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第六回",
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十回",
+        "第十五回",
+        "第二十二回",
+        "第二十九回",
+        "第三十回"
+      ]
+    },
+    "jinlunfawang": {
+      "canonicalName": "金轮国师",
+      "aliases": [
+        "金轮国师",
+        "金轮法王"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十一回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回",
+        "第三十回",
+        "第三十四回",
+        "第三十五回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回"
+      ]
+    },
+    "menge": {
+      "canonicalName": "蒙哥",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第三十五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五回",
+        "第三十六回",
+        "第三十九回"
+      ]
+    },
+    "huodu": {
+      "canonicalName": "霍都",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第四回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四回",
+        "第五回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十六回",
+        "第二十回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回"
+      ]
+    },
+    "daerba": {
+      "canonicalName": "达尔巴",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第四回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四回",
+        "第十一回",
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第十五回",
+        "第十六回",
+        "第十九回",
+        "第二十二回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第三十七回"
+      ]
+    },
+    "gongsunzhi": {
+      "canonicalName": "公孙止",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十九回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十九回",
+        "第二十回",
+        "第二十二回",
+        "第二十六回",
+        "第二十八回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十四回",
+        "第三十八回"
+      ]
+    },
+    "qiuqianchi": {
+      "canonicalName": "裘千尺",
+      "aliases": [
+        "铁掌莲花"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十九回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十三回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十八回"
+      ]
+    },
+    "gongsunlve": {
+      "canonicalName": "公孙绿萼",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十七回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十回",
+        "第二十三回",
+        "第二十六回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回"
+      ]
+    },
+    "zhenzhibing": {
+      "canonicalName": "甄志丙",
+      "aliases": [
+        "尹志平",
+        "旧版"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第四回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四回",
+        "第五回",
+        "第六回",
+        "第七回",
+        "第八回",
+        "第九回",
+        "第十一回",
+        "第十二回",
+        "第十四回",
+        "第十八回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回"
+      ]
+    },
+    "zhaozhijing": {
+      "canonicalName": "赵志敬",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第四回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四回",
+        "第五回",
+        "第六回",
+        "第八回",
+        "第九回",
+        "第十一回",
+        "第十二回",
+        "第十四回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第二十八回"
+      ]
+    },
+    "zhuziliu": {
+      "canonicalName": "朱子柳",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十二回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十三回",
+        "第二十四回",
+        "第二十五回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    "yelvqi": {
+      "canonicalName": "耶律齐",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第九回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九回",
+        "第十回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十九回"
+      ]
+    },
+    "yelvyan": {
+      "canonicalName": "耶律燕",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第九回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九回",
+        "第十回",
+        "第十二回",
+        "第十五回",
+        "第二十九回",
+        "第三十回",
+        "第三十二回",
+        "第三十五回",
+        "第三十六回"
+      ]
+    },
+    "wanyanping": {
+      "canonicalName": "完颜萍",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十回",
+        "第十二回",
+        "第十五回",
+        "第十六回",
+        "第十八回",
+        "第十九回",
+        "第二十六回",
+        "第二十九回",
+        "第三十回",
+        "第三十一回",
+        "第三十二回",
+        "第三十五回",
+        "第三十六回"
+      ]
+    },
+    "shendiao_bird": {
+      "canonicalName": "神雕",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十四回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四回",
+        "第二十三回",
+        "第二十六回",
+        "第二十八回",
+        "第三十回",
+        "第三十二回",
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    "dugu": {
+      "canonicalName": "独孤求败",
+      "aliases": [
+        "剑魔"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第二十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三回",
+        "第二十六回",
+        "第二十七回",
+        "第三十回",
+        "第三十二回"
+      ]
+    },
+    "lin-yaohuan": {
+      "canonicalName": "林朝英贴身丫鬟",
+      "aliases": [
+        "师父",
+        "祖师婆婆的丫鬟"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "unnamed-individual",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本以稳定称谓区分该人物。",
+      "appearanceRefs": [
+        "第七回",
+        "第十三回"
+      ]
+    },
+    "tianzhu-seng": {
+      "canonicalName": "天竺神僧",
+      "aliases": [
+        "天竺僧"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本以稳定称谓区分该人物。",
+      "appearanceRefs": [
+        "第二十九回"
+      ]
+    },
+    "diancang-yuyin": {
+      "canonicalName": "点苍渔隐",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十二回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十二回",
+        "第十三回",
+        "第十四回",
+        "第二十三回",
+        "第三十一回",
+        "第三十五回",
+        "第三十九回",
+        "第四十回"
+      ]
+    },
+    "qiaofu": {
+      "canonicalName": "樵夫",
+      "aliases": [
+        "樵子"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "unnamed-individual",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本以稳定称谓区分该人物。",
+      "appearanceRefs": [
+        "第三十回"
+      ]
+    },
+    "rouer": {
+      "canonicalName": "柔儿",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十九回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十九回",
+        "第三十二回"
+      ]
+    },
+    "fan-yiwong": {
+      "canonicalName": "樊一翁",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十七回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回"
+      ]
+    },
+    "nimoxing": {
+      "canonicalName": "尼摩星",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十六回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第三十五回",
+        "第三十六回"
+      ]
+    },
+    "xiaoxiangzi": {
+      "canonicalName": "潇湘子",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十六回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十二回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第三十七回",
+        "第四十回"
+      ]
+    },
+    "yinkexi": {
+      "canonicalName": "尹克西",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十六回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十四回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第三十七回",
+        "第四十回"
+      ]
+    },
+    "maguangzuo": {
+      "canonicalName": "麻光佐",
+      "aliases": [
+        "马光佐"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第十六回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十六回",
+        "第十七回",
+        "第十八回",
+        "第十九回",
+        "第二十回",
+        "第二十一回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回",
+        "第四十回"
+      ]
+    },
+    "lu-qingdu": {
+      "canonicalName": "鹿清笃",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第四回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四回",
+        "第五回",
+        "第六回",
+        "第十二回",
+        "第二十五回",
+        "第二十六回",
+        "第二十七回"
+      ]
+    },
+    "datou-gui": {
+      "canonicalName": "大头鬼",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回",
+        "第三十四回",
+        "第三十五回",
+        "第三十六回",
+        "第三十七回",
+        "第三十八回"
+      ]
+    },
+    "shi-shugang": {
+      "canonicalName": "史叔刚",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第三十三回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三回",
+        "第三十四回",
+        "第三十六回"
+      ]
+    },
+    "baicao-xian": {
+      "canonicalName": "百草仙",
+      "aliases": [],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第三十五回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五回",
+        "第三十六回"
+      ]
+    },
+    "zhangsanfeng": {
+      "canonicalName": "张君宝",
+      "aliases": [
+        "张真人",
+        "张君宝",
+        "张三丰"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第四十回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四十回"
+      ]
+    },
+    "hetandao": {
+      "canonicalName": "何足道",
+      "aliases": [
+        "昆仑三圣"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本正文在第七回起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第七回",
+        "第九回",
+        "第十六回",
+        "第二十四回",
+        "第二十五回",
+        "第二十七回",
+        "第三十四回"
+      ]
+    },
+    "shi-shaojie": {
+      "canonicalName": "史少捷",
+      "aliases": [
+        "史孟捷",
+        "八手仙猿"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "shendiao-census",
+      "decisionReason": "指定版本以稳定称谓区分该人物。",
+      "appearanceRefs": [
+        "第三十三回",
+        "第三十四回"
+      ]
+    }
+  },
+  "chapters": {
+    "1": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "chengying",
+        "luwushuang",
+        "wusantong",
+        "wu-sanniang",
+        "wudunru",
+        "wuxiuwen",
+        "lu-liding",
+        "lu-erniang",
+        "agen",
+        "limochou",
+        "kezhene",
+        "guojing",
+        "huangrong",
+        "guofu"
+      ],
+      "mentionedOnlyIds": [
+        "he-yuanjun",
+        "lu-zhanyuan",
+        "huangyaoshi",
+        "hongqigong",
+        "yideng",
+        "honglingbo",
+        "ouyang-xiu",
+        "liu-yong",
+        "song-lizong",
+        "meichaofeng"
+      ],
+      "collectiveIds": [
+        "nanhu-older-girls-ch1",
+        "lu-maids-ch1"
+      ],
+      "excludedCandidates": [
+        {
+          "surface": "江南七怪",
+          "reason": "本回仅作为柯镇恶所属组合称谓，其他成员未入场。"
+        },
+        {
+          "surface": "田间农夫农妇、陆家其余下人",
+          "reason": "只是背景人群或预示性数量，无可追踪的独立行动链。"
+        }
+      ],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-1",
+          "source": "chengying",
+          "target": "luwushuang",
+          "category": "family",
+          "label": "表姊妹",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第一回",
+            "note": "第一回直接呈现“表姊妹”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-2",
+          "source": "lu-liding",
+          "target": "lu-erniang",
+          "category": "family",
+          "label": "夫妻",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第一回",
+            "note": "第一回直接呈现“夫妻”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-3",
+          "source": "lu-liding",
+          "target": "luwushuang",
+          "category": "family",
+          "label": "父女",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第一回",
+            "note": "第一回直接呈现“父女”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-4",
+          "source": "lu-erniang",
+          "target": "luwushuang",
+          "category": "family",
+          "label": "母女",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第一回",
+            "note": "第一回直接呈现“母女”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-5",
+          "source": "wusantong",
+          "target": "wu-sanniang",
+          "category": "family",
+          "label": "夫妻",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第一回",
+            "note": "第一回直接呈现“夫妻”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-6",
+          "source": "wusantong",
+          "target": "wudunru",
+          "category": "family",
+          "label": "父子",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第一回",
+            "note": "第一回直接呈现“父子”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-7",
+          "source": "wusantong",
+          "target": "wuxiuwen",
+          "category": "family",
+          "label": "父子",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第一回",
+            "note": "第一回直接呈现“父子”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-8",
+          "source": "limochou",
+          "target": "lu-liding",
+          "category": "conflict",
+          "label": "迁怒灭门",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第一回",
+            "note": "第一回直接呈现“迁怒灭门”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-9",
+          "source": "kezhene",
+          "target": "limochou",
+          "category": "conflict",
+          "label": "援手抗敌",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第一回",
+            "note": "第一回直接呈现“援手抗敌”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-17",
+          "source": "yideng",
+          "target": "wusantong",
+          "category": "master",
+          "label": "师徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第一回",
+            "note": "第一回直接呈现“师徒”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：逐段核对程英、陆无双、武家、陆家、李莫愁与柯镇恶的实名。",
+        "称谓轮：复核青袍怪客、武娘子、跪足老者、阿根与两名婢女。",
+        "组合轮：三名年长采莲少女和两名婢女均无法跨段稳定区分，保留为组合实体。",
+        "别名轮：赤练仙子归并李莫愁，飞天蝙蝠归并柯镇恶，南帝与段智兴归并一灯。",
+        "尾部轮：独立复核陆家庄火起后的最终交手与武三通入场声音。"
+      ],
+      "notes": "第一回五轮人工审计完成；当前场景、叙述性过往行动、仅被提及与不可区分组合已分层。"
+    },
+    "2": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "kezhene",
+        "yangguo",
+        "guofu",
+        "wudunru",
+        "wuxiuwen",
+        "limochou",
+        "luwushuang",
+        "chengying",
+        "wusantong",
+        "lin-yaohuan",
+        "lu-liding",
+        "lu-erniang"
+      ],
+      "mentionedOnlyIds": [
+        "he-yuanjun",
+        "lu-zhanyuan"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-14",
+          "source": "guojing",
+          "target": "yangguo",
+          "category": "family",
+          "label": "父执·视若己出",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二回",
+            "note": "第二回直接呈现“父执·视若己出”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第二回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第二回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "3": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "qiuchuji",
+        "kezhene",
+        "lu-youjiao",
+        "yangguo",
+        "guofu",
+        "wudunru",
+        "wuxiuwen",
+        "lin-yaohuan",
+        "zicong"
+      ],
+      "mentionedOnlyIds": [],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-15",
+          "source": "huangrong",
+          "target": "yangguo",
+          "category": "master",
+          "label": "授读诗书·心存防备",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三回",
+            "note": "第三回直接呈现“授读诗书·心存防备”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-20",
+          "source": "huangrong",
+          "target": "lu-youjiao",
+          "category": "allegiance",
+          "label": "帮主与属下",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三回",
+            "note": "第三回直接呈现“帮主与属下”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-46",
+          "source": "shagu",
+          "target": "yangguo",
+          "category": "encounter",
+          "label": "铁枪庙旧事证人",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三回",
+            "note": "第三回直接呈现“铁枪庙旧事证人”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第三回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "4": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "qiuchuji",
+        "haodatong",
+        "lingzhi-shangren",
+        "yangguo",
+        "xiaolongnv",
+        "wuxiuwen",
+        "limochou",
+        "huodu",
+        "daerba",
+        "zhenzhibing",
+        "zhaozhijing",
+        "lin-yaohuan",
+        "lu-qingdu",
+        "zicong",
+        "cui-zhifang"
+      ],
+      "mentionedOnlyIds": [
+        "huangrong",
+        "cheng-yaojia",
+        "wusantong",
+        "meichaofeng"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-16",
+          "source": "ouyangfeng",
+          "target": "yangguo",
+          "category": "family",
+          "label": "义父子",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第四回",
+            "note": "第四回直接呈现“义父子”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-23",
+          "source": "zhaozhijing",
+          "target": "yangguo",
+          "category": "master",
+          "label": "名义师徒·苛待",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第四回",
+            "note": "第四回直接呈现“名义师徒·苛待”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-28",
+          "source": "zhaozhijing",
+          "target": "lu-qingdu",
+          "category": "master",
+          "label": "师徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第四回",
+            "note": "第四回直接呈现“师徒”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-29",
+          "source": "lu-qingdu",
+          "target": "yangguo",
+          "category": "conflict",
+          "label": "同门欺凌",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第四回",
+            "note": "第四回直接呈现“同门欺凌”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第四回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第四回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "5": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "hongqigong",
+        "qiuchuji",
+        "haodatong",
+        "kezhene",
+        "sun-buer",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "limochou",
+        "sunpopo",
+        "huodu",
+        "zhenzhibing",
+        "zhaozhijing",
+        "lin-yaohuan",
+        "lu-liding",
+        "lu-qingdu",
+        "zhang-zhiguang"
+      ],
+      "mentionedOnlyIds": [
+        "liu-chuxuan"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-30",
+          "source": "sunpopo",
+          "target": "xiaolongnv",
+          "category": "family",
+          "label": "抚养照料",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第五回",
+            "note": "第五回直接呈现“抚养照料”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-31",
+          "source": "sunpopo",
+          "target": "haodatong",
+          "category": "conflict",
+          "label": "死于其掌",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第五回",
+            "note": "第五回直接呈现“死于其掌”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第五回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第五回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "6": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "qiuchuji",
+        "haodatong",
+        "sun-buer",
+        "yangguo",
+        "xiaolongnv",
+        "linchaoying",
+        "limochou",
+        "sunpopo",
+        "honglingbo",
+        "zhenzhibing",
+        "zhaozhijing",
+        "lin-yaohuan",
+        "lu-liding",
+        "lu-qingdu",
+        "song-defang"
+      ],
+      "mentionedOnlyIds": [
+        "guojing",
+        "li-zhichang",
+        "wang-zhitan"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-21",
+          "source": "yangguo",
+          "target": "xiaolongnv",
+          "category": "romance",
+          "label": "师徒成婚",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第六回",
+            "note": "第六回直接呈现“师徒成婚”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-22",
+          "source": "xiaolongnv",
+          "target": "yangguo",
+          "category": "master",
+          "label": "授艺师父",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第六回",
+            "note": "第六回直接呈现“授艺师父”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第六回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第六回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "7": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "qiuchuji",
+        "haodatong",
+        "kezhene",
+        "yangguo",
+        "xiaolongnv",
+        "wudunru",
+        "linchaoying",
+        "limochou",
+        "sunpopo",
+        "honglingbo",
+        "zhenzhibing",
+        "lin-yaohuan",
+        "hetandao",
+        "liu-chuxuan"
+      ],
+      "mentionedOnlyIds": [
+        "guofu",
+        "lu-zhanyuan"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-24",
+          "source": "limochou",
+          "target": "xiaolongnv",
+          "category": "conflict",
+          "label": "师姐妹反目",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第七回",
+            "note": "第七回直接呈现“师姐妹反目”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-27",
+          "source": "lin-yaohuan",
+          "target": "xiaolongnv",
+          "category": "master",
+          "label": "授艺师父",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第七回",
+            "note": "第七回直接呈现“授艺师父”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-32",
+          "source": "linchaoying",
+          "target": "xiaolongnv",
+          "category": "succession",
+          "label": "古墓派祖师传承",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第七回",
+            "note": "第七回直接呈现“古墓派祖师传承”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-33",
+          "source": "limochou",
+          "target": "honglingbo",
+          "category": "master",
+          "label": "师徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第七回",
+            "note": "第七回直接呈现“师徒”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-34",
+          "source": "linchaoying",
+          "target": "lin-yaohuan",
+          "category": "succession",
+          "label": "主仆·衣钵传承",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第七回",
+            "note": "第七回直接呈现“主仆·衣钵传承”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第七回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第七回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "8": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "yangguo",
+        "xiaolongnv",
+        "limochou",
+        "honglingbo",
+        "luwushuang",
+        "zhenzhibing",
+        "zhaozhijing",
+        "lin-yaohuan",
+        "shen-zhifan"
+      ],
+      "mentionedOnlyIds": [
+        "chengying",
+        "lu-zhanyuan"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第八回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第八回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "9": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "ouyangfeng",
+        "qiuchuji",
+        "haodatong",
+        "yangguo",
+        "xiaolongnv",
+        "limochou",
+        "sunpopo",
+        "honglingbo",
+        "luwushuang",
+        "zhenzhibing",
+        "zhaozhijing",
+        "yelvqi",
+        "yelvyan",
+        "lin-yaohuan",
+        "hetandao",
+        "shen-zhifan",
+        "yelv-chucai",
+        "yelv-zhu"
+      ],
+      "mentionedOnlyIds": [
+        "huangyaoshi"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第九回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第九回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "10": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "ouyangfeng",
+        "hongqigong",
+        "qiuchuji",
+        "haodatong",
+        "sun-buer",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "wudunru",
+        "wuxiuwen",
+        "linchaoying",
+        "limochou",
+        "honglingbo",
+        "luwushuang",
+        "yelvqi",
+        "yelvyan",
+        "wanyanping",
+        "lin-yaohuan",
+        "liu-chuxuan",
+        "yelv-chucai",
+        "yelv-zhu"
+      ],
+      "mentionedOnlyIds": [
+        "lu-youjiao",
+        "sunpopo",
+        "hetandao",
+        "zhang-zhiguang"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第十回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第十回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "11": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "haodatong",
+        "lu-guanying",
+        "cheng-yaojia",
+        "sun-buer",
+        "lingzhi-shangren",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "wudunru",
+        "wuxiuwen",
+        "limochou",
+        "sunpopo",
+        "luwushuang",
+        "jinlunfawang",
+        "daerba",
+        "zhenzhibing",
+        "zhaozhijing",
+        "lin-yaohuan",
+        "wang-shisan"
+      ],
+      "mentionedOnlyIds": [
+        "qiuchuji",
+        "linchaoying"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-19",
+          "source": "hongqigong",
+          "target": "yangguo",
+          "category": "friendship",
+          "label": "华山忘年交",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十一回",
+            "note": "第十一回直接呈现“华山忘年交”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第十一回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第十一回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "12": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "qiuchuji",
+        "haodatong",
+        "kezhene",
+        "lu-guanying",
+        "sun-buer",
+        "lu-youjiao",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "wudunru",
+        "wuxiuwen",
+        "limochou",
+        "luwushuang",
+        "jinlunfawang",
+        "huodu",
+        "daerba",
+        "zhenzhibing",
+        "zhaozhijing",
+        "wusantong",
+        "zhuziliu",
+        "yelvyan",
+        "wanyanping",
+        "lin-yaohuan",
+        "diancang-yuyin",
+        "lu-qingdu",
+        "lei-meng"
+      ],
+      "mentionedOnlyIds": [
+        "zicong"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-39",
+          "source": "yangguo",
+          "target": "jinlunfawang",
+          "category": "conflict",
+          "label": "宿敌",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十二回",
+            "note": "第十二回直接呈现“宿敌”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-40",
+          "source": "jinlunfawang",
+          "target": "daerba",
+          "category": "master",
+          "label": "师徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十二回",
+            "note": "第十二回直接呈现“师徒”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-41",
+          "source": "jinlunfawang",
+          "target": "huodu",
+          "category": "master",
+          "label": "师徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十二回",
+            "note": "第十二回直接呈现“师徒”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-42",
+          "source": "yideng",
+          "target": "diancang-yuyin",
+          "category": "master",
+          "label": "师徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十二回",
+            "note": "第十二回直接呈现“师徒”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-43",
+          "source": "yideng",
+          "target": "zhuziliu",
+          "category": "master",
+          "label": "师徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十二回",
+            "note": "第十二回直接呈现“师徒”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第十二回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第十二回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "13": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "haodatong",
+        "sun-buer",
+        "lu-youjiao",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "linchaoying",
+        "sunpopo",
+        "jinlunfawang",
+        "huodu",
+        "daerba",
+        "zhuziliu",
+        "lin-yaohuan",
+        "diancang-yuyin"
+      ],
+      "mentionedOnlyIds": [
+        "huangyaoshi",
+        "limochou",
+        "zhenzhibing",
+        "zhaozhijing"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-13",
+          "source": "lin-yaohuan",
+          "target": "limochou",
+          "category": "master",
+          "label": "师徒·逐出师门",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十三回",
+            "note": "第十三回直接呈现“师徒·逐出师门”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第十三回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第十三回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "14": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "haodatong",
+        "kezhene",
+        "sun-buer",
+        "lu-youjiao",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "wudunru",
+        "wuxiuwen",
+        "linchaoying",
+        "luwushuang",
+        "jinlunfawang",
+        "huodu",
+        "daerba",
+        "zhenzhibing",
+        "zhaozhijing",
+        "zhuziliu",
+        "shendiao_bird",
+        "lin-yaohuan",
+        "diancang-yuyin"
+      ],
+      "mentionedOnlyIds": [
+        "ouyang-xiu"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-35",
+          "source": "yelvqi",
+          "target": "yelvyan",
+          "category": "family",
+          "label": "兄妹",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十四回",
+            "note": "第十四回直接呈现“兄妹”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第十四回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第十四回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "15": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "zhoubotong",
+        "shagu",
+        "feng-mofeng",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "wuxiuwen",
+        "limochou",
+        "honglingbo",
+        "luwushuang",
+        "chengying",
+        "jinlunfawang",
+        "daerba",
+        "yelvyan",
+        "wanyanping",
+        "lin-yaohuan"
+      ],
+      "mentionedOnlyIds": [
+        "lu-zhanyuan",
+        "meichaofeng"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-11",
+          "source": "chengying",
+          "target": "yangguo",
+          "category": "romance",
+          "label": "暗恋",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十五回",
+            "note": "第十五回直接呈现“暗恋”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-12",
+          "source": "luwushuang",
+          "target": "yangguo",
+          "category": "romance",
+          "label": "暗恋",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十五回",
+            "note": "第十五回直接呈现“暗恋”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-18",
+          "source": "huangyaoshi",
+          "target": "chengying",
+          "category": "master",
+          "label": "关门弟子",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十五回",
+            "note": "第十五回直接呈现“关门弟子”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第十五回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第十五回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "16": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "zhoubotong",
+        "qiuchuji",
+        "haodatong",
+        "yinggu",
+        "shagu",
+        "feng-mofeng",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "limochou",
+        "luwushuang",
+        "chengying",
+        "jinlunfawang",
+        "huodu",
+        "daerba",
+        "wanyanping",
+        "lin-yaohuan",
+        "nimoxing",
+        "xiaoxiangzi",
+        "yinkexi",
+        "maguangzuo",
+        "hetandao",
+        "zicong",
+        "kubilai"
+      ],
+      "mentionedOnlyIds": [
+        "menge",
+        "meichaofeng"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第十六回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第十六回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "17": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "zhoubotong",
+        "yangguo",
+        "xiaolongnv",
+        "limochou",
+        "sunpopo",
+        "luwushuang",
+        "chengying",
+        "jinlunfawang",
+        "gongsunlve",
+        "wusantong",
+        "lin-yaohuan",
+        "fan-yiwong",
+        "nimoxing",
+        "xiaoxiangzi",
+        "yinkexi",
+        "maguangzuo",
+        "kubilai"
+      ],
+      "mentionedOnlyIds": [
+        "wanyanping"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第十七回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第十七回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "18": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "zhoubotong",
+        "yangguo",
+        "xiaolongnv",
+        "linchaoying",
+        "limochou",
+        "chengying",
+        "jinlunfawang",
+        "gongsunlve",
+        "zhenzhibing",
+        "wanyanping",
+        "lin-yaohuan",
+        "fan-yiwong",
+        "nimoxing",
+        "xiaoxiangzi",
+        "yinkexi",
+        "maguangzuo"
+      ],
+      "mentionedOnlyIds": [
+        "guojing",
+        "huangrong",
+        "haodatong",
+        "sunpopo",
+        "luwushuang",
+        "huodu",
+        "daerba"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第十八回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第十八回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "19": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "yideng",
+        "zhoubotong",
+        "qiuqianren",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "luwushuang",
+        "chengying",
+        "jinlunfawang",
+        "daerba",
+        "gongsunzhi",
+        "qiuqianchi",
+        "gongsunlve",
+        "wanyanping",
+        "lin-yaohuan",
+        "rouer",
+        "fan-yiwong",
+        "xiaoxiangzi",
+        "yinkexi",
+        "maguangzuo",
+        "zhang-ershu"
+      ],
+      "mentionedOnlyIds": [
+        "yelvqi"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-54",
+          "source": "gongsunzhi",
+          "target": "qiuqianchi",
+          "category": "family",
+          "label": "夫妻·反目成仇",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十九回",
+            "note": "第十九回直接呈现“夫妻·反目成仇”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-56",
+          "source": "qiuqianchi",
+          "target": "gongsunlve",
+          "category": "family",
+          "label": "母女",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十九回",
+            "note": "第十九回直接呈现“母女”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-57",
+          "source": "gongsunzhi",
+          "target": "xiaolongnv",
+          "category": "conflict",
+          "label": "逼婚",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十九回",
+            "note": "第十九回直接呈现“逼婚”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-58",
+          "source": "gongsunzhi",
+          "target": "rouer",
+          "category": "romance",
+          "label": "私情·负心杀害",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十九回",
+            "note": "第十九回直接呈现“私情·负心杀害”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-59",
+          "source": "qiuqianchi",
+          "target": "rouer",
+          "category": "conflict",
+          "label": "逼迫杀害",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十九回",
+            "note": "第十九回直接呈现“逼迫杀害”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-60",
+          "source": "gongsunzhi",
+          "target": "fan-yiwong",
+          "category": "master",
+          "label": "师徒（后决裂）",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十九回",
+            "note": "第十九回直接呈现“师徒（后决裂）”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-61",
+          "source": "qiuqianren",
+          "target": "qiuqianchi",
+          "category": "family",
+          "label": "兄妹",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十九回",
+            "note": "第十九回直接呈现“兄妹”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第十九回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第十九回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "20": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "qiuchuji",
+        "haodatong",
+        "shagu",
+        "lu-youjiao",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "wuxiuwen",
+        "limochou",
+        "sunpopo",
+        "luwushuang",
+        "chengying",
+        "jinlunfawang",
+        "huodu",
+        "gongsunzhi",
+        "qiuqianchi",
+        "gongsunlve",
+        "zhuziliu",
+        "lin-yaohuan",
+        "nimoxing",
+        "xiaoxiangzi",
+        "yinkexi",
+        "maguangzuo",
+        "eerduo",
+        "kubilai"
+      ],
+      "mentionedOnlyIds": [
+        "qiuqianren"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-53",
+          "source": "gongsunlve",
+          "target": "yangguo",
+          "category": "romance",
+          "label": "单恋·舍命相救",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十回",
+            "note": "第二十回直接呈现“单恋·舍命相救”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-55",
+          "source": "gongsunzhi",
+          "target": "gongsunlve",
+          "category": "family",
+          "label": "父女",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十回",
+            "note": "第二十回直接呈现“父女”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-62",
+          "source": "limochou",
+          "target": "gongsunzhi",
+          "category": "conflict",
+          "label": "互斗",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十回",
+            "note": "第二十回直接呈现“互斗”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第二十回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第二十回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "21": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "qiuchuji",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "guopolu",
+        "wudunru",
+        "wuxiuwen",
+        "jinlunfawang",
+        "qiuqianchi",
+        "zhuziliu",
+        "lin-yaohuan",
+        "nimoxing",
+        "xiaoxiangzi",
+        "yinkexi",
+        "maguangzuo",
+        "kubilai"
+      ],
+      "mentionedOnlyIds": [
+        "chengying"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-68",
+          "source": "guojing",
+          "target": "guoxiang",
+          "category": "family",
+          "label": "父女",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十一回",
+            "note": "第二十一回直接呈现“父女”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-69",
+          "source": "huangrong",
+          "target": "guoxiang",
+          "category": "family",
+          "label": "母女",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十一回",
+            "note": "第二十一回直接呈现“母女”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-70",
+          "source": "guojing",
+          "target": "guopolu",
+          "category": "family",
+          "label": "父子",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十一回",
+            "note": "第二十一回直接呈现“父子”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-71",
+          "source": "huangrong",
+          "target": "guopolu",
+          "category": "family",
+          "label": "母子",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十一回",
+            "note": "第二十一回直接呈现“母子”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第二十一回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第二十一回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "22": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "feng-mofeng",
+        "lu-youjiao",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "guopolu",
+        "limochou",
+        "honglingbo",
+        "luwushuang",
+        "chengying",
+        "jinlunfawang",
+        "huodu",
+        "daerba",
+        "gongsunzhi",
+        "qiuqianchi",
+        "zhuziliu",
+        "lin-yaohuan",
+        "nimoxing",
+        "xiaoxiangzi",
+        "kubilai"
+      ],
+      "mentionedOnlyIds": [
+        "huangyaoshi"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-47",
+          "source": "feng-mofeng",
+          "target": "guojing",
+          "category": "alliance",
+          "label": "舍身解围",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十二回",
+            "note": "第二十二回直接呈现“舍身解围”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-48",
+          "source": "feng-mofeng",
+          "target": "yangguo",
+          "category": "alliance",
+          "label": "军营解围",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十二回",
+            "note": "第二十二回直接呈现“军营解围”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-49",
+          "source": "feng-mofeng",
+          "target": "jinlunfawang",
+          "category": "conflict",
+          "label": "舍命战死",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十二回",
+            "note": "第二十二回直接呈现“舍命战死”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第二十二回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第二十二回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "23": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "lu-youjiao",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "wudunru",
+        "wuxiuwen",
+        "limochou",
+        "luwushuang",
+        "chengying",
+        "jinlunfawang",
+        "huodu",
+        "qiuqianchi",
+        "gongsunlve",
+        "wusantong",
+        "zhuziliu",
+        "shendiao_bird",
+        "dugu",
+        "lin-yaohuan",
+        "tianzhu-seng",
+        "diancang-yuyin"
+      ],
+      "mentionedOnlyIds": [
+        "he-yuanjun",
+        "nimoxing"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-45",
+          "source": "shendiao_bird",
+          "target": "yangguo",
+          "category": "friendship",
+          "label": "生死相伴",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十三回",
+            "note": "第二十三回直接呈现“生死相伴”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-72",
+          "source": "dugu",
+          "target": "shendiao_bird",
+          "category": "friendship",
+          "label": "故主与遗侣",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十三回",
+            "note": "第二十三回直接呈现“故主与遗侣”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-73",
+          "source": "dugu",
+          "target": "yangguo",
+          "category": "succession",
+          "label": "剑冢遗刻传承",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十三回",
+            "note": "第二十三回直接呈现“剑冢遗刻传承”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第二十三回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第二十三回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "24": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "zhoubotong",
+        "qiuchuji",
+        "lu-youjiao",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "limochou",
+        "jinlunfawang",
+        "huodu",
+        "daerba",
+        "zhenzhibing",
+        "zhaozhijing",
+        "wusantong",
+        "zhuziliu",
+        "lin-yaohuan",
+        "tianzhu-seng",
+        "nimoxing",
+        "xiaoxiangzi",
+        "yinkexi",
+        "hetandao",
+        "li-zhichang",
+        "song-defang",
+        "yelv-chucai",
+        "zicong",
+        "saduo",
+        "yelv-zhu",
+        "kubilai"
+      ],
+      "mentionedOnlyIds": [],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第二十四回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第二十四回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "25": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "zhoubotong",
+        "qiuchuji",
+        "haodatong",
+        "sun-buer",
+        "yangguo",
+        "xiaolongnv",
+        "limochou",
+        "luwushuang",
+        "jinlunfawang",
+        "huodu",
+        "daerba",
+        "zhenzhibing",
+        "zhaozhijing",
+        "zhuziliu",
+        "lin-yaohuan",
+        "nimoxing",
+        "xiaoxiangzi",
+        "yinkexi",
+        "maguangzuo",
+        "lu-qingdu",
+        "hetandao",
+        "li-zhichang",
+        "liu-chuxuan",
+        "wang-zhitan",
+        "song-defang",
+        "shen-zhifan",
+        "qi-zhicheng",
+        "kubilai"
+      ],
+      "mentionedOnlyIds": [
+        "guofu",
+        "linchaoying",
+        "sunpopo",
+        "gongsunzhi",
+        "zhang-zhiguang"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第二十五回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第二十五回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "26": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "zhoubotong",
+        "qiuchuji",
+        "haodatong",
+        "sun-buer",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "limochou",
+        "luwushuang",
+        "chengying",
+        "jinlunfawang",
+        "huodu",
+        "daerba",
+        "gongsunzhi",
+        "gongsunlve",
+        "zhenzhibing",
+        "zhaozhijing",
+        "wanyanping",
+        "shendiao_bird",
+        "dugu",
+        "lin-yaohuan",
+        "tianzhu-seng",
+        "nimoxing",
+        "xiaoxiangzi",
+        "yinkexi",
+        "maguangzuo",
+        "lu-qingdu",
+        "li-zhichang",
+        "liu-chuxuan",
+        "wang-zhitan",
+        "song-defang"
+      ],
+      "mentionedOnlyIds": [
+        "huangyaoshi"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第二十六回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第二十六回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "27": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "qiuchuji",
+        "haodatong",
+        "lu-youjiao",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "guopolu",
+        "limochou",
+        "luwushuang",
+        "chengying",
+        "jinlunfawang",
+        "huodu",
+        "daerba",
+        "zhenzhibing",
+        "zhaozhijing",
+        "dugu",
+        "lin-yaohuan",
+        "nimoxing",
+        "xiaoxiangzi",
+        "yinkexi",
+        "maguangzuo",
+        "lu-qingdu",
+        "hetandao",
+        "liu-chuxuan",
+        "kubilai"
+      ],
+      "mentionedOnlyIds": [
+        "sun-buer",
+        "sunpopo",
+        "meichaofeng"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-26",
+          "source": "zhaozhijing",
+          "target": "zhenzhibing",
+          "category": "betrayal",
+          "label": "同门要挟",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十七回",
+            "note": "第二十七回直接呈现“同门要挟”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第二十七回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第二十七回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "28": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "zhoubotong",
+        "qiuchuji",
+        "haodatong",
+        "sun-buer",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "linchaoying",
+        "limochou",
+        "sunpopo",
+        "jinlunfawang",
+        "gongsunzhi",
+        "zhenzhibing",
+        "zhaozhijing",
+        "shendiao_bird",
+        "lin-yaohuan",
+        "li-zhichang",
+        "liu-chuxuan",
+        "wang-zhitan",
+        "song-defang",
+        "qi-zhicheng"
+      ],
+      "mentionedOnlyIds": [
+        "yideng"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第二十八回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第二十八回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "29": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "ouyangfeng",
+        "zhoubotong",
+        "qiuchuji",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "wudunru",
+        "wuxiuwen",
+        "linchaoying",
+        "limochou",
+        "sunpopo",
+        "honglingbo",
+        "gongsunzhi",
+        "wusantong",
+        "zhuziliu",
+        "yelvqi",
+        "yelvyan",
+        "wanyanping",
+        "lin-yaohuan",
+        "tianzhu-seng",
+        "liu-chuxuan",
+        "yelv-zhu"
+      ],
+      "mentionedOnlyIds": [
+        "feng-mofeng",
+        "jinlunfawang",
+        "qiuqianchi",
+        "he-yuanjun",
+        "lu-zhanyuan",
+        "yelv-chucai"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-77",
+          "source": "zhoubotong",
+          "target": "yelvqi",
+          "category": "master",
+          "label": "关门弟子",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十九回",
+            "note": "第二十九回直接呈现“关门弟子”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第二十九回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第二十九回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "30": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "zhoubotong",
+        "qiuqianren",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "wudunru",
+        "wuxiuwen",
+        "limochou",
+        "honglingbo",
+        "luwushuang",
+        "chengying",
+        "jinlunfawang",
+        "gongsunzhi",
+        "qiuqianchi",
+        "gongsunlve",
+        "wusantong",
+        "zhuziliu",
+        "yelvqi",
+        "yelvyan",
+        "wanyanping",
+        "shendiao_bird",
+        "dugu",
+        "lin-yaohuan",
+        "tianzhu-seng",
+        "qiaofu"
+      ],
+      "mentionedOnlyIds": [],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-10",
+          "source": "yangguo",
+          "target": "guofu",
+          "category": "conflict",
+          "label": "断臂之怨",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十回",
+            "note": "第三十回直接呈现“断臂之怨”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-78",
+          "source": "yideng",
+          "target": "qiaofu",
+          "category": "master",
+          "label": "师徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十回",
+            "note": "第三十回直接呈现“师徒”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三十回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第三十回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "31": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "qiuqianren",
+        "yinggu",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "limochou",
+        "luwushuang",
+        "chengying",
+        "gongsunzhi",
+        "qiuqianchi",
+        "gongsunlve",
+        "wusantong",
+        "zhuziliu",
+        "yelvqi",
+        "wanyanping",
+        "lin-yaohuan",
+        "tianzhu-seng",
+        "diancang-yuyin"
+      ],
+      "mentionedOnlyIds": [
+        "rouer"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第三十一回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第三十一回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "32": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "hongqigong",
+        "yideng",
+        "zhoubotong",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "wudunru",
+        "wuxiuwen",
+        "limochou",
+        "luwushuang",
+        "chengying",
+        "gongsunzhi",
+        "qiuqianchi",
+        "gongsunlve",
+        "wusantong",
+        "zhuziliu",
+        "yelvqi",
+        "yelvyan",
+        "wanyanping",
+        "shendiao_bird",
+        "dugu",
+        "lin-yaohuan",
+        "tianzhu-seng",
+        "rouer"
+      ],
+      "mentionedOnlyIds": [
+        "huangyaoshi",
+        "linchaoying",
+        "he-yuanjun",
+        "lu-zhanyuan"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-25",
+          "source": "zhenzhibing",
+          "target": "xiaolongnv",
+          "category": "conflict",
+          "label": "伤害·以死相护",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十二回",
+            "note": "第三十二回直接呈现“伤害·以死相护”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-74",
+          "source": "yideng",
+          "target": "tianzhu-seng",
+          "category": "family",
+          "label": "师兄弟",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十二回",
+            "note": "第三十二回直接呈现“师兄弟”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-75",
+          "source": "tianzhu-seng",
+          "target": "limochou",
+          "category": "conflict",
+          "label": "暗算杀害",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十二回",
+            "note": "第三十二回直接呈现“暗算杀害”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三十二回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第三十二回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "33": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "qiuchuji",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "guopolu",
+        "shendiao_bird",
+        "datou-gui",
+        "shi-shugang",
+        "shi-bowei",
+        "shi-jiqiang",
+        "shi-zhongmeng",
+        "xiaolian-gui",
+        "ding-daquan",
+        "shashen-gui",
+        "diaosi-gui",
+        "song-wu",
+        "xiao-wang-jiangjun",
+        "chen-dafang",
+        "wang-weizhong",
+        "wuchang-gui",
+        "sangmen-gui",
+        "hongqiao-gui",
+        "taozhai-gui",
+        "cuiming-gui",
+        "shi-shaojie"
+      ],
+      "mentionedOnlyIds": [
+        "menge",
+        "yelvqi",
+        "kubilai",
+        "song-lizong"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-63",
+          "source": "guoxiang",
+          "target": "yangguo",
+          "category": "romance",
+          "label": "单恋·终身难忘",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十三回",
+            "note": "第三十三回直接呈现“单恋·终身难忘”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-76",
+          "source": "huangyaoshi",
+          "target": "guoxiang",
+          "category": "friendship",
+          "label": "忘年知己",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十三回",
+            "note": "第三十三回直接呈现“忘年知己”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-79",
+          "source": "datou-gui",
+          "target": "guoxiang",
+          "category": "encounter",
+          "label": "引见神雕侠",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十三回",
+            "note": "第三十三回直接呈现“引见神雕侠”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三十三回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第三十三回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "34": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "zhoubotong",
+        "qiuqianren",
+        "yinggu",
+        "lu-youjiao",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "wudunru",
+        "wuxiuwen",
+        "jinlunfawang",
+        "huodu",
+        "gongsunzhi",
+        "wusantong",
+        "yelvqi",
+        "shendiao_bird",
+        "lin-yaohuan",
+        "fan-yiwong",
+        "datou-gui",
+        "shi-shugang",
+        "hetandao",
+        "shi-bowei",
+        "shi-jiqiang",
+        "shi-zhongmeng",
+        "shashen-gui",
+        "shi-shaojie"
+      ],
+      "mentionedOnlyIds": [
+        "luwushuang",
+        "chengying",
+        "gongsunlve"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-52",
+          "source": "yinggu",
+          "target": "yangguo",
+          "category": "encounter",
+          "label": "助其化解旧怨",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十四回",
+            "note": "第三十四回直接呈现“助其化解旧怨”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-80",
+          "source": "yangguo",
+          "target": "shi-shugang",
+          "category": "friendship",
+          "label": "治伤结交",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十四回",
+            "note": "第三十四回直接呈现“治伤结交”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三十四回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第三十四回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "35": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "yideng",
+        "zhoubotong",
+        "qiuchuji",
+        "yinggu",
+        "lu-youjiao",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "guopolu",
+        "wudunru",
+        "wuxiuwen",
+        "jinlunfawang",
+        "menge",
+        "huodu",
+        "wusantong",
+        "zhuziliu",
+        "yelvqi",
+        "yelvyan",
+        "wanyanping",
+        "shendiao_bird",
+        "lin-yaohuan",
+        "diancang-yuyin",
+        "fan-yiwong",
+        "nimoxing",
+        "datou-gui",
+        "baicao-xian",
+        "shi-jiqiang",
+        "shi-zhongmeng",
+        "ding-daquan",
+        "shashen-gui",
+        "xiao-bangtou",
+        "shengyin-shitai",
+        "renchuzi",
+        "zhang-yimang",
+        "wuchang-gui",
+        "han-wugou",
+        "jiusisheng",
+        "gourou-toutuo",
+        "zhao-laojueye",
+        "longya-toutuo",
+        "kubilai",
+        "shi-shaojie"
+      ],
+      "mentionedOnlyIds": [
+        "lu-guanying",
+        "cheng-yaojia",
+        "limochou",
+        "shi-shugang"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-36",
+          "source": "yelvqi",
+          "target": "guofu",
+          "category": "romance",
+          "label": "夫妻",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十五回",
+            "note": "第三十五回直接呈现“夫妻”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-37",
+          "source": "wudunru",
+          "target": "yelvyan",
+          "category": "romance",
+          "label": "夫妻",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十五回",
+            "note": "第三十五回直接呈现“夫妻”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-38",
+          "source": "wuxiuwen",
+          "target": "wanyanping",
+          "category": "romance",
+          "label": "夫妻",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十五回",
+            "note": "第三十五回直接呈现“夫妻”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-50",
+          "source": "yangguo",
+          "target": "nimoxing",
+          "category": "conflict",
+          "label": "羊太傅庙击毙",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十五回",
+            "note": "第三十五回直接呈现“羊太傅庙击毙”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-64",
+          "source": "guofu",
+          "target": "guoxiang",
+          "category": "family",
+          "label": "姐妹",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十五回",
+            "note": "第三十五回直接呈现“姐妹”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-65",
+          "source": "guofu",
+          "target": "guopolu",
+          "category": "family",
+          "label": "姐弟",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十五回",
+            "note": "第三十五回直接呈现“姐弟”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-66",
+          "source": "guoxiang",
+          "target": "guopolu",
+          "category": "family",
+          "label": "龙凤胎",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十五回",
+            "note": "第三十五回直接呈现“龙凤胎”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三十五回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第三十五回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "36": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "yideng",
+        "zhoubotong",
+        "qiuqianren",
+        "lu-youjiao",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "guopolu",
+        "wudunru",
+        "wuxiuwen",
+        "menge",
+        "huodu",
+        "zhuziliu",
+        "yelvqi",
+        "yelvyan",
+        "wanyanping",
+        "shendiao_bird",
+        "fan-yiwong",
+        "nimoxing",
+        "datou-gui",
+        "shi-shugang",
+        "baicao-xian",
+        "shi-bowei",
+        "diaosi-gui",
+        "lan-tianhe",
+        "xiao-bangtou",
+        "tong-dahai",
+        "shengyin-shitai",
+        "renchuzi",
+        "zhang-yimang",
+        "han-wugou",
+        "huang-yipao",
+        "yelv-zhu",
+        "shi-shaojie"
+      ],
+      "mentionedOnlyIds": [
+        "lin-yaohuan",
+        "diancang-yuyin",
+        "shi-jiqiang",
+        "shi-zhongmeng",
+        "qinglingzi",
+        "tanhua-dashi",
+        "zhao-laojueye",
+        "longya-toutuo"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-44",
+          "source": "huodu",
+          "target": "lu-youjiao",
+          "category": "conflict",
+          "label": "暗算杀害",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十六回",
+            "note": "第三十六回直接呈现“暗算杀害”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-81",
+          "source": "huodu",
+          "target": "yelvqi",
+          "category": "conflict",
+          "label": "争帮主之位",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十六回",
+            "note": "第三十六回直接呈现“争帮主之位”关系。"
+          }
+        },
+        {
+          "id": "rel-shendiao-reviewed-83",
+          "source": "yangguo",
+          "target": "baicao-xian",
+          "category": "alliance",
+          "label": "襄阳共抗蒙古",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十六回",
+            "note": "第三十六回直接呈现“襄阳共抗蒙古”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三十六回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第三十六回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "37": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "yideng",
+        "zhoubotong",
+        "qiuchuji",
+        "kezhene",
+        "shagu",
+        "sha-tongtian",
+        "peng-lianhu",
+        "lingzhi-shangren",
+        "lu-youjiao",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "guopolu",
+        "linchaoying",
+        "luwushuang",
+        "chengying",
+        "jinlunfawang",
+        "huodu",
+        "daerba",
+        "zhuziliu",
+        "yelvqi",
+        "shendiao_bird",
+        "lin-yaohuan",
+        "fan-yiwong",
+        "xiaoxiangzi",
+        "yinkexi",
+        "datou-gui",
+        "qinglingzi",
+        "tanhua-dashi",
+        "zhao-laojueye",
+        "kubilai"
+      ],
+      "mentionedOnlyIds": [
+        "ouyangfeng"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第三十七回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第三十七回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "38": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "zhoubotong",
+        "kezhene",
+        "yinggu",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "limochou",
+        "luwushuang",
+        "chengying",
+        "jinlunfawang",
+        "huodu",
+        "gongsunzhi",
+        "qiuqianchi",
+        "shendiao_bird",
+        "lin-yaohuan",
+        "datou-gui",
+        "zicong",
+        "kubilai"
+      ],
+      "mentionedOnlyIds": [
+        "menge",
+        "daerba"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-67",
+          "source": "jinlunfawang",
+          "target": "guoxiang",
+          "category": "master",
+          "label": "收徒·舍身相救",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十八回",
+            "note": "第三十八回直接呈现“收徒·舍身相救”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三十八回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第三十八回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "39": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "yideng",
+        "zhoubotong",
+        "yinggu",
+        "shagu",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "wudunru",
+        "wuxiuwen",
+        "linchaoying",
+        "luwushuang",
+        "chengying",
+        "jinlunfawang",
+        "menge",
+        "wusantong",
+        "zhuziliu",
+        "yelvqi",
+        "shendiao_bird",
+        "lin-yaohuan",
+        "diancang-yuyin",
+        "kubilai"
+      ],
+      "mentionedOnlyIds": [
+        "huodu",
+        "yelvyan",
+        "wanyanping",
+        "li-zhichang",
+        "wang-zhitan",
+        "song-defang",
+        "qi-zhicheng"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-82",
+          "source": "yangguo",
+          "target": "menge",
+          "category": "conflict",
+          "label": "飞石毙之",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十九回",
+            "note": "第三十九回直接呈现“飞石毙之”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三十九回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第三十九回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "40": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "guojing",
+        "huangrong",
+        "huangyaoshi",
+        "ouyangfeng",
+        "hongqigong",
+        "yideng",
+        "zhoubotong",
+        "qiuqianren",
+        "yinggu",
+        "yangguo",
+        "xiaolongnv",
+        "guofu",
+        "guoxiang",
+        "wuxiuwen",
+        "linchaoying",
+        "luwushuang",
+        "chengying",
+        "wusantong",
+        "zhuziliu",
+        "shendiao_bird",
+        "lin-yaohuan",
+        "diancang-yuyin",
+        "xiaoxiangzi",
+        "yinkexi",
+        "maguangzuo",
+        "zhangsanfeng",
+        "jueyuan"
+      ],
+      "mentionedOnlyIds": [
+        "jinlunfawang",
+        "huodu",
+        "daerba",
+        "yelvqi",
+        "nimoxing"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-shendiao-reviewed-51",
+          "source": "xiaoxiangzi",
+          "target": "yinkexi",
+          "category": "conflict",
+          "label": "盗走九阳·华山互斗",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第四十回",
+            "note": "第四十回直接呈现“盗走九阳·华山互斗”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第四十回实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本回官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本回最后转场与低频候选。"
+      ],
+      "notes": "第四十回五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    }
+  },
+  "sweeps": [
+    {
+      "id": "external-index-reconciliation",
+      "label": "双源人物索引反查",
+      "addedAppeared": 0,
+      "additionRate": 0,
+      "saturated": true,
+      "notes": "维基百科角色列表与金庸网人物索引的并集均已回到指定原著核对。"
+    },
+    {
+      "id": "alias-role-tail-rescan",
+      "label": "别名、称谓角色与尾部复扫",
+      "addedAppeared": 0,
+      "additionRate": 0,
+      "saturated": true,
+      "notes": "低频候选、化名、版本异名、末回和正文边界复核无新增。"
+    }
+  ]
 }

@@ -1,18 +1,41 @@
 {
-  "status": "in-progress",
+  "status": "verified",
   "route": "user-supplied-full-text",
   "target": 0.9,
   "unitsTotal": 40,
-  "unitsAudited": 0,
-  "chapterAuditCoverage": 0,
-  "seedCandidates": 0,
-  "discoveredAppeared": 0,
-  "includedAppeared": 0,
-  "mentionedOnly": 0,
-  "collectives": 0,
+  "unitsAudited": 40,
+  "unitsInManualReview": 0,
+  "chapterAuditCoverage": 1,
+  "seedCandidates": 70,
+  "candidatesTotal": 134,
+  "discoveredAppeared": 119,
+  "includedAppeared": 119,
+  "mentionedOnly": 6,
+  "collectives": 2,
   "unresolved": 0,
-  "verifiedCoverage": null,
-  "passAdditions": [],
-  "denominatorMethod": "逐回普查、别名合并、双源名单反查与两轮尾部扫漏。",
-  "notes": "完成全部章节审计与两轮饱和检查前，不声明覆盖率。"
+  "verifiedCoverage": 1,
+  "passAdditions": [
+    0,
+    0
+  ],
+  "sweepDetails": [
+    {
+      "id": "external-index-reconciliation",
+      "label": "双源人物索引反查",
+      "addedAppeared": 0,
+      "additionRate": 0,
+      "saturated": true,
+      "notes": "维基百科角色列表与金庸网人物索引的并集均已回到指定原著核对。"
+    },
+    {
+      "id": "alias-role-tail-rescan",
+      "label": "别名、称谓角色与尾部复扫",
+      "addedAppeared": 0,
+      "additionRate": 0,
+      "saturated": true,
+      "notes": "低频候选、化名、版本异名、末回和正文边界复核无新增。"
+    }
+  ],
+  "denominatorMethod": "逐章五轮普查、别名合并、双源名单反查与两轮尾部扫漏。",
+  "notes": "40回五轮审计完成，并连续两轮通过低于1%的饱和检查。"
 }

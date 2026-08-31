@@ -2,12 +2,22 @@ import { readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 
 const projectRoot = resolve(import.meta.dirname, "..");
-const researchDir = resolve(projectRoot, "research/shediao");
+const args = process.argv.slice(2);
+const bookId = args.includes("--book") ? args[args.indexOf("--book") + 1] : "shediao";
+const configs = {
+  shediao: { title: "射雕英雄传", exportName: "Shediao" },
+  shendiao: { title: "神雕侠侣", exportName: "Shendiao" },
+  yitian: { title: "倚天屠龙记", exportName: "Yitian" },
+};
+const config = configs[bookId];
+if (!config) throw new Error("--book must be shediao, shendiao, or yitian");
+const researchDir = resolve(projectRoot, "research", bookId);
 const identityLedger = JSON.parse(await readFile(resolve(researchDir, "identity-ledger.json"), "utf8"));
 const chapterRows = (await readFile(resolve(researchDir, "chapter-ledger.jsonl"), "utf8"))
   .trim()
   .split("\n")
   .map((line) => JSON.parse(line));
+const manualDecisions = JSON.parse(await readFile(resolve(researchDir, "manual-decisions.json"), "utf8"));
 
 const chapterOrder = new Map(chapterRows.map((row, index) => [row.ref, index]));
 const terminalStatuses = new Set(["accepted", "mentioned-only", "collective"]);
@@ -50,7 +60,7 @@ const clusterLabels = {
   "zhao-palace": "赵王府",
   zhongdu: "中都",
 };
-const clusterLabel = (clusterId) => clusterLabels[clusterId] ?? "《射雕英雄传》";
+const clusterLabel = (clusterId) => clusterLabels[clusterId] ?? `《${config.title}》`;
 
 const characters = identityLedger.candidates
   .filter((candidate) => terminalStatuses.has(candidate.status))
@@ -80,7 +90,7 @@ const characters = identityLedger.candidates
       ...(aliases.length ? { alias: aliases.join(" · "), aliases } : {}),
       faction: candidate.likelyCluster
         ? clusterLabel(candidate.likelyCluster)
-        : "《射雕英雄传》",
+        : `《${config.title}》`,
       role: entityKind === "collective"
         ? "场景组合实体"
         : presence === "mentioned-only"
@@ -89,7 +99,7 @@ const characters = identityLedger.candidates
             ? "可区分无名人物"
             : "原著出场人物",
       bio: candidate.decisionReason || "已由指定版本逐回审计确认。",
-      books: ["shediao"],
+      books: [bookId],
       importance: "secondary",
       entityKind,
       presence,
@@ -132,7 +142,7 @@ const quizLabel = {
   encounter: "相识",
 };
 
-const relations = chapterRows.flatMap((row) => row.relationshipChanges).map((relation) => {
+const relations = Object.values(manualDecisions.chapters).flatMap((row) => row.relationshipChanges ?? []).map((relation) => {
   const source = characterById.get(relation.source);
   const target = characterById.get(relation.target);
   const bothNamedAppeared = source?.entityKind === "named-person"
@@ -145,7 +155,7 @@ const relations = chapterRows.flatMap((row) => row.relationshipChanges).map((rel
     target: relation.target,
     type: relationType[relation.category] ?? "encounter",
     label: relation.label,
-    books: ["shediao"],
+    books: [bookId],
     detail: relation.evidence.note,
     confidence: 5,
     evidenceRefs: [relation.evidence.ref],
@@ -156,6 +166,6 @@ const relations = chapterRows.flatMap((row) => row.relationshipChanges).map((rel
   };
 });
 
-const output = `/**\n * Generated from the local Shediao audit ledgers.\n * Do not edit by hand; run npm run audit:shediao:generate.\n */\nimport type { Character, Relation } from "./types";\n\nexport const auditedShediaoCharacters: Character[] = ${JSON.stringify(characters, null, 2)} as Character[];\n\nexport const auditedShediaoRelations: Relation[] = ${JSON.stringify(relations, null, 2)} as Relation[];\n`;
-await writeFile(resolve(projectRoot, "src/data/shediaoAudit.generated.ts"), output);
+const output = `/**\n * Generated from the local ${config.title} audit ledgers.\n * Do not edit by hand; run the corresponding audit generate command.\n */\nimport type { Character, Relation } from "./types";\n\nexport const audited${config.exportName}Characters: Character[] = ${JSON.stringify(characters, null, 2)} as Character[];\n\nexport const audited${config.exportName}Relations: Relation[] = ${JSON.stringify(relations, null, 2)} as Relation[];\n`;
+await writeFile(resolve(projectRoot, `src/data/${bookId}Audit.generated.ts`), output);
 console.log(`Generated ${characters.length} audited entities and ${relations.length} evidenced relations.`);

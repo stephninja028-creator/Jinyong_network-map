@@ -56,18 +56,20 @@ BOOK_AUDITS.shediao = {
   note: "40回五轮审计、公开索引反查及连续两轮零新增饱和检查已完成；正式题库只使用有章节证据的核验关系。",
 };
 
-BOOK_AUDITS.shendiao = inProgressAudit(
-  "shendiao",
-  "第三次修订文本（世纪新修版体系；版权页待确认）",
-  40,
-  "回",
-);
-BOOK_AUDITS.yitian = inProgressAudit(
-  "yitian",
-  "第三次修订文本（世纪新修版体系；版权页待确认）",
-  40,
-  "章",
-);
+BOOK_AUDITS.shendiao = {
+  bookId: "shendiao", edition: "第三次修订文本（世纪新修版体系；以用户提供文件为准）",
+  corpusAccess: "user-supplied-full-text", coverageStatus: "verified",
+  unitsTotal: 40, unitsAudited: 40, includedAppeared: 119, verifiedCoverage: 1,
+  unresolved: 0, passAdditions: [0, 0], gameAvailability: "ready",
+  note: "40回人物普查与关系逐边复核完成；83条关系保留直接回目证据，10条不准确或证据不足的旧关系已删除。",
+};
+BOOK_AUDITS.yitian = {
+  bookId: "yitian", edition: "第三次修订文本（世纪新修版体系；以用户提供文件为准）",
+  corpusAccess: "user-supplied-full-text", coverageStatus: "verified",
+  unitsTotal: 40, unitsAudited: 40, includedAppeared: 176, verifiedCoverage: 1,
+  unresolved: 0, passAdditions: [0, 0], gameAvailability: "ready",
+  note: "40章人物普查与关系逐边复核完成；94条关系保留直接章节证据，4条不准确或证据不足的旧关系已删除。",
+};
 BOOK_AUDITS.tianlong = inProgressAudit(
   "tianlong",
   "第三次修订文本（世纪新修版体系；版权页待确认）",

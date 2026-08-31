@@ -61,6 +61,33 @@ describe("Jin Yong data integrity", () => {
     );
   });
 
+  it("uses the manually reviewed Shendiao and Yitian relationship sets", () => {
+    const shendiao = getVerifiedRelationsByBook("shendiao");
+    const yitian = getVerifiedRelationsByBook("yitian");
+    expect(shendiao).toHaveLength(83);
+    expect(yitian).toHaveLength(94);
+    expect([...shendiao, ...yitian].every((relation) => relation.evidenceRefs?.length)).toBe(true);
+
+    expect(shendiao).not.toEqual(expect.arrayContaining([
+      expect.objectContaining({ source: "haodatong", target: "zhaozhijing" }),
+      expect.objectContaining({ source: "menge", target: "nimoxing" }),
+    ]));
+    expect(shendiao).toEqual(expect.arrayContaining([
+      expect.objectContaining({ source: "zhaozhijing", target: "zhenzhibing", type: "betrayal" }),
+    ]));
+
+    expect(yitian).toEqual(expect.arrayContaining([
+      expect.objectContaining({ source: "miejueshishai", target: "jixiaofu", type: "master" }),
+      expect.objectContaining({ source: "miejueshishai", target: "zhouzhiruo", type: "master" }),
+      expect.objectContaining({ source: "huqingniu", target: "zhangwuji", type: "master" }),
+      expect.objectContaining({ source: "zhaomin", target: "luzhangke", type: "service" }),
+      expect.objectContaining({ source: "asan", target: "yudaiyan", type: "enemy" }),
+    ]));
+    expect(yitian).not.toEqual(expect.arrayContaining([
+      expect.objectContaining({ source: "miejueshishai", target: "guhongzi", type: "lover" }),
+    ]));
+  });
+
   it("keeps the Shediao map card on the same verified relation set as the archive page", () => {
     const verified = getVerifiedRelationsOfCharacter("guojing", "shediao");
     const legacyAndVerified = getRelationsOfCharacter("guojing", "shediao");
@@ -185,7 +212,7 @@ describe("Jin Yong data integrity", () => {
         expect(relation.confidence).toBeLessThanOrEqual(5);
       }
       for (const ref of relation.evidenceRefs ?? []) {
-        expect(ref).toMatch(/^第[一二三四五六七八九十百〇零\d]+回$/);
+        expect(ref).toMatch(/^第[一二三四五六七八九十百〇零\d]+[回章]$/);
       }
     }
   });

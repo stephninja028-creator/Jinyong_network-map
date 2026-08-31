@@ -11,6 +11,7 @@ import {
   type ResolvedRelation,
 } from "./types";
 import { tianlongCharacters, tianlongRelations } from "./tianlong";
+import { BOOK_AUDITS } from "./audits";
 import { shediaoCharacters, shediaoRelations } from "./shediao";
 import {
   auditedShediaoCharacters,
@@ -21,8 +22,10 @@ import {
   shendiaoRelations,
   crossBookRelations,
 } from "./shendiao";
+import { auditedShendiaoCharacters, auditedShendiaoRelations } from "./shendiaoAudit.generated";
 import { xiaoaoCharacters, xiaoaoRelations } from "./xiaoao";
 import { yitianCharacters, yitianRelations } from "./yitian";
+import { auditedYitianCharacters, auditedYitianRelations } from "./yitianAudit.generated";
 import { ludingjiCharacters, ludingjiRelations } from "./ludingji";
 import { remainingCharacters, remainingRelations } from "./remaining_books";
 
@@ -91,12 +94,10 @@ const addCharacters = (chars: Character[]) => {
         ...c.profiles,
       };
       for (const book of c.books) {
-        if (
-          !inheritedProfiles[book] &&
-          existingBooks.length === 1 &&
-          existingBooks[0] === book
-        ) {
-          inheritedProfiles[book] = baseCharacterProfile(existing);
+        if (!inheritedProfiles[book]) {
+          inheritedProfiles[book] = existingBooks.length === 1 && existingBooks[0] === book
+            ? baseCharacterProfile(existing)
+            : baseCharacterProfile(c);
         }
       }
       // 合并书籍标签并去重
@@ -136,8 +137,10 @@ addCharacters(tianlongCharacters);
 addCharacters(shediaoCharacters);
 addCharacters(auditedShediaoCharacters);
 addCharacters(shendiaoCharacters);
+addCharacters(auditedShendiaoCharacters);
 addCharacters(xiaoaoCharacters);
 addCharacters(yitianCharacters);
+addCharacters(auditedYitianCharacters);
 addCharacters(ludingjiCharacters);
 addCharacters(remainingCharacters);
 
@@ -208,8 +211,10 @@ addRelations(tianlongRelations, ["tianlong"]);
 addRelations(shediaoRelations, ["shediao"]);
 addRelations(auditedShediaoRelations, ["shediao"]);
 addRelations(shendiaoRelations, ["shendiao"]);
+addRelations(auditedShendiaoRelations, ["shendiao"]);
 addRelations(xiaoaoRelations, ["xiaoao"]);
 addRelations(yitianRelations, ["yitian"]);
+addRelations(auditedYitianRelations, ["yitian"]);
 addRelations(ludingjiRelations, ["ludingji"]);
 addRelations(remainingRelations, [
   "feihuwaizhuan",
@@ -293,6 +298,7 @@ export function getRelationsByBook(book: BookId | "all"): ResolvedRelation[] {
 export function getVerifiedRelationsByBook(
   book: BookId,
 ): ResolvedRelation[] {
+  if (BOOK_AUDITS[book].gameAvailability !== "ready") return [];
   return getRelationsByBook(book).filter(
     (relation) =>
       relation.auditStatus === "verified" &&

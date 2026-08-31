@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - codex/shediao-productization
+      - codex/shendiao-productization
   workflow_dispatch:
 
 permissions:

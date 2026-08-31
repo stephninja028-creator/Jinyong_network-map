@@ -1,4 +1,6627 @@
 {
   "work": "倚天屠龙记",
-  "decisions": []
+  "identities": {
+    "zhangwuji": {
+      "canonicalName": "张无忌",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第八章",
+        "第十一章",
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第十五章",
+        "第十六章",
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "张教主",
+        "曾阿牛"
+      ]
+    },
+    "zhaomin": {
+      "canonicalName": "赵敏",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "绍敏郡主",
+        "敏敏特穆尔"
+      ]
+    },
+    "xiexun": {
+      "canonicalName": "谢逊",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章",
+        "第六章",
+        "第七章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第十五章",
+        "第十六章",
+        "第十七章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "金毛狮王"
+      ]
+    },
+    "zhangcuishan": {
+      "canonicalName": "张翠山",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章",
+        "第四章",
+        "第五章",
+        "第六章",
+        "第七章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第十五章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十四章",
+        "第二十五章",
+        "第二十八章",
+        "第三十一章",
+        "第四十章"
+      ],
+      "aliases": [
+        "银钩铁划",
+        "五侠"
+      ]
+    },
+    "zhouzhiruo": {
+      "canonicalName": "周芷若",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十一章",
+        "第十二章",
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "周掌门"
+      ]
+    },
+    "yinsusu": {
+      "canonicalName": "殷素素",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章",
+        "第六章",
+        "第七章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十二章",
+        "第十八章",
+        "第二十章",
+        "第二十一章",
+        "第二十四章"
+      ],
+      "aliases": [
+        "紫微堂主"
+      ]
+    },
+    "yangxiao": {
+      "canonicalName": "杨逍",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十三章",
+        "第十四章",
+        "第十七章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "光明左使"
+      ]
+    },
+    "zhangsanfeng": {
+      "canonicalName": "张三丰",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二章",
+        "第三章",
+        "第四章",
+        "第五章",
+        "第六章",
+        "第七章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第十五章",
+        "第十六章",
+        "第十七章",
+        "第十八章",
+        "第二十章",
+        "第二十二章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十二章",
+        "第三十四章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "张真人",
+        "张君宝"
+      ]
+    },
+    "miejueshishai": {
+      "canonicalName": "灭绝师太",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十三章",
+        "第十四章",
+        "第十六章",
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十二章",
+        "第二十三章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十二章",
+        "第三十四章",
+        "第三十七章",
+        "第三十八章",
+        "第四十章"
+      ],
+      "aliases": [
+        "灭绝掌门"
+      ]
+    },
+    "yinliting": {
+      "canonicalName": "殷梨亭",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章",
+        "第四章",
+        "第五章",
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十二章",
+        "第十四章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十二章",
+        "第三十四章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "六侠"
+      ]
+    },
+    "yitian-census-011": {
+      "canonicalName": "金花婆婆",
+      "status": "merged",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "identity-alias",
+      "decisionReason": "指定版本正文表明该表层名归并至 daiqisi。",
+      "appearanceRefs": [],
+      "mergedInto": "daiqisi"
+    },
+    "xiaozhao": {
+      "canonicalName": "小昭",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十五章",
+        "第四十章"
+      ],
+      "aliases": [
+        "波斯教主"
+      ]
+    },
+    "yudaiyan": {
+      "canonicalName": "俞岱岩",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章",
+        "第四章",
+        "第五章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第三十四章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "三侠"
+      ]
+    },
+    "huqingniu": {
+      "canonicalName": "胡青牛",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十一章",
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第十六章",
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十一章",
+        "第二十二章",
+        "第二十四章",
+        "第二十五章",
+        "第二十八章"
+      ],
+      "aliases": [
+        "蝶谷医仙"
+      ]
+    },
+    "songyuanqiao": {
+      "canonicalName": "宋远桥",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第三章",
+        "第四章",
+        "第五章",
+        "第七章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十四章",
+        "第十五章",
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "大侠",
+        "武当大弟子"
+      ]
+    },
+    "weiyixiao": {
+      "canonicalName": "韦一笑",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第三十章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "青翼蝠王"
+      ]
+    },
+    "fanya": {
+      "canonicalName": "范遥",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "苦头陀"
+      ]
+    },
+    "songqingshu": {
+      "canonicalName": "宋青书",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十八章",
+        "第二十章",
+        "第二十二章",
+        "第二十七章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "玉面孟尝"
+      ]
+    },
+    "hetaichong": {
+      "canonicalName": "何太冲",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章",
+        "第十章",
+        "第十四章",
+        "第十五章",
+        "第十六章",
+        "第十八章",
+        "第二十一章",
+        "第二十二章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第三十六章",
+        "第四十章"
+      ],
+      "aliases": [
+        "铁琴先生"
+      ]
+    },
+    "jixiaofu": {
+      "canonicalName": "纪晓芙",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第十一章",
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十二章",
+        "第二十三章",
+        "第二十五章",
+        "第二十九章",
+        "第三十一章",
+        "第三十八章",
+        "第四十章"
+      ],
+      "aliases": [
+        "纪女侠"
+      ]
+    },
+    "zhou_dian": {
+      "canonicalName": "周颠",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十八章",
+        "第三十四章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "周疯子"
+      ]
+    },
+    "yitian-census-022": {
+      "canonicalName": "空智",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第六章",
+        "第七章",
+        "第十章",
+        "第十五章",
+        "第十七章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十三章",
+        "第二十四章",
+        "第二十七章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": []
+    },
+    "yintianzheng": {
+      "canonicalName": "殷天正",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第六章",
+        "第七章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十八章",
+        "第三十章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十八章",
+        "第四十章"
+      ],
+      "aliases": [
+        "白眉鹰王"
+      ]
+    },
+    "chenyouliang": {
+      "canonicalName": "陈友谅",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十八章",
+        "第二十九章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十七章",
+        "第三十八章",
+        "第四十章"
+      ],
+      "aliases": [
+        "陈长老"
+      ]
+    },
+    "luzhangke": {
+      "canonicalName": "鹿杖客",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第三十一章",
+        "第三十四章",
+        "第三十六章",
+        "第三十九章"
+      ],
+      "aliases": [
+        "玄冥二老之师兄"
+      ]
+    },
+    "yangbuhui": {
+      "canonicalName": "杨不悔",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十二章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第十五章",
+        "第十七章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十五章",
+        "第三十四章",
+        "第四十章"
+      ],
+      "aliases": [
+        "不悔妹妹"
+      ]
+    },
+    "zhangsongxi": {
+      "canonicalName": "张松溪",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章",
+        "第四章",
+        "第九章",
+        "第十章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十四章",
+        "第二十五章",
+        "第二十七章",
+        "第三十二章",
+        "第三十四章",
+        "第三十七章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "四侠"
+      ]
+    },
+    "zhuchangling": {
+      "canonicalName": "朱长龄",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五章",
+        "第十六章",
+        "第十八章"
+      ],
+      "aliases": [
+        "三手人屠"
+      ]
+    },
+    "kongwen": {
+      "canonicalName": "空闻",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章",
+        "第六章",
+        "第七章",
+        "第十章",
+        "第十五章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十三章",
+        "第二十四章",
+        "第二十七章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "少林方丈"
+      ]
+    },
+    "chengkun": {
+      "canonicalName": "成昆",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第七章",
+        "第八章",
+        "第九章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十六章",
+        "第二十七章",
+        "第三十章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十九章"
+      ],
+      "aliases": [
+        "混元霹雳手",
+        "圆真"
+      ]
+    },
+    "changyuchun": {
+      "canonicalName": "常遇春",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十一章",
+        "第十二章",
+        "第二十五章",
+        "第三十四章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "常将军"
+      ]
+    },
+    "dingminjun": {
+      "canonicalName": "丁敏君",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十一章",
+        "第十二章",
+        "第十三章",
+        "第十六章",
+        "第十七章",
+        "第十八章",
+        "第二十二章",
+        "第二十八章",
+        "第三十四章"
+      ],
+      "aliases": [
+        "毒手无盐"
+      ]
+    },
+    "yinli": {
+      "canonicalName": "殷离",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十五章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十二章",
+        "第三十四章",
+        "第三十五章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "蛛儿"
+      ]
+    },
+    "yitian-census-034": {
+      "canonicalName": "说不得",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四章",
+        "第六章",
+        "第十章",
+        "第十六章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第三十四章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": []
+    },
+    "zhujiuzhen": {
+      "canonicalName": "朱九真",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五章",
+        "第十六章",
+        "第二十三章"
+      ],
+      "aliases": [
+        "九真姑娘"
+      ]
+    },
+    "hebiweng": {
+      "canonicalName": "鹤笔翁",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十六章",
+        "第三十九章"
+      ],
+      "aliases": [
+        "玄冥二老之师弟"
+      ]
+    },
+    "yitian-census-037": {
+      "canonicalName": "都大锦",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章",
+        "第四章",
+        "第五章",
+        "第九章",
+        "第十章"
+      ],
+      "aliases": []
+    },
+    "moshenggu": {
+      "canonicalName": "莫声谷",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章",
+        "第四章",
+        "第五章",
+        "第七章",
+        "第九章",
+        "第十章",
+        "第十一章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十四章",
+        "第二十五章",
+        "第二十七章",
+        "第三十二章",
+        "第三十四章",
+        "第三十七章",
+        "第三十八章",
+        "第四十章"
+      ],
+      "aliases": [
+        "七侠"
+      ]
+    },
+    "hetandao": {
+      "canonicalName": "何足道",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二章",
+        "第三章",
+        "第八章",
+        "第十四章",
+        "第十五章",
+        "第十六章",
+        "第二十一章",
+        "第二十二章",
+        "第二十四章",
+        "第三十章",
+        "第三十五章",
+        "第三十六章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "昆仑三圣"
+      ]
+    },
+    "pengyingyu": {
+      "canonicalName": "彭莹玉",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十一章",
+        "第十二章",
+        "第十三章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十三章",
+        "第二十五章",
+        "第三十一章",
+        "第三十四章",
+        "第三十六章",
+        "第三十七章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "彭和尚"
+      ]
+    },
+    "yitian-census-041": {
+      "canonicalName": "无色",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二章",
+        "第五章",
+        "第九章",
+        "第十章",
+        "第十六章",
+        "第二十一章",
+        "第二十二章",
+        "第二十六章",
+        "第二十九章"
+      ],
+      "aliases": []
+    },
+    "kongjian": {
+      "canonicalName": "空见",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四章",
+        "第五章",
+        "第七章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十三章",
+        "第二十六章",
+        "第二十八章",
+        "第三十三章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章"
+      ],
+      "aliases": [
+        "空见神僧"
+      ]
+    },
+    "yitian-census-043": {
+      "canonicalName": "觉远",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二章",
+        "第九章",
+        "第十章",
+        "第十五章",
+        "第十六章",
+        "第二十四章",
+        "第二十五章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-044": {
+      "canonicalName": "空性",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第六章",
+        "第七章",
+        "第十章",
+        "第十九章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十六章",
+        "第三十六章",
+        "第三十七章",
+        "第三十九章"
+      ],
+      "aliases": []
+    },
+    "banshanxian": {
+      "canonicalName": "班淑娴",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第十四章",
+        "第十五章",
+        "第十六章",
+        "第十八章",
+        "第二十一章",
+        "第二十二章",
+        "第二十七章",
+        "第三十六章"
+      ],
+      "aliases": [
+        "班大娘"
+      ]
+    },
+    "yitian-census-046": {
+      "canonicalName": "西华子",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第八章",
+        "第九章",
+        "第十章",
+        "第二十一章"
+      ],
+      "aliases": []
+    },
+    "shihuilong": {
+      "canonicalName": "史火龙",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章",
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十七章",
+        "第三十八章"
+      ],
+      "aliases": [
+        "史帮主"
+      ]
+    },
+    "yitian-census-048": {
+      "canonicalName": "韩林儿",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十四章",
+        "第三十六章",
+        "第四十章"
+      ],
+      "aliases": []
+    },
+    "yinyinye": {
+      "canonicalName": "殷野王",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第八章",
+        "第十章",
+        "第十八章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十八章",
+        "第二十九章",
+        "第三十三章",
+        "第三十四章",
+        "第三十六章",
+        "第四十章"
+      ],
+      "aliases": [
+        "天鹰少主"
+      ]
+    },
+    "weibi": {
+      "canonicalName": "卫璧",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五章",
+        "第十六章"
+      ],
+      "aliases": [
+        "卫大少爷"
+      ]
+    },
+    "due": {
+      "canonicalName": "渡厄",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十六章",
+        "第三十八章",
+        "第三十九章"
+      ],
+      "aliases": [
+        "三渡之首"
+      ]
+    },
+    "yitian-census-052": {
+      "canonicalName": "白龟寿",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章",
+        "第六章",
+        "第九章",
+        "第十一章",
+        "第二十二章"
+      ],
+      "aliases": []
+    },
+    "zhuyuanzhang": {
+      "canonicalName": "朱元璋",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章",
+        "第十九章",
+        "第二十五章",
+        "第三十一章",
+        "第三十四章",
+        "第三十六章",
+        "第三十七章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": [
+        "朱重八",
+        "大明皇帝"
+      ]
+    },
+    "yitian-census-054": {
+      "canonicalName": "简捷",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十二章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第三十一章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-055": {
+      "canonicalName": "掌棒龙头",
+      "status": "accepted",
+      "entityKind": "unnamed-individual",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十七章",
+        "第三十八章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-056": {
+      "canonicalName": "常金鹏",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章"
+      ],
+      "aliases": []
+    },
+    "xianyutong": {
+      "canonicalName": "鲜于通",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十二章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十二章",
+        "第二十一章",
+        "第二十二章"
+      ],
+      "aliases": [
+        "神机子"
+      ]
+    },
+    "yitian-census-058": {
+      "canonicalName": "高老者",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十一章",
+        "第二十二章",
+        "第三十七章",
+        "第三十八章"
+      ],
+      "aliases": []
+    },
+    "wangbaobao": {
+      "canonicalName": "王保保",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十六章",
+        "第二十七章",
+        "第三十四章",
+        "第三十五章"
+      ],
+      "aliases": [
+        "扩廓帖木儿",
+        "库库特穆尔"
+      ]
+    },
+    "yitian-census-060": {
+      "canonicalName": "徐达",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章",
+        "第二十五章",
+        "第三十四章",
+        "第三十六章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-061": {
+      "canonicalName": "詹春",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章"
+      ],
+      "aliases": []
+    },
+    "wuqingying": {
+      "canonicalName": "武青婴",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五章",
+        "第十六章",
+        "第二十八章",
+        "第三十一章"
+      ],
+      "aliases": [
+        "雪岭双姝"
+      ]
+    },
+    "zongweixia": {
+      "canonicalName": "宗维侠",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第八章",
+        "第十章",
+        "第二十章",
+        "第二十一章",
+        "第三十七章",
+        "第三十九章"
+      ],
+      "aliases": [
+        "崆峒二老"
+      ]
+    },
+    "yitian-census-064": {
+      "canonicalName": "执法长老",
+      "status": "accepted",
+      "entityKind": "unnamed-individual",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十一章",
+        "第三十三章",
+        "第三十七章",
+        "第三十八章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-065": {
+      "canonicalName": "传功长老",
+      "status": "accepted",
+      "entityKind": "unnamed-individual",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十一章",
+        "第三十三章",
+        "第三十七章"
+      ],
+      "aliases": []
+    },
+    "dunan": {
+      "canonicalName": "渡难",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十六章",
+        "第三十八章"
+      ],
+      "aliases": [
+        "三渡老僧"
+      ]
+    },
+    "yitian-census-067": {
+      "canonicalName": "掌钵龙头",
+      "status": "accepted",
+      "entityKind": "unnamed-individual",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十一章",
+        "第三十二章",
+        "第三十三章",
+        "第三十七章",
+        "第三十八章"
+      ],
+      "aliases": []
+    },
+    "asan": {
+      "canonicalName": "阿三",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十七章",
+        "第三十三章"
+      ],
+      "aliases": [
+        "西域金刚门高手"
+      ]
+    },
+    "yitian-census-069": {
+      "canonicalName": "圆音",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四章",
+        "第十章",
+        "第二十章",
+        "第二十一章",
+        "第二十二章"
+      ],
+      "aliases": []
+    },
+    "dujie": {
+      "canonicalName": "渡劫",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十六章",
+        "第三十八章"
+      ],
+      "aliases": [
+        "三渡老僧"
+      ]
+    },
+    "yitian-census-071": {
+      "canonicalName": "矮老者",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二十一章",
+        "第二十二章",
+        "第三十八章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-072": {
+      "canonicalName": "妙风使",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十九章",
+        "第三十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-073": {
+      "canonicalName": "薛公远",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十二章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第二十一章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-074": {
+      "canonicalName": "武烈",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五章",
+        "第十六章",
+        "第十八章",
+        "第二十八章",
+        "第三十一章"
+      ],
+      "aliases": []
+    },
+    "yangdingtian": {
+      "canonicalName": "阳顶天",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章",
+        "第十七章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十六章",
+        "第四十章"
+      ],
+      "aliases": [
+        "阳教主"
+      ]
+    },
+    "wangnangu": {
+      "canonicalName": "王难姑",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十三章",
+        "第十四章",
+        "第十六章",
+        "第十七章",
+        "第二十八章"
+      ],
+      "aliases": [
+        "毒仙"
+      ]
+    },
+    "yitian-census-077": {
+      "canonicalName": "冷谦",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十九章",
+        "第二十一章",
+        "第二十二章",
+        "第二十三章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-078": {
+      "canonicalName": "流云使",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十九章",
+        "第三十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-079": {
+      "canonicalName": "唐文亮",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章",
+        "第十章",
+        "第二十章",
+        "第二十一章",
+        "第二十六章",
+        "第三十七章",
+        "第三十九章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-080": {
+      "canonicalName": "吴劲草",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十八章",
+        "第二十三章",
+        "第二十五章",
+        "第三十七章",
+        "第三十九章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-081": {
+      "canonicalName": "五姑",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-082": {
+      "canonicalName": "易三娘",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五章",
+        "第三十六章",
+        "第三十七章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-083": {
+      "canonicalName": "司徒千钟",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十七章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-084": {
+      "canonicalName": "圆业",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四章",
+        "第十章",
+        "第二十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-085": {
+      "canonicalName": "辉月使",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十九章",
+        "第三十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-086": {
+      "canonicalName": "苏习之",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-087": {
+      "canonicalName": "姚清泉",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-088": {
+      "canonicalName": "卫天望",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-089": {
+      "canonicalName": "夏胄",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十七章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-090": {
+      "canonicalName": "潘天耕",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二章"
+      ],
+      "aliases": []
+    },
+    "aer": {
+      "canonicalName": "阿二",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十四章",
+        "第二十五章",
+        "第二十七章",
+        "第三十三章",
+        "第四十章"
+      ],
+      "aliases": [
+        "西域金刚门高手"
+      ]
+    },
+    "yitian-census-092": {
+      "canonicalName": "明月",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第十八章",
+        "第二十三章",
+        "第二十四章",
+        "第三十一章",
+        "第三十八章",
+        "第四十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-093": {
+      "canonicalName": "祁天彪",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章",
+        "第十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-094": {
+      "canonicalName": "杜百当",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-095": {
+      "canonicalName": "殷无福",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第十八章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-096": {
+      "canonicalName": "贝锦仪",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第十三章",
+        "第四十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-097": {
+      "canonicalName": "常敬之",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第二十一章",
+        "第三十七章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-098": {
+      "canonicalName": "高则成",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章",
+        "第六章",
+        "第八章",
+        "第九章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-099": {
+      "canonicalName": "乔福",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-100": {
+      "canonicalName": "史红石",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-101": {
+      "canonicalName": "汤和",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章",
+        "第二十五章",
+        "第三十四章",
+        "第三十六章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-102": {
+      "canonicalName": "殷无禄",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第十八章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-103": {
+      "canonicalName": "郑长老",
+      "status": "accepted",
+      "entityKind": "unnamed-individual",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十八章",
+        "第三十一章"
+      ],
+      "aliases": []
+    },
+    "hanqianye": {
+      "canonicalName": "韩千叶",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十三章",
+        "第十八章",
+        "第二十八章",
+        "第三十章"
+      ],
+      "aliases": [
+        "银叶先生"
+      ]
+    },
+    "yitian-census-105": {
+      "canonicalName": "静慧",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-106": {
+      "canonicalName": "卫四娘",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第八章",
+        "第九章",
+        "第十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-107": {
+      "canonicalName": "方天劳",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-108": {
+      "canonicalName": "蒋涛",
+      "status": "excluded",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "edition-mismatch",
+      "decisionReason": "公开索引候选未在指定版本正文中检出，排除于本版人口分母之外。",
+      "appearanceRefs": [],
+      "aliases": []
+    },
+    "yitian-census-109": {
+      "canonicalName": "云鹤",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-110": {
+      "canonicalName": "邓愈",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章",
+        "第二十五章",
+        "第三十四章",
+        "第三十六章",
+        "第四十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-111": {
+      "canonicalName": "马法通",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-112": {
+      "canonicalName": "麦鲸",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-113": {
+      "canonicalName": "泉建男",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-114": {
+      "canonicalName": "乌旺阿普",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十六章",
+        "第二十七章"
+      ],
+      "aliases": []
+    },
+    "fangdongbai": {
+      "canonicalName": "方东白",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十四章",
+        "第二十五章",
+        "第二十六章",
+        "第四十章"
+      ],
+      "aliases": [
+        "阿大",
+        "八臂神剑"
+      ]
+    },
+    "yitian-census-116": {
+      "canonicalName": "静玄师太",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第十五章",
+        "第十七章",
+        "第二十八章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-117": {
+      "canonicalName": "麦少帮主",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-118": {
+      "canonicalName": "小凤",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十五章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-119": {
+      "canonicalName": "殷无寿",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十章",
+        "第十八章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-120": {
+      "canonicalName": "程坛主",
+      "status": "accepted",
+      "entityKind": "unnamed-individual",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第八章",
+        "第九章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-121": {
+      "canonicalName": "封坛主",
+      "status": "accepted",
+      "entityKind": "unnamed-individual",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第八章",
+        "第九章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-122": {
+      "canonicalName": "寿南山",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-123": {
+      "canonicalName": "辛然",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十二章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十二章",
+        "第三十九章",
+        "第四十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-124": {
+      "canonicalName": "圆心",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第四章",
+        "第十章",
+        "第二十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-125": {
+      "canonicalName": "德成",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-126": {
+      "canonicalName": "宫九佳",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章",
+        "第十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-127": {
+      "canonicalName": "过三拳",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-128": {
+      "canonicalName": "贺老三",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-129": {
+      "canonicalName": "花云",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章",
+        "第二十五章",
+        "第四十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-130": {
+      "canonicalName": "孙三毁",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章",
+        "第二十六章",
+        "第二十七章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-131": {
+      "canonicalName": "哈总管",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十七章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-132": {
+      "canonicalName": "秦老五",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-133": {
+      "canonicalName": "吴良",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章",
+        "第二十五章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-134": {
+      "canonicalName": "静迦",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十七章",
+        "第三十九章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-135": {
+      "canonicalName": "静虚师太",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章",
+        "第十章",
+        "第十七章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-136": {
+      "canonicalName": "静照",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十九章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-137": {
+      "canonicalName": "李四摧",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章",
+        "第二十六章",
+        "第二十七章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-138": {
+      "canonicalName": "孟正鸿",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第九章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-139": {
+      "canonicalName": "邵鹤",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十五章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-140": {
+      "canonicalName": "元广波",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第五章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第五章"
+      ],
+      "aliases": []
+    },
+    "zhuangzheng": {
+      "canonicalName": "庄铮",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十八章",
+        "第二十三章"
+      ],
+      "aliases": [
+        "庄旗使"
+      ]
+    },
+    "yitian-census-142": {
+      "canonicalName": "季长老",
+      "status": "accepted",
+      "entityKind": "unnamed-individual",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十八章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十八章",
+        "第三十一章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-143": {
+      "canonicalName": "无相禅师",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第一章",
+        "第二章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-144": {
+      "canonicalName": "静空",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章",
+        "第三十四章",
+        "第三十九章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-145": {
+      "canonicalName": "灵虚",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十四章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-146": {
+      "canonicalName": "摩诃巴思",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十六章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-147": {
+      "canonicalName": "唐洋",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章",
+        "第三十七章",
+        "第三十九章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-148": {
+      "canonicalName": "吴祯",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十四章",
+        "第二十五章"
+      ],
+      "aliases": []
+    },
+    "ruyangwang": {
+      "canonicalName": "察罕特穆尔",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十六章",
+        "第二十七章",
+        "第二十八章",
+        "第三十章",
+        "第三十一章",
+        "第三十三章",
+        "第三十四章",
+        "第三十五章",
+        "第三十六章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章"
+      ],
+      "aliases": [
+        "汝阳王"
+      ]
+    },
+    "yitian-census-150": {
+      "canonicalName": "钱二败",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章",
+        "第二十五章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-151": {
+      "canonicalName": "苏梦清",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十七章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-152": {
+      "canonicalName": "天鸣方丈",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-153": {
+      "canonicalName": "闻苍松",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十二章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十二章",
+        "第二十三章",
+        "第二十五章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-154": {
+      "canonicalName": "叶长青",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十七章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-155": {
+      "canonicalName": "张中",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十九章",
+        "第二十二章",
+        "第四十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-156": {
+      "canonicalName": "赵一伤",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章",
+        "第二十七章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-157": {
+      "canonicalName": "卜泰",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十六章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-158": {
+      "canonicalName": "欧阳牧之",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十七章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十七章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-159": {
+      "canonicalName": "郝密",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十六章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十六章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-160": {
+      "canonicalName": "胡青羊",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十一章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十一章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-161": {
+      "canonicalName": "平等宝树王",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-162": {
+      "canonicalName": "邵燕",
+      "status": "excluded",
+      "entityKind": "named-person",
+      "presence": "mentioned-only",
+      "likelyCluster": "edition-mismatch",
+      "decisionReason": "公开索引候选未在指定版本正文中检出，排除于本版人口分母之外。",
+      "appearanceRefs": [],
+      "aliases": []
+    },
+    "yitian-census-163": {
+      "canonicalName": "太虚子",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十九章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-164": {
+      "canonicalName": "王八衰",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-165": {
+      "canonicalName": "吴六破",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-166": {
+      "canonicalName": "小虹",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-167": {
+      "canonicalName": "常胜宝树王",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十章",
+        "第四十章"
+      ],
+      "aliases": []
+    },
+    "gangxiang": {
+      "canonicalName": "刚相",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十四章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十四章"
+      ],
+      "aliases": [
+        "空相"
+      ]
+    },
+    "yitian-census-169": {
+      "canonicalName": "俱明宝树王",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-170": {
+      "canonicalName": "刘敖",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-171": {
+      "canonicalName": "齐心宝树王",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-172": {
+      "canonicalName": "小玲",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第三十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三章",
+        "第三十五章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-173": {
+      "canonicalName": "郑七灭",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章"
+      ],
+      "aliases": []
+    },
+    "yitian-census-174": {
+      "canonicalName": "周五输",
+      "status": "accepted",
+      "entityKind": "named-person",
+      "presence": "appeared",
+      "likelyCluster": "yitian-public-index-candidate",
+      "decisionReason": "指定版本正文在第二十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第二十三章"
+      ],
+      "aliases": []
+    },
+    "yulianzhou": {
+      "canonicalName": "俞莲舟",
+      "aliases": [
+        "二侠",
+        "武当掌门"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "yitian-census",
+      "decisionReason": "指定版本正文在第三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三章",
+        "第四章",
+        "第八章",
+        "第九章",
+        "第十章",
+        "第十四章",
+        "第十五章",
+        "第十八章",
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十四章",
+        "第二十五章",
+        "第二十七章",
+        "第三十一章",
+        "第三十二章",
+        "第三十四章",
+        "第三十七章",
+        "第三十八章",
+        "第三十九章",
+        "第四十章"
+      ]
+    },
+    "guhongzi": {
+      "canonicalName": "孤鸿子",
+      "aliases": [
+        "孤鸿子师兄"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "yitian-census",
+      "decisionReason": "指定版本正文在第十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十三章",
+        "第十七章",
+        "第三十八章"
+      ]
+    },
+    "yangfuren": {
+      "canonicalName": "阳夫人",
+      "aliases": [
+        "阳教主夫人"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "yitian-census",
+      "decisionReason": "指定版本正文在第十九章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十九章",
+        "第二十章",
+        "第二十二章",
+        "第二十六章",
+        "第三十章"
+      ]
+    },
+    "daiqisi": {
+      "canonicalName": "黛绮丝",
+      "aliases": [
+        "紫衫龙王",
+        "金花婆婆"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "yitian-census",
+      "decisionReason": "指定版本正文在第十二章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第十二章",
+        "第十三章",
+        "第十四章",
+        "第十七章",
+        "第十八章",
+        "第十九章",
+        "第二十二章",
+        "第二十八章",
+        "第二十九章",
+        "第三十章",
+        "第三十一章",
+        "第三十七章",
+        "第四十章"
+      ]
+    },
+    "huangshannv": {
+      "canonicalName": "黄衫女子",
+      "aliases": [
+        "黄衫女"
+      ],
+      "status": "accepted",
+      "presence": "appeared",
+      "entityKind": "named-person",
+      "likelyCluster": "yitian-census",
+      "decisionReason": "指定版本正文在第三十三章起给出行动、对白或可区分场景。",
+      "appearanceRefs": [
+        "第三十三章",
+        "第三十八章",
+        "第三十九章"
+      ]
+    }
+  },
+  "chapters": {
+    "1": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangsanfeng",
+        "songyuanqiao",
+        "hetandao",
+        "yitian-census-041",
+        "yitian-census-043",
+        "yitian-census-071",
+        "yitian-census-088",
+        "yitian-census-090",
+        "yitian-census-107",
+        "yitian-census-143"
+      ],
+      "mentionedOnlyIds": [],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第一章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第一章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "2": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangsanfeng",
+        "hetandao",
+        "yitian-census-041",
+        "yitian-census-043",
+        "yitian-census-088",
+        "yitian-census-090",
+        "yitian-census-107",
+        "yitian-census-143",
+        "yitian-census-152"
+      ],
+      "mentionedOnlyIds": [
+        "songyuanqiao"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-2",
+          "source": "hetandao",
+          "target": "zhangsanfeng",
+          "category": "conflict",
+          "label": "少林较技·败后践诺",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二章",
+            "note": "第二章直接呈现“少林较技·败后践诺”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第二章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第二章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "3": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "yudaiyan",
+        "zhangsongxi",
+        "zhangcuishan",
+        "yinliting",
+        "moshenggu",
+        "kongwen",
+        "hetandao",
+        "yitian-census-037",
+        "yitian-census-125"
+      ],
+      "mentionedOnlyIds": [
+        "yitian-census-043"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-1",
+          "source": "zhangsanfeng",
+          "target": "songyuanqiao",
+          "category": "master",
+          "label": "师徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三章",
+            "note": "第三章直接呈现“师徒”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-3",
+          "source": "zhangsanfeng",
+          "target": "zhangcuishan",
+          "category": "master",
+          "label": "最疼爱弟子",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三章",
+            "note": "第三章直接呈现“最疼爱弟子”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-4",
+          "source": "zhangsanfeng",
+          "target": "yulianzhou",
+          "category": "master",
+          "label": "师徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三章",
+            "note": "第三章直接呈现“师徒”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-5",
+          "source": "zhangsanfeng",
+          "target": "yudaiyan",
+          "category": "master",
+          "label": "师徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三章",
+            "note": "第三章直接呈现“师徒”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-6",
+          "source": "zhangsanfeng",
+          "target": "zhangsongxi",
+          "category": "master",
+          "label": "师徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三章",
+            "note": "第三章直接呈现“师徒”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-7",
+          "source": "zhangsanfeng",
+          "target": "yinliting",
+          "category": "master",
+          "label": "师徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三章",
+            "note": "第三章直接呈现“师徒”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-8",
+          "source": "zhangsanfeng",
+          "target": "moshenggu",
+          "category": "master",
+          "label": "师徒",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三章",
+            "note": "第三章直接呈现“师徒”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第三章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "4": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "yudaiyan",
+        "zhangsongxi",
+        "zhangcuishan",
+        "yinliting",
+        "moshenggu",
+        "kongjian",
+        "yitian-census-034",
+        "yitian-census-037",
+        "yitian-census-069",
+        "yitian-census-084",
+        "yitian-census-124"
+      ],
+      "mentionedOnlyIds": [],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第四章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第四章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "5": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yudaiyan",
+        "zhangcuishan",
+        "yinliting",
+        "moshenggu",
+        "xiexun",
+        "yinsusu",
+        "kongjian",
+        "yitian-census-037",
+        "yitian-census-041",
+        "yitian-census-052",
+        "yitian-census-056",
+        "yitian-census-098",
+        "yitian-census-112",
+        "yitian-census-117",
+        "yitian-census-127",
+        "yitian-census-140"
+      ],
+      "mentionedOnlyIds": [],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第五章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第五章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "6": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangsanfeng",
+        "zhangcuishan",
+        "xiexun",
+        "yintianzheng",
+        "yinsusu",
+        "kongwen",
+        "yitian-census-022",
+        "yitian-census-034",
+        "yitian-census-044",
+        "yitian-census-052",
+        "yitian-census-098"
+      ],
+      "mentionedOnlyIds": [
+        "yudaiyan",
+        "moshenggu",
+        "yitian-census-056",
+        "yitian-census-112",
+        "yitian-census-127",
+        "yitian-census-140"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第六章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第六章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "7": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangsanfeng",
+        "songyuanqiao",
+        "zhangcuishan",
+        "moshenggu",
+        "xiexun",
+        "yintianzheng",
+        "yinsusu",
+        "kongjian",
+        "kongwen",
+        "chengkun",
+        "yitian-census-022",
+        "yitian-census-044"
+      ],
+      "mentionedOnlyIds": [],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-14",
+          "source": "chengkun",
+          "target": "xiexun",
+          "category": "master",
+          "label": "授业恩师·血海深仇",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第七章",
+            "note": "第七章直接呈现“授业恩师·血海深仇”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第七章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第七章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "8": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "yudaiyan",
+        "zhangcuishan",
+        "xiexun",
+        "yintianzheng",
+        "yinyinye",
+        "yinsusu",
+        "kongjian",
+        "chengkun",
+        "zongweixia",
+        "hetandao",
+        "yitian-census-046",
+        "yitian-census-098",
+        "yitian-census-106",
+        "yitian-census-120",
+        "yitian-census-121"
+      ],
+      "mentionedOnlyIds": [],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-9",
+          "source": "zhangcuishan",
+          "target": "yinsusu",
+          "category": "romance",
+          "label": "夫妻·同生共死",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第八章",
+            "note": "第八章直接呈现“夫妻·同生共死”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-10",
+          "source": "xiexun",
+          "target": "zhangcuishan",
+          "category": "sworn",
+          "label": "结义兄弟",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第八章",
+            "note": "第八章直接呈现“结义兄弟”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-11",
+          "source": "xiexun",
+          "target": "yinsusu",
+          "category": "sworn",
+          "label": "结义兄妹",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第八章",
+            "note": "第八章直接呈现“结义兄妹”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-12",
+          "source": "kongjian",
+          "target": "xiexun",
+          "category": "encounter",
+          "label": "舍身感化",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第八章",
+            "note": "第八章直接呈现“舍身感化”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-13",
+          "source": "yinsusu",
+          "target": "yintianzheng",
+          "category": "family",
+          "label": "父女",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第八章",
+            "note": "第八章直接呈现“父女”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-15",
+          "source": "chengkun",
+          "target": "kongjian",
+          "category": "betrayal",
+          "label": "借刀蒙骗",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第八章",
+            "note": "第八章直接呈现“借刀蒙骗”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-17",
+          "source": "zhangwuji",
+          "target": "zhangcuishan",
+          "category": "family",
+          "label": "父子",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第八章",
+            "note": "第八章直接呈现“父子”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-18",
+          "source": "zhangwuji",
+          "target": "yinsusu",
+          "category": "family",
+          "label": "母子",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第八章",
+            "note": "第八章直接呈现“母子”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-20",
+          "source": "yinyinye",
+          "target": "yintianzheng",
+          "category": "family",
+          "label": "父子",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第八章",
+            "note": "第八章直接呈现“父子”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-21",
+          "source": "zhangwuji",
+          "target": "xiexun",
+          "category": "family",
+          "label": "义父子",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第八章",
+            "note": "第八章直接呈现“义父子”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第八章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第八章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "9": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "yudaiyan",
+        "zhangsongxi",
+        "zhangcuishan",
+        "yinliting",
+        "moshenggu",
+        "miejueshishai",
+        "yangdingtian",
+        "xiexun",
+        "yintianzheng",
+        "yinsusu",
+        "kongjian",
+        "chengkun",
+        "shihuilong",
+        "hetaichong",
+        "yitian-census-037",
+        "yitian-census-041",
+        "yitian-census-043",
+        "yitian-census-046",
+        "yitian-census-052",
+        "yitian-census-079",
+        "yitian-census-093",
+        "yitian-census-098",
+        "yitian-census-106",
+        "yitian-census-109",
+        "yitian-census-113",
+        "yitian-census-120",
+        "yitian-census-121",
+        "yitian-census-126",
+        "yitian-census-128",
+        "yitian-census-135",
+        "yitian-census-138"
+      ],
+      "mentionedOnlyIds": [
+        "kongwen",
+        "hetandao"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第九章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第九章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "10": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "yudaiyan",
+        "zhangsongxi",
+        "zhangcuishan",
+        "yinliting",
+        "moshenggu",
+        "miejueshishai",
+        "jixiaofu",
+        "xiexun",
+        "yintianzheng",
+        "yinyinye",
+        "yinsusu",
+        "kongjian",
+        "kongwen",
+        "hetaichong",
+        "banshanxian",
+        "zongweixia",
+        "yitian-census-022",
+        "yitian-census-034",
+        "yitian-census-037",
+        "yitian-census-041",
+        "yitian-census-043",
+        "yitian-census-044",
+        "yitian-census-046",
+        "yitian-census-069",
+        "yitian-census-079",
+        "yitian-census-084",
+        "yitian-census-092",
+        "yitian-census-093",
+        "yitian-census-095",
+        "yitian-census-096",
+        "yitian-census-097",
+        "yitian-census-102",
+        "yitian-census-106",
+        "yitian-census-116",
+        "yitian-census-119",
+        "yitian-census-124",
+        "yitian-census-126",
+        "yitian-census-135"
+      ],
+      "mentionedOnlyIds": [
+        "yitian-census-109"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-26",
+          "source": "yinliting",
+          "target": "jixiaofu",
+          "category": "romance",
+          "label": "婚约未成",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十章",
+            "note": "第十章直接呈现“婚约未成”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-27",
+          "source": "hetaichong",
+          "target": "banshanxian",
+          "category": "family",
+          "label": "同门夫妻 · 惧内极甚",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十章",
+            "note": "第十章直接呈现“同门夫妻 · 惧内极甚”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第十章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第十章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "11": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhouzhiruo",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yudaiyan",
+        "zhangcuishan",
+        "yinliting",
+        "moshenggu",
+        "miejueshishai",
+        "jixiaofu",
+        "dingminjun",
+        "xiexun",
+        "yintianzheng",
+        "huqingniu",
+        "changyuchun",
+        "pengyingyu",
+        "yitian-census-052"
+      ],
+      "mentionedOnlyIds": [
+        "yulianzhou",
+        "yinsusu"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-19",
+          "source": "zhangwuji",
+          "target": "yintianzheng",
+          "category": "family",
+          "label": "外祖孙",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十一章",
+            "note": "第十一章直接呈现“外祖孙”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-30",
+          "source": "dingminjun",
+          "target": "jixiaofu",
+          "category": "conflict",
+          "label": "同门妒忌",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十一章",
+            "note": "第十一章直接呈现“同门妒忌”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-34",
+          "source": "changyuchun",
+          "target": "zhangwuji",
+          "category": "friendship",
+          "label": "救命相交",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十一章",
+            "note": "第十一章直接呈现“救命相交”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第十一章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第十一章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "12": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhouzhiruo",
+        "zhangsanfeng",
+        "yudaiyan",
+        "zhangcuishan",
+        "yinliting",
+        "jixiaofu",
+        "yangbuhui",
+        "dingminjun",
+        "xiexun",
+        "daiqisi",
+        "yinsusu",
+        "xianyutong",
+        "huqingniu",
+        "changyuchun",
+        "pengyingyu",
+        "yitian-census-054",
+        "yitian-census-073"
+      ],
+      "mentionedOnlyIds": [],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第十二章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第十二章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "13": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhangsanfeng",
+        "zhangcuishan",
+        "miejueshishai",
+        "jixiaofu",
+        "yangbuhui",
+        "dingminjun",
+        "guhongzi",
+        "yangxiao",
+        "xiexun",
+        "daiqisi",
+        "hanqianye",
+        "huqingniu",
+        "wangnangu",
+        "pengyingyu",
+        "yitian-census-054",
+        "yitian-census-073",
+        "yitian-census-096"
+      ],
+      "mentionedOnlyIds": [],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-25",
+          "source": "miejueshishai",
+          "target": "jixiaofu",
+          "category": "master",
+          "label": "师徒·杀徒清门",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十三章",
+            "note": "第十三章直接呈现“师徒·杀徒清门”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-33",
+          "source": "huqingniu",
+          "target": "zhangwuji",
+          "category": "master",
+          "label": "蝶谷授医",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十三章",
+            "note": "第十三章直接呈现“蝶谷授医”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-35",
+          "source": "yangbuhui",
+          "target": "jixiaofu",
+          "category": "family",
+          "label": "母女",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十三章",
+            "note": "第十三章直接呈现“母女”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-39",
+          "source": "jixiaofu",
+          "target": "yangxiao",
+          "category": "romance",
+          "label": "相恋·生女",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十三章",
+            "note": "第十三章直接呈现“相恋·生女”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-40",
+          "source": "yangbuhui",
+          "target": "yangxiao",
+          "category": "family",
+          "label": "父女",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十三章",
+            "note": "第十三章直接呈现“父女”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第十三章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第十三章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "14": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "zhangcuishan",
+        "yinliting",
+        "miejueshishai",
+        "jixiaofu",
+        "yangbuhui",
+        "yangxiao",
+        "xiexun",
+        "daiqisi",
+        "hetaichong",
+        "banshanxian",
+        "hetandao",
+        "huqingniu",
+        "wangnangu",
+        "zhuyuanzhang",
+        "yitian-census-054",
+        "yitian-census-060",
+        "yitian-census-061",
+        "yitian-census-073",
+        "yitian-census-081",
+        "yitian-census-086",
+        "yitian-census-101",
+        "yitian-census-110",
+        "yitian-census-129",
+        "yitian-census-133",
+        "yitian-census-148"
+      ],
+      "mentionedOnlyIds": [
+        "changyuchun"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第十四章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第十四章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "15": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "zhangcuishan",
+        "yangbuhui",
+        "xiexun",
+        "kongwen",
+        "hetaichong",
+        "banshanxian",
+        "hetandao",
+        "zhuchangling",
+        "zhujiuzhen",
+        "weibi",
+        "wuqingying",
+        "yitian-census-022",
+        "yitian-census-043",
+        "yitian-census-074",
+        "yitian-census-087",
+        "yitian-census-099",
+        "yitian-census-116",
+        "yitian-census-118"
+      ],
+      "mentionedOnlyIds": [
+        "jixiaofu",
+        "yangxiao"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-37",
+          "source": "daiqisi",
+          "target": "huqingniu",
+          "category": "conflict",
+          "label": "拒医杀夫仇",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十五章",
+            "note": "第十五章直接呈现“拒医杀夫仇”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-38",
+          "source": "xianyutong",
+          "target": "zhangwuji",
+          "category": "conflict",
+          "label": "毒计败露",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十五章",
+            "note": "第十五章直接呈现“毒计败露”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-44",
+          "source": "huqingniu",
+          "target": "wangnangu",
+          "category": "family",
+          "label": "夫妻",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十五章",
+            "note": "第十五章直接呈现“夫妻”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第十五章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第十五章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "16": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhangsanfeng",
+        "miejueshishai",
+        "dingminjun",
+        "xiexun",
+        "hetaichong",
+        "banshanxian",
+        "hetandao",
+        "zhuchangling",
+        "zhujiuzhen",
+        "weibi",
+        "wuqingying",
+        "huqingniu",
+        "wangnangu",
+        "yitian-census-034",
+        "yitian-census-041",
+        "yitian-census-043",
+        "yitian-census-074"
+      ],
+      "mentionedOnlyIds": [],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-45",
+          "source": "hetaichong",
+          "target": "zhangwuji",
+          "category": "conflict",
+          "label": "恩将仇报",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十六章",
+            "note": "第十六章直接呈现“恩将仇报”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-47",
+          "source": "zhuchangling",
+          "target": "zhujiuzhen",
+          "category": "family",
+          "label": "父女",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十六章",
+            "note": "第十六章直接呈现“父女”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-49",
+          "source": "zhujiuzhen",
+          "target": "weibi",
+          "category": "romance",
+          "label": "偷情私通",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十六章",
+            "note": "第十六章直接呈现“偷情私通”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-50",
+          "source": "wuqingying",
+          "target": "weibi",
+          "category": "romance",
+          "label": "争风吃醋",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十六章",
+            "note": "第十六章直接呈现“争风吃醋”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-51",
+          "source": "wuqingying",
+          "target": "zhujiuzhen",
+          "category": "conflict",
+          "label": "雪岭双姝暗斗",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十六章",
+            "note": "第十六章直接呈现“雪岭双姝暗斗”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-52",
+          "source": "yinli",
+          "target": "zhangwuji",
+          "category": "romance",
+          "label": "幼年婚约·单恋",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十六章",
+            "note": "第十六章直接呈现“幼年婚约·单恋”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-54",
+          "source": "zhangwuji",
+          "target": "yinli",
+          "category": "family",
+          "label": "表兄妹",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十六章",
+            "note": "第十六章直接呈现“表兄妹”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第十六章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第十六章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "17": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhouzhiruo",
+        "yinli",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "miejueshishai",
+        "jixiaofu",
+        "yangbuhui",
+        "dingminjun",
+        "guhongzi",
+        "yangdingtian",
+        "yangxiao",
+        "xiexun",
+        "yintianzheng",
+        "weiyixiao",
+        "daiqisi",
+        "huqingniu",
+        "wangnangu",
+        "yitian-census-022",
+        "yitian-census-116",
+        "yitian-census-135",
+        "yitian-census-151"
+      ],
+      "mentionedOnlyIds": [
+        "zhuyuanzhang",
+        "changyuchun",
+        "pengyingyu",
+        "yitian-census-060",
+        "yitian-census-101",
+        "yitian-census-110"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-48",
+          "source": "zhuchangling",
+          "target": "zhangwuji",
+          "category": "conflict",
+          "label": "伪善图财 · 逼落深渊",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十七章",
+            "note": "第十七章直接呈现“伪善图财 · 逼落深渊”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第十七章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第十七章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "18": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhouzhiruo",
+        "yinli",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "zhangcuishan",
+        "yinliting",
+        "moshenggu",
+        "songqingshu",
+        "miejueshishai",
+        "jixiaofu",
+        "dingminjun",
+        "yintianzheng",
+        "weiyixiao",
+        "daiqisi",
+        "hanqianye",
+        "yinyinye",
+        "yinsusu",
+        "hetaichong",
+        "banshanxian",
+        "zhuchangling",
+        "huqingniu",
+        "zhuangzheng",
+        "yitian-census-034",
+        "yitian-census-074",
+        "yitian-census-080",
+        "yitian-census-092",
+        "yitian-census-095",
+        "yitian-census-102",
+        "yitian-census-119"
+      ],
+      "mentionedOnlyIds": [
+        "yangxiao",
+        "yitian-census-043",
+        "yitian-census-096"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第十八章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第十八章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "19": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhouzhiruo",
+        "yinli",
+        "songyuanqiao",
+        "yulianzhou",
+        "zhangsongxi",
+        "zhangcuishan",
+        "yinliting",
+        "moshenggu",
+        "miejueshishai",
+        "jixiaofu",
+        "yangbuhui",
+        "yangdingtian",
+        "yangfuren",
+        "yangxiao",
+        "xiexun",
+        "yintianzheng",
+        "weiyixiao",
+        "daiqisi",
+        "kongjian",
+        "kongwen",
+        "chengkun",
+        "huqingniu",
+        "zhuyuanzhang",
+        "zhou_dian",
+        "pengyingyu",
+        "yitian-census-022",
+        "yitian-census-034",
+        "yitian-census-044",
+        "yitian-census-077",
+        "yitian-census-155"
+      ],
+      "mentionedOnlyIds": [
+        "zhangsanfeng",
+        "hetandao",
+        "zhujiuzhen"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-23",
+          "source": "yangdingtian",
+          "target": "chengkun",
+          "category": "conflict",
+          "label": "旧爱成婚·蓄意复仇",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十九章",
+            "note": "第十九章直接呈现“旧爱成婚·蓄意复仇”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-41",
+          "source": "guhongzi",
+          "target": "yangxiao",
+          "category": "conflict",
+          "label": "夺剑羞愤死",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第十九章",
+            "note": "第十九章直接呈现“夺剑羞愤死”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-65",
+          "source": "yangdingtian",
+          "target": "yangfuren",
+          "category": "family",
+          "label": "夫妻",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十九章",
+            "note": "第十九章直接呈现“夫妻”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-66",
+          "source": "chengkun",
+          "target": "yangfuren",
+          "category": "romance",
+          "label": "旧情私通",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第十九章",
+            "note": "第十九章直接呈现“旧情私通”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第十九章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第十九章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "20": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhouzhiruo",
+        "xiaozhao",
+        "yinli",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "zhangsongxi",
+        "zhangcuishan",
+        "yinliting",
+        "moshenggu",
+        "songqingshu",
+        "yangbuhui",
+        "yangdingtian",
+        "yangfuren",
+        "yangxiao",
+        "xiexun",
+        "yintianzheng",
+        "weiyixiao",
+        "yinsusu",
+        "kongjian",
+        "kongwen",
+        "chengkun",
+        "zongweixia",
+        "zhou_dian",
+        "pengyingyu",
+        "yitian-census-022",
+        "yitian-census-034",
+        "yitian-census-044",
+        "yitian-census-069",
+        "yitian-census-079",
+        "yitian-census-084",
+        "yitian-census-124"
+      ],
+      "mentionedOnlyIds": [
+        "yinyinye"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-24",
+          "source": "yangdingtian",
+          "target": "xiexun",
+          "category": "succession",
+          "label": "遗命暂摄教主",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十章",
+            "note": "第二十章直接呈现“遗命暂摄教主”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-42",
+          "source": "zhangwuji",
+          "target": "yangxiao",
+          "category": "allegiance",
+          "label": "教主与光明左使",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十章",
+            "note": "第二十章直接呈现“教主与光明左使”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-53",
+          "source": "yinli",
+          "target": "yintianzheng",
+          "category": "family",
+          "label": "祖孙",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十章",
+            "note": "第二十章直接呈现“祖孙”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-55",
+          "source": "zhangwuji",
+          "target": "weiyixiao",
+          "category": "alliance",
+          "label": "救命·护教",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十章",
+            "note": "第二十章直接呈现“救命·护教”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-56",
+          "source": "yangxiao",
+          "target": "weiyixiao",
+          "category": "alliance",
+          "label": "左右同袍",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十章",
+            "note": "第二十章直接呈现“左右同袍”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-57",
+          "source": "yintianzheng",
+          "target": "yangxiao",
+          "category": "alliance",
+          "label": "护教同力",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十章",
+            "note": "第二十章直接呈现“护教同力”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-58",
+          "source": "yinli",
+          "target": "yinyinye",
+          "category": "family",
+          "label": "父女 · 弑庶母仇",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十章",
+            "note": "第二十章直接呈现“父女 · 弑庶母仇”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-67",
+          "source": "zhangwuji",
+          "target": "zhou_dian",
+          "category": "allegiance",
+          "label": "教主与五散人",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十章",
+            "note": "第二十章直接呈现“教主与五散人”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第二十章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第二十章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "21": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhouzhiruo",
+        "xiaozhao",
+        "yangbuhui",
+        "yangxiao",
+        "xiexun",
+        "yintianzheng",
+        "weiyixiao",
+        "yinyinye",
+        "yinsusu",
+        "kongjian",
+        "kongwen",
+        "chengkun",
+        "hetaichong",
+        "banshanxian",
+        "xianyutong",
+        "zongweixia",
+        "hetandao",
+        "huqingniu",
+        "zhou_dian",
+        "yitian-census-022",
+        "yitian-census-041",
+        "yitian-census-044",
+        "yitian-census-046",
+        "yitian-census-058",
+        "yitian-census-069",
+        "yitian-census-071",
+        "yitian-census-073",
+        "yitian-census-077",
+        "yitian-census-079",
+        "yitian-census-097",
+        "yitian-census-160"
+      ],
+      "mentionedOnlyIds": [
+        "daiqisi",
+        "dujie",
+        "wangnangu",
+        "yitian-census-034"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-32",
+          "source": "miejueshishai",
+          "target": "zhangwuji",
+          "category": "conflict",
+          "label": "宿仇大敌",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十一章",
+            "note": "第二十一章直接呈现“宿仇大敌”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-64",
+          "source": "zhuangzheng",
+          "target": "miejueshishai",
+          "category": "conflict",
+          "label": "刀剑拼杀 · 丧生于倚天",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十一章",
+            "note": "第二十一章直接呈现“刀剑拼杀 · 丧生于倚天”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第二十一章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第二十一章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "22": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhouzhiruo",
+        "xiaozhao",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "zhangsongxi",
+        "zhangcuishan",
+        "yinliting",
+        "moshenggu",
+        "songqingshu",
+        "miejueshishai",
+        "jixiaofu",
+        "yangbuhui",
+        "dingminjun",
+        "yangdingtian",
+        "yangfuren",
+        "yangxiao",
+        "xiexun",
+        "yintianzheng",
+        "weiyixiao",
+        "daiqisi",
+        "yinyinye",
+        "chengkun",
+        "hetaichong",
+        "banshanxian",
+        "xianyutong",
+        "hetandao",
+        "huqingniu",
+        "zhou_dian",
+        "pengyingyu",
+        "yitian-census-034",
+        "yitian-census-041",
+        "yitian-census-044",
+        "yitian-census-052",
+        "yitian-census-058",
+        "yitian-census-069",
+        "yitian-census-071",
+        "yitian-census-077",
+        "yitian-census-123",
+        "yitian-census-153",
+        "yitian-census-155"
+      ],
+      "mentionedOnlyIds": [
+        "zhuchangling",
+        "yitian-census-081"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第二十二章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第二十二章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "23": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhouzhiruo",
+        "xiaozhao",
+        "yudaiyan",
+        "yinliting",
+        "miejueshishai",
+        "jixiaofu",
+        "yangbuhui",
+        "yangxiao",
+        "yintianzheng",
+        "weiyixiao",
+        "yinyinye",
+        "kongjian",
+        "kongwen",
+        "zhujiuzhen",
+        "zhou_dian",
+        "pengyingyu",
+        "zhuangzheng",
+        "yitian-census-022",
+        "yitian-census-034",
+        "yitian-census-044",
+        "yitian-census-077",
+        "yitian-census-080",
+        "yitian-census-092",
+        "yitian-census-130",
+        "yitian-census-137",
+        "yitian-census-144",
+        "yitian-census-147",
+        "yitian-census-150",
+        "yitian-census-153",
+        "yitian-census-156",
+        "yitian-census-164",
+        "yitian-census-165",
+        "yitian-census-173",
+        "yitian-census-174"
+      ],
+      "mentionedOnlyIds": [
+        "zhangsanfeng",
+        "zhangcuishan",
+        "moshenggu",
+        "yangdingtian",
+        "chengkun",
+        "wangnangu",
+        "yitian-census-041"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第二十三章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第二十三章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "24": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "xiaozhao",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "yudaiyan",
+        "zhangsongxi",
+        "zhangcuishan",
+        "yinliting",
+        "moshenggu",
+        "yangdingtian",
+        "yangxiao",
+        "yintianzheng",
+        "weiyixiao",
+        "yinyinye",
+        "yinsusu",
+        "fangdongbai",
+        "aer",
+        "asan",
+        "gangxiang",
+        "kongwen",
+        "hetandao",
+        "huqingniu",
+        "zhou_dian",
+        "yitian-census-022",
+        "yitian-census-034",
+        "yitian-census-043",
+        "yitian-census-044",
+        "yitian-census-092",
+        "yitian-census-145"
+      ],
+      "mentionedOnlyIds": [
+        "zhouzhiruo",
+        "yangbuhui",
+        "changyuchun",
+        "pengyingyu",
+        "yitian-census-155"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-22",
+          "source": "zhangsanfeng",
+          "target": "zhangwuji",
+          "category": "master",
+          "label": "太师父·传授太极",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十四章",
+            "note": "第二十四章直接呈现“太师父·传授太极”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-71",
+          "source": "zhaomin",
+          "target": "fangdongbai",
+          "category": "allegiance",
+          "label": "郡主与王府高手",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十四章",
+            "note": "第二十四章直接呈现“郡主与王府高手”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-72",
+          "source": "zhaomin",
+          "target": "aer",
+          "category": "allegiance",
+          "label": "郡主与王府高手",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十四章",
+            "note": "第二十四章直接呈现“郡主与王府高手”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-73",
+          "source": "zhaomin",
+          "target": "asan",
+          "category": "allegiance",
+          "label": "郡主与王府高手",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十四章",
+            "note": "第二十四章直接呈现“郡主与王府高手”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-74",
+          "source": "asan",
+          "target": "yudaiyan",
+          "category": "conflict",
+          "label": "大力金刚指致残",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十四章",
+            "note": "第二十四章直接呈现“大力金刚指致残”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-76",
+          "source": "gangxiang",
+          "target": "zhangsanfeng",
+          "category": "conflict",
+          "label": "卑劣偷袭",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十四章",
+            "note": "第二十四章直接呈现“卑劣偷袭”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第二十四章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第二十四章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "25": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhouzhiruo",
+        "xiaozhao",
+        "yinli",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "yudaiyan",
+        "zhangsongxi",
+        "zhangcuishan",
+        "yinliting",
+        "moshenggu",
+        "miejueshishai",
+        "jixiaofu",
+        "yangbuhui",
+        "yangdingtian",
+        "yangxiao",
+        "yintianzheng",
+        "weiyixiao",
+        "yinyinye",
+        "fangdongbai",
+        "aer",
+        "asan",
+        "hetaichong",
+        "huqingniu",
+        "zhuyuanzhang",
+        "changyuchun",
+        "zhou_dian",
+        "pengyingyu",
+        "yitian-census-034",
+        "yitian-census-043",
+        "yitian-census-060",
+        "yitian-census-080",
+        "yitian-census-101",
+        "yitian-census-110",
+        "yitian-census-129",
+        "yitian-census-133",
+        "yitian-census-148",
+        "yitian-census-150",
+        "yitian-census-153"
+      ],
+      "mentionedOnlyIds": [
+        "daiqisi",
+        "wangnangu",
+        "yitian-census-077"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-75",
+          "source": "asan",
+          "target": "yinliting",
+          "category": "conflict",
+          "label": "摧残仇敌",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十五章",
+            "note": "第二十五章直接呈现“摧残仇敌”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第二十五章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第二十五章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "26": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhouzhiruo",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yudaiyan",
+        "yinliting",
+        "miejueshishai",
+        "yangdingtian",
+        "yangfuren",
+        "yangxiao",
+        "fanya",
+        "weiyixiao",
+        "yinyinye",
+        "ruyangwang",
+        "wangbaobao",
+        "luzhangke",
+        "hebiweng",
+        "fangdongbai",
+        "asan",
+        "kongjian",
+        "chengkun",
+        "hetaichong",
+        "yitian-census-034",
+        "yitian-census-041",
+        "yitian-census-044",
+        "yitian-census-079",
+        "yitian-census-114",
+        "yitian-census-130",
+        "yitian-census-137",
+        "yitian-census-146"
+      ],
+      "mentionedOnlyIds": [
+        "yulianzhou",
+        "zhangsongxi",
+        "kongwen",
+        "yitian-census-022"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-77",
+          "source": "zhangwuji",
+          "target": "fanya",
+          "category": "allegiance",
+          "label": "教主与光明右使",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十六章",
+            "note": "第二十六章直接呈现“教主与光明右使”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-78",
+          "source": "yangxiao",
+          "target": "fanya",
+          "category": "friendship",
+          "label": "逍遥二仙",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十六章",
+            "note": "第二十六章直接呈现“逍遥二仙”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-79",
+          "source": "zhaomin",
+          "target": "ruyangwang",
+          "category": "family",
+          "label": "父女 · 决裂痛惜",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十六章",
+            "note": "第二十六章直接呈现“父女 · 决裂痛惜”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-80",
+          "source": "wangbaobao",
+          "target": "ruyangwang",
+          "category": "family",
+          "label": "父子",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十六章",
+            "note": "第二十六章直接呈现“父子”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-81",
+          "source": "zhaomin",
+          "target": "wangbaobao",
+          "category": "family",
+          "label": "兄妹",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十六章",
+            "note": "第二十六章直接呈现“兄妹”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-82",
+          "source": "zhaomin",
+          "target": "luzhangke",
+          "category": "allegiance",
+          "label": "郡主与王府高手",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十六章",
+            "note": "第二十六章直接呈现“郡主与王府高手”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-83",
+          "source": "zhaomin",
+          "target": "hebiweng",
+          "category": "allegiance",
+          "label": "郡主与王府高手",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十六章",
+            "note": "第二十六章直接呈现“郡主与王府高手”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-84",
+          "source": "luzhangke",
+          "target": "hebiweng",
+          "category": "family",
+          "label": "师兄弟",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十六章",
+            "note": "第二十六章直接呈现“师兄弟”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-85",
+          "source": "zhangwuji",
+          "target": "luzhangke",
+          "category": "conflict",
+          "label": "解救群豪 · 废功之惩",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十六章",
+            "note": "第二十六章直接呈现“解救群豪 · 废功之惩”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第二十六章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第二十六章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "27": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhouzhiruo",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "yudaiyan",
+        "zhangsongxi",
+        "yinliting",
+        "moshenggu",
+        "songqingshu",
+        "miejueshishai",
+        "yangxiao",
+        "fanya",
+        "xiexun",
+        "weiyixiao",
+        "ruyangwang",
+        "wangbaobao",
+        "luzhangke",
+        "hebiweng",
+        "aer",
+        "asan",
+        "kongwen",
+        "chengkun",
+        "hetaichong",
+        "banshanxian",
+        "yitian-census-022",
+        "yitian-census-114",
+        "yitian-census-130",
+        "yitian-census-131",
+        "yitian-census-137",
+        "yitian-census-156"
+      ],
+      "mentionedOnlyIds": [
+        "yitian-census-044"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-29",
+          "source": "miejueshishai",
+          "target": "zhouzhiruo",
+          "category": "master",
+          "label": "师徒·逼誓传位",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第二十七章",
+            "note": "第二十七章直接呈现“师徒·逼誓传位”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第二十七章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第二十七章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "28": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhouzhiruo",
+        "xiaozhao",
+        "yinli",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "zhangcuishan",
+        "yinliting",
+        "miejueshishai",
+        "dingminjun",
+        "yangdingtian",
+        "yangxiao",
+        "fanya",
+        "xiexun",
+        "yintianzheng",
+        "weiyixiao",
+        "daiqisi",
+        "hanqianye",
+        "yinyinye",
+        "ruyangwang",
+        "luzhangke",
+        "hebiweng",
+        "kongjian",
+        "chenyouliang",
+        "hetaichong",
+        "wuqingying",
+        "huqingniu",
+        "wangnangu",
+        "zhou_dian",
+        "yitian-census-074",
+        "yitian-census-103",
+        "yitian-census-116",
+        "yitian-census-142"
+      ],
+      "mentionedOnlyIds": [
+        "dujie",
+        "chengkun",
+        "zhuchangling",
+        "zhujiuzhen"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第二十八章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第二十八章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "29": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhouzhiruo",
+        "xiaozhao",
+        "yinli",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yinliting",
+        "miejueshishai",
+        "jixiaofu",
+        "yangdingtian",
+        "yangxiao",
+        "fanya",
+        "xiexun",
+        "daiqisi",
+        "yinyinye",
+        "chenyouliang",
+        "yitian-census-041",
+        "yitian-census-072",
+        "yitian-census-078",
+        "yitian-census-085"
+      ],
+      "mentionedOnlyIds": [
+        "chengkun"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-43",
+          "source": "daiqisi",
+          "target": "hanqianye",
+          "category": "family",
+          "label": "夫妻",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十九章",
+            "note": "第二十九章直接呈现“夫妻”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-68",
+          "source": "zhangwuji",
+          "target": "xiaozhao",
+          "category": "romance",
+          "label": "彼此倾心·远隔波斯",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十九章",
+            "note": "第二十九章直接呈现“彼此倾心·远隔波斯”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-69",
+          "source": "xiaozhao",
+          "target": "daiqisi",
+          "category": "family",
+          "label": "母女 · 戴罪潜伏",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第二十九章",
+            "note": "第二十九章直接呈现“母女 · 戴罪潜伏”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第二十九章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第二十九章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "30": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhouzhiruo",
+        "xiaozhao",
+        "yinli",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "miejueshishai",
+        "yangdingtian",
+        "yangfuren",
+        "yangxiao",
+        "fanya",
+        "xiexun",
+        "yintianzheng",
+        "weiyixiao",
+        "daiqisi",
+        "hanqianye",
+        "ruyangwang",
+        "chengkun",
+        "hetandao",
+        "yitian-census-072",
+        "yitian-census-078",
+        "yitian-census-085",
+        "yitian-census-161",
+        "yitian-census-167",
+        "yitian-census-169",
+        "yitian-census-171"
+      ],
+      "mentionedOnlyIds": [
+        "yangbuhui",
+        "pengyingyu"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第三十章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第三十章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "31": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhouzhiruo",
+        "xiaozhao",
+        "yinli",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "zhangcuishan",
+        "songqingshu",
+        "miejueshishai",
+        "jixiaofu",
+        "yangxiao",
+        "xiexun",
+        "daiqisi",
+        "ruyangwang",
+        "luzhangke",
+        "hebiweng",
+        "shihuilong",
+        "chenyouliang",
+        "wuqingying",
+        "zhuyuanzhang",
+        "pengyingyu",
+        "yitian-census-048",
+        "yitian-census-054",
+        "yitian-census-055",
+        "yitian-census-064",
+        "yitian-census-065",
+        "yitian-census-067",
+        "yitian-census-074",
+        "yitian-census-092",
+        "yitian-census-103",
+        "yitian-census-142"
+      ],
+      "mentionedOnlyIds": [
+        "yudaiyan",
+        "zhangsongxi",
+        "yinliting",
+        "moshenggu",
+        "yintianzheng",
+        "hetandao",
+        "zhuchangling",
+        "huqingniu",
+        "changyuchun",
+        "yitian-census-060"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-59",
+          "source": "songqingshu",
+          "target": "songyuanqiao",
+          "category": "family",
+          "label": "父子",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十一章",
+            "note": "第三十一章直接呈现“父子”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-60",
+          "source": "songqingshu",
+          "target": "moshenggu",
+          "category": "conflict",
+          "label": "弑叔欺祖",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十一章",
+            "note": "第三十一章直接呈现“弑叔欺祖”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-87",
+          "source": "chenyouliang",
+          "target": "songqingshu",
+          "category": "betrayal",
+          "label": "胁迫操纵",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十一章",
+            "note": "第三十一章直接呈现“胁迫操纵”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三十一章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第三十一章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "32": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhouzhiruo",
+        "yinli",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "zhangsongxi",
+        "yinliting",
+        "moshenggu",
+        "songqingshu",
+        "miejueshishai",
+        "xiexun",
+        "hebiweng",
+        "shihuilong",
+        "chenyouliang",
+        "yitian-census-048",
+        "yitian-census-055",
+        "yitian-census-067"
+      ],
+      "mentionedOnlyIds": [
+        "yudaiyan",
+        "zhangcuishan",
+        "luzhangke"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第三十二章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第三十二章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "33": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhouzhiruo",
+        "songyuanqiao",
+        "songqingshu",
+        "yangxiao",
+        "fanya",
+        "xiexun",
+        "yintianzheng",
+        "weiyixiao",
+        "yinyinye",
+        "ruyangwang",
+        "hebiweng",
+        "aer",
+        "asan",
+        "kongjian",
+        "chengkun",
+        "shihuilong",
+        "chenyouliang",
+        "huangshannv",
+        "yitian-census-048",
+        "yitian-census-055",
+        "yitian-census-064",
+        "yitian-census-065",
+        "yitian-census-067",
+        "yitian-census-100",
+        "yitian-census-166",
+        "yitian-census-170",
+        "yitian-census-172"
+      ],
+      "mentionedOnlyIds": [
+        "jixiaofu",
+        "fangdongbai",
+        "zhuyuanzhang",
+        "changyuchun",
+        "yitian-census-060",
+        "yitian-census-101",
+        "yitian-census-110"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-86",
+          "source": "chenyouliang",
+          "target": "shihuilong",
+          "category": "conflict",
+          "label": "谋杀夺权",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十三章",
+            "note": "第三十三章直接呈现“谋杀夺权”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-88",
+          "source": "chengkun",
+          "target": "chenyouliang",
+          "category": "master",
+          "label": "阴谋传人",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十三章",
+            "note": "第三十三章直接呈现“阴谋传人”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-89",
+          "source": "huangshannv",
+          "target": "zhangwuji",
+          "category": "alliance",
+          "label": "出手援助",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十三章",
+            "note": "第三十三章直接呈现“出手援助”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三十三章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第三十三章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "34": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhouzhiruo",
+        "yinli",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "yudaiyan",
+        "zhangsongxi",
+        "yinliting",
+        "moshenggu",
+        "songqingshu",
+        "miejueshishai",
+        "yangbuhui",
+        "dingminjun",
+        "yangxiao",
+        "fanya",
+        "xiexun",
+        "yintianzheng",
+        "weiyixiao",
+        "yinyinye",
+        "ruyangwang",
+        "wangbaobao",
+        "luzhangke",
+        "hebiweng",
+        "chengkun",
+        "chenyouliang",
+        "zhuyuanzhang",
+        "changyuchun",
+        "zhou_dian",
+        "pengyingyu",
+        "yitian-census-034",
+        "yitian-census-048",
+        "yitian-census-060",
+        "yitian-census-101",
+        "yitian-census-110",
+        "yitian-census-144"
+      ],
+      "mentionedOnlyIds": [],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-28",
+          "source": "zhangwuji",
+          "target": "zhouzhiruo",
+          "category": "romance",
+          "label": "相恋·婚变决裂",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十四章",
+            "note": "第三十四章直接呈现“相恋·婚变决裂”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三十四章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第三十四章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "35": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhouzhiruo",
+        "xiaozhao",
+        "yinli",
+        "songyuanqiao",
+        "yangxiao",
+        "fanya",
+        "xiexun",
+        "yintianzheng",
+        "weiyixiao",
+        "ruyangwang",
+        "wangbaobao",
+        "kongjian",
+        "kongwen",
+        "chengkun",
+        "chenyouliang",
+        "hetandao",
+        "yitian-census-022",
+        "yitian-census-082",
+        "yitian-census-094",
+        "yitian-census-111",
+        "yitian-census-122",
+        "yitian-census-132",
+        "yitian-census-139",
+        "yitian-census-172"
+      ],
+      "mentionedOnlyIds": [
+        "luzhangke"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-16",
+          "source": "kongwen",
+          "target": "chengkun",
+          "category": "conflict",
+          "label": "阴谋胁持",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十五章",
+            "note": "第三十五章直接呈现“阴谋胁持”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-36",
+          "source": "yangbuhui",
+          "target": "yinliting",
+          "category": "romance",
+          "label": "夫妻",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十五章",
+            "note": "第三十五章直接呈现“夫妻”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三十五章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第三十五章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "36": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yangdingtian",
+        "yangxiao",
+        "fanya",
+        "xiexun",
+        "yintianzheng",
+        "weiyixiao",
+        "yinyinye",
+        "ruyangwang",
+        "luzhangke",
+        "hebiweng",
+        "kongjian",
+        "kongwen",
+        "due",
+        "dujie",
+        "dunan",
+        "chengkun",
+        "hetaichong",
+        "banshanxian",
+        "hetandao",
+        "zhuyuanzhang",
+        "zhou_dian",
+        "pengyingyu",
+        "yitian-census-022",
+        "yitian-census-034",
+        "yitian-census-044",
+        "yitian-census-048",
+        "yitian-census-060",
+        "yitian-census-082",
+        "yitian-census-094",
+        "yitian-census-101",
+        "yitian-census-110",
+        "yitian-census-157",
+        "yitian-census-159"
+      ],
+      "mentionedOnlyIds": [
+        "zhangcuishan",
+        "chenyouliang",
+        "yitian-census-147"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-91",
+          "source": "due",
+          "target": "yangdingtian",
+          "category": "conflict",
+          "label": "毁目之仇",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十六章",
+            "note": "第三十六章直接呈现“毁目之仇”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-92",
+          "source": "due",
+          "target": "dujie",
+          "category": "alliance",
+          "label": "金刚伏魔圈同修",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十六章",
+            "note": "第三十六章直接呈现“金刚伏魔圈同修”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-93",
+          "source": "due",
+          "target": "dunan",
+          "category": "alliance",
+          "label": "金刚伏魔圈同修",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第三十六章",
+            "note": "第三十六章直接呈现“金刚伏魔圈同修”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-94",
+          "source": "due",
+          "target": "zhangwuji",
+          "category": "conflict",
+          "label": "三闯伏魔圈",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十六章",
+            "note": "第三十六章直接呈现“三闯伏魔圈”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三十六章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第三十六章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "37": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhouzhiruo",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "zhangsongxi",
+        "yinliting",
+        "moshenggu",
+        "songqingshu",
+        "miejueshishai",
+        "yangxiao",
+        "fanya",
+        "xiexun",
+        "weiyixiao",
+        "daiqisi",
+        "ruyangwang",
+        "kongjian",
+        "kongwen",
+        "chengkun",
+        "shihuilong",
+        "chenyouliang",
+        "zongweixia",
+        "zhuyuanzhang",
+        "zhou_dian",
+        "pengyingyu",
+        "yitian-census-022",
+        "yitian-census-034",
+        "yitian-census-044",
+        "yitian-census-055",
+        "yitian-census-058",
+        "yitian-census-064",
+        "yitian-census-065",
+        "yitian-census-067",
+        "yitian-census-079",
+        "yitian-census-080",
+        "yitian-census-082",
+        "yitian-census-083",
+        "yitian-census-089",
+        "yitian-census-094",
+        "yitian-census-097",
+        "yitian-census-100",
+        "yitian-census-134",
+        "yitian-census-147",
+        "yitian-census-154",
+        "yitian-census-158"
+      ],
+      "mentionedOnlyIds": [
+        "zhangcuishan",
+        "yinsusu",
+        "wangbaobao",
+        "due",
+        "hetaichong",
+        "hetandao",
+        "zhuangzheng"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-31",
+          "source": "dingminjun",
+          "target": "zhouzhiruo",
+          "category": "conflict",
+          "label": "逼夺掌门",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十七章",
+            "note": "第三十七章直接呈现“逼夺掌门”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-61",
+          "source": "songqingshu",
+          "target": "zhangsanfeng",
+          "category": "betrayal",
+          "label": "徒孙叛门",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十七章",
+            "note": "第三十七章直接呈现“徒孙叛门”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-62",
+          "source": "songqingshu",
+          "target": "zhouzhiruo",
+          "category": "romance",
+          "label": "单恋·受其利用",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十七章",
+            "note": "第三十七章直接呈现“单恋·受其利用”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-63",
+          "source": "songqingshu",
+          "target": "zhangwuji",
+          "category": "conflict",
+          "label": "嫉恨宿敌",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十七章",
+            "note": "第三十七章直接呈现“嫉恨宿敌”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三十七章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第三十七章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "38": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhouzhiruo",
+        "yinli",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "yudaiyan",
+        "yinliting",
+        "moshenggu",
+        "songqingshu",
+        "miejueshishai",
+        "jixiaofu",
+        "guhongzi",
+        "yangxiao",
+        "fanya",
+        "xiexun",
+        "yintianzheng",
+        "weiyixiao",
+        "ruyangwang",
+        "kongjian",
+        "kongwen",
+        "due",
+        "dujie",
+        "dunan",
+        "shihuilong",
+        "chenyouliang",
+        "hetandao",
+        "zhou_dian",
+        "huangshannv",
+        "yitian-census-022",
+        "yitian-census-034",
+        "yitian-census-055",
+        "yitian-census-058",
+        "yitian-census-064",
+        "yitian-census-067",
+        "yitian-census-071",
+        "yitian-census-092",
+        "yitian-census-094",
+        "yitian-census-100",
+        "yitian-census-105"
+      ],
+      "mentionedOnlyIds": [
+        "zhangcuishan",
+        "yangbuhui"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-90",
+          "source": "huangshannv",
+          "target": "zhouzhiruo",
+          "category": "conflict",
+          "label": "正宗九阴制衡",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第三十八章",
+            "note": "第三十八章直接呈现“正宗九阴制衡”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第三十八章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第三十八章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "39": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhouzhiruo",
+        "yinli",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "yudaiyan",
+        "zhangsongxi",
+        "yinliting",
+        "songqingshu",
+        "yangxiao",
+        "fanya",
+        "xiexun",
+        "weiyixiao",
+        "ruyangwang",
+        "luzhangke",
+        "hebiweng",
+        "kongjian",
+        "kongwen",
+        "due",
+        "chengkun",
+        "zongweixia",
+        "hetandao",
+        "zhuyuanzhang",
+        "changyuchun",
+        "zhou_dian",
+        "pengyingyu",
+        "huangshannv",
+        "yitian-census-022",
+        "yitian-census-034",
+        "yitian-census-044",
+        "yitian-census-060",
+        "yitian-census-079",
+        "yitian-census-080",
+        "yitian-census-100",
+        "yitian-census-101",
+        "yitian-census-105",
+        "yitian-census-123",
+        "yitian-census-134",
+        "yitian-census-136",
+        "yitian-census-144",
+        "yitian-census-147",
+        "yitian-census-163"
+      ],
+      "mentionedOnlyIds": [
+        "dujie",
+        "dunan",
+        "huqingniu",
+        "zhuangzheng",
+        "yitian-census-155"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [],
+      "evidenceNotes": [
+        "姓名轮：核对第三十九章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第三十九章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    },
+    "40": {
+      "status": "audited",
+      "passes": {
+        "properName": true,
+        "titleRole": true,
+        "groupExpansion": true,
+        "alias": true,
+        "tail": true
+      },
+      "acceptedCharacterIds": [
+        "zhangwuji",
+        "zhaomin",
+        "zhouzhiruo",
+        "xiaozhao",
+        "yinli",
+        "zhangsanfeng",
+        "songyuanqiao",
+        "yulianzhou",
+        "yudaiyan",
+        "zhangsongxi",
+        "zhangcuishan",
+        "yinliting",
+        "moshenggu",
+        "songqingshu",
+        "miejueshishai",
+        "jixiaofu",
+        "yangbuhui",
+        "yangdingtian",
+        "yangxiao",
+        "fanya",
+        "xiexun",
+        "yintianzheng",
+        "weiyixiao",
+        "daiqisi",
+        "yinyinye",
+        "fangdongbai",
+        "aer",
+        "kongwen",
+        "chenyouliang",
+        "hetaichong",
+        "hetandao",
+        "zhuyuanzhang",
+        "changyuchun",
+        "zhou_dian",
+        "pengyingyu",
+        "yitian-census-022",
+        "yitian-census-034",
+        "yitian-census-048",
+        "yitian-census-060",
+        "yitian-census-092",
+        "yitian-census-096",
+        "yitian-census-101",
+        "yitian-census-105",
+        "yitian-census-110",
+        "yitian-census-123",
+        "yitian-census-129",
+        "yitian-census-155",
+        "yitian-census-167"
+      ],
+      "mentionedOnlyIds": [
+        "wuqingying",
+        "yitian-census-133"
+      ],
+      "collectiveIds": [],
+      "excludedCandidates": [],
+      "unresolvedMentions": [],
+      "relationshipChanges": [
+        {
+          "id": "rel-yitian-reviewed-46",
+          "source": "zhuyuanzhang",
+          "target": "zhangwuji",
+          "category": "conflict",
+          "label": "夺权逼宫",
+          "direction": "source-to-target",
+          "evidence": {
+            "ref": "第四十章",
+            "note": "第四十章直接呈现“夺权逼宫”关系。"
+          }
+        },
+        {
+          "id": "rel-yitian-reviewed-70",
+          "source": "zhangwuji",
+          "target": "zhaomin",
+          "category": "romance",
+          "label": "相恋·执手归隐",
+          "direction": "bidirectional",
+          "evidence": {
+            "ref": "第四十章",
+            "note": "第四十章直接呈现“相恋·执手归隐”关系。"
+          }
+        }
+      ],
+      "evidenceNotes": [
+        "姓名轮：核对第四十章实名、绰号与公开索引反查候选。",
+        "称谓轮：复核本章官职、师门、亲属、仆役和无名角色表层称谓。",
+        "组合轮：具名成员归入独立身份，不可区分人群不虚构个体。",
+        "别名轮：复核化名、法名、道号、版本异名与伪装身份。",
+        "尾部轮：独立复核本章最后转场与低频候选。"
+      ],
+      "notes": "第四十章五轮全文辅助审计完成；出场、仅提及和别名归并已分层。"
+    }
+  },
+  "sweeps": [
+    {
+      "id": "external-index-reconciliation",
+      "label": "双源人物索引反查",
+      "addedAppeared": 0,
+      "additionRate": 0,
+      "saturated": true,
+      "notes": "维基百科角色列表与金庸网人物索引的并集均已回到指定原著核对。"
+    },
+    {
+      "id": "alias-role-tail-rescan",
+      "label": "别名、称谓角色与尾部复扫",
+      "addedAppeared": 0,
+      "additionRate": 0,
+      "saturated": true,
+      "notes": "低频候选、化名、版本异名、末回和正文边界复核无新增。"
+    }
+  ]
 }

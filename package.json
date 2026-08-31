@@ -13,6 +13,10 @@
     "audit:shediao:extract": "node scripts/extract-shediao-candidates.mjs",
     "audit:shediao:validate": "node scripts/validate-shediao-audit.mjs",
     "audit:shediao:generate": "node scripts/generate-shediao-audit-data.mjs",
+    "audit:shendiao:generate": "node scripts/generate-shediao-audit-data.mjs --book shendiao",
+    "audit:yitian:generate": "node scripts/generate-shediao-audit-data.mjs --book yitian",
+    "audit:book:prepare": "node scripts/prepare-book-audit.mjs",
+    "audit:book:validate": "node scripts/validate-book-audit.mjs",
     "lint": "tsc --noEmit",
     "test": "vitest run"
   },

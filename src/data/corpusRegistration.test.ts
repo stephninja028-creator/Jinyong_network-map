@@ -43,7 +43,7 @@ describe("batch corpus registration", () => {
     expect(intake.missingOrReplacementNeeded).toHaveLength(0);
   });
 
-  it("creates protected pending ledgers without copying source text", () => {
+  it("creates protected audit ledgers without copying source text", () => {
     for (const bookId of registeredBookIds) {
       const audit = BOOK_AUDITS[bookId];
       const manifest = readJson(`research/${bookId}/corpus-manifest.json`);
@@ -63,7 +63,13 @@ describe("batch corpus registration", () => {
       expect(manifest.sourceBytes).toBeGreaterThan(0);
       expect(manifest.sourceEncoding).toEqual(expect.any(String));
       expect(rows).toHaveLength(audit.unitsTotal ?? 0);
-      expect(rows.every((row) => row.status === "pending")).toBe(true);
+      expect(rows.filter((row) => row.status === "audited")).toHaveLength(audit.unitsAudited);
+      expect(rows.every((row) => [
+        "pending",
+        "candidate-extracted",
+        "manual-review",
+        "audited",
+      ].includes(row.status))).toBe(true);
     }
   });
 });

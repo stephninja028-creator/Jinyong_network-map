@@ -1,14 +1,34 @@
-{
-  "work": "倚天屠龙记",
-  "sources": [
-    {
-      "id": "user-corpus",
-      "type": "user-supplied-full-text",
-      "title": "金庸-倚天屠龙记txt精校版 (1).txt",
-      "storedInRepository": false
-    }
-  ],
-  "requirements": [
-    "补充至少两个独立公开人物来源，用于种子名单反查。"
-  ]
-}
+[
+  {
+    "id": "user-corpus-yitian",
+    "title": "《倚天屠龙记》用户提供全文",
+    "type": "user-supplied-full-text",
+    "fingerprint": "6a834ea129c8afaf0aba01aa790a41f31fceead707aa852d586e335f38a52f97",
+    "scope": "正文第一章至第四十章",
+    "usage": "逐章人物普查、身份归并、关系与经历核验。",
+    "rawTextStoredInRepository": false
+  },
+  {
+    "id": "existing-app-seed-yitian",
+    "title": "江湖谱既有人物数据",
+    "type": "internal-seed-list",
+    "scope": "63 位候选人物",
+    "usage": "仅作为反向检索种子，不作为完整度或正确性证明。"
+  },
+  {
+    "id": "wikipedia-yitian-characters",
+    "title": "维基百科《倚天屠龙记角色列表》",
+    "url": "https://zh.wikipedia.org/wiki/%E5%80%9A%E5%A4%A9%E5%B1%A0%E9%BE%8D%E8%A8%98%E8%A7%92%E8%89%B2%E5%88%97%E8%A1%A8",
+    "type": "public-character-index",
+    "scope": "人物名单与别名线索",
+    "usage": "仅用于反查和扫漏；最终身份、出场与关系以用户提供原著为准。"
+  },
+  {
+    "id": "jinyongwang-character-index",
+    "title": "金庸网《金庸小说人物大全》",
+    "url": "https://www.jinyongwang.net/data/renwu/",
+    "type": "public-character-index",
+    "scope": "人物名单与别名线索",
+    "usage": "仅用于反查和扫漏；最终身份、出场与关系以用户提供原著为准。"
+  }
+]
