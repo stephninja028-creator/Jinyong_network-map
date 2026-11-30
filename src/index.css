@@ -108,12 +108,10 @@
   }
 }
 
-/* 模拟运动过程中关闭复杂滤镜与多余画层，大幅提升帧率 */
-.is-simulating [filter] {
-  filter: none !important;
-}
-.is-simulating .brush-layer-bg {
-  display: none !important;
+/* 仅在拖动人物时显示抓取光标。 */
+.is-node-dragging,
+.is-node-dragging .graph-node {
+  cursor: grabbing !important;
 }
 
 @utility animate-ink-drop {

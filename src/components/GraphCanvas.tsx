@@ -1,12 +1,9 @@
 /**
  * 水墨江湖 · 人物关系图谱画布
- * 高性能渲染版：
- * - 移除 tick 中的 React setState，D3 在 tick 时直接修改 SVG DOM (transform, d, cx/cy)
- * - 拖拽事件监听器只在 DOM 首次挂载时绑定一次 (Map 缓存)
- * - 降低小地图刷新频率（节流 150ms / simulation end 时同步）
- * - 运动模拟过程中关闭复杂墨迹滤镜，布局安定后再开启
+ * 首次绘制前计算力布局，拖拽时按需同步 SVG。
+ * 墨迹轮廓使用固定矢量路径，拖动只更新当前人物和与其相连的线。
  */
-import React, { useEffect, useMemo, useRef, useState, useCallback } from "react";
+import React, { useLayoutEffect, useMemo, useRef, useState, useCallback } from "react";
 import {
   forceSimulation,
   forceLink,
@@ -15,7 +12,6 @@ import {
   forceCollide,
   forceX,
   forceY,
-  type Simulation,
   type SimulationNodeDatum,
 } from "d3-force";
 import { select } from "d3-selection";
@@ -23,16 +19,34 @@ import { zoom, zoomIdentity, zoomTransform, type ZoomBehavior } from "d3-zoom";
 import { drag } from "d3-drag";
 import type { BookId, Character, Relation } from "@/data";
 import { RELATION_STYLES, BOOKS } from "@/data";
+import { MAIN_SEAL_PATH, MAJOR_INK_PATH, SECONDARY_INK_PATH, CROSS_BOOK_SEAL_PATH } from "./ink-shapes";
 
 interface GraphNode extends SimulationNodeDatum {
   id: string;
   char: Character;
+  links: GraphLink[];
+  washes: Map<BookId, SVGCircleElement>;
+  element?: SVGGElement | null;
+  miniElement?: SVGCircleElement | null;
 }
 
 interface GraphLink {
-  source: GraphNode | string;
-  target: GraphNode | string;
+  source: GraphNode;
+  target: GraphNode;
   rel: Relation;
+  bend: number;
+  element?: SVGGElement | null;
+  miniElement?: SVGLineElement | null;
+}
+
+type PointerPosition = Pick<MouseEvent, "clientX" | "clientY">;
+type CameraGesture = { kind: "wheel"; pointer: PointerPosition | null } | { kind: "pan" };
+
+function personAtPointer(scene: SVGSVGElement | null, pointer: PointerPosition | null) {
+  if (!scene || !pointer) return null;
+  const node = scene.ownerDocument.elementFromPoint(pointer.clientX, pointer.clientY)
+    ?.closest<SVGGElement>(".graph-node");
+  return node && scene.contains(node) ? node.dataset.person ?? null : null;
 }
 
 interface Props {
@@ -52,6 +66,56 @@ function nodeRadius(c: Character): number {
     default:
       return 14;
   }
+}
+
+function jitter(id: string, salt: number) {
+  let hash = salt;
+  for (let i = 0; i < id.length; i++) hash = (hash * 31 + id.charCodeAt(i)) % 997;
+  return (hash / 997 - 0.5) * 2;
+}
+
+function linkGeometry({ source, target, bend }: GraphLink) {
+  const sx = source.x ?? 0;
+  const sy = source.y ?? 0;
+  const tx = target.x ?? 0;
+  const ty = target.y ?? 0;
+  const dx = tx - sx;
+  const dy = ty - sy;
+  const distance = Math.hypot(dx, dy) || 1;
+  const offsetX = -dy / distance * bend;
+  const offsetY = dx / distance * bend;
+  const centerX = (sx + tx) / 2;
+  const centerY = (sy + ty) / 2;
+  return {
+    sx, sy, tx, ty,
+    d: `M ${sx} ${sy} Q ${centerX + offsetX} ${centerY + offsetY} ${tx} ${ty}`,
+    labelX: centerX + offsetX * 0.55,
+    labelY: centerY + offsetY * 0.55,
+  };
+}
+
+function placeNode(node: GraphNode) {
+  const x = String(node.x ?? 0);
+  const y = String(node.y ?? 0);
+  node.element?.setAttribute("transform", `translate(${x},${y})`);
+  for (const circle of node.washes.values()) {
+    circle.setAttribute("cx", x);
+    circle.setAttribute("cy", y);
+  }
+  node.miniElement?.setAttribute("cx", x);
+  node.miniElement?.setAttribute("cy", y);
+}
+
+function placeLink(link: GraphLink) {
+  const { sx, sy, tx, ty, d, labelX, labelY } = linkGeometry(link);
+  link.element?.querySelectorAll("path").forEach(path => path.setAttribute("d", d));
+  const label = link.element?.querySelector(".link-label");
+  label?.setAttribute("x", String(labelX));
+  label?.setAttribute("y", String(labelY));
+  link.miniElement?.setAttribute("x1", String(sx));
+  link.miniElement?.setAttribute("y1", String(sy));
+  link.miniElement?.setAttribute("x2", String(tx));
+  link.miniElement?.setAttribute("y2", String(ty));
 }
 
 const INK_DARK = "#33302a";
@@ -76,6 +140,10 @@ const BOOK_BG_COLORS: Record<BookId, { color: string; text: string }> = {
   yuanyangdao: { color: "#cafae9", text: "鸳鸯刀" },
 };
 
+// 用径向渐变保留分书晕染，避免为整张图创建模糊滤镜图层。
+const WASH_RADIUS = 196;
+const WASH_STOPS = [[0, .51], [28, .448], [42, .354], [54, .23], [67, .107], [80, .031], [93, .004], [100, 0]];
+
 export default function GraphCanvas({
   characters,
   relations,
@@ -85,8 +153,8 @@ export default function GraphCanvas({
 }: Props) {
   const svgRef = useRef<SVGSVGElement>(null);
   const gRef = useRef<SVGGElement>(null);
-  const simRef = useRef<Simulation<GraphNode, undefined> | null>(null);
   const zoomRef = useRef<ZoomBehavior<SVGSVGElement, unknown> | null>(null);
+  const cameraGesture = useRef<CameraGesture | null>(null);
 
   // Minimap interactions & refs
   const minimapSvgRef = useRef<SVGSVGElement>(null);
@@ -129,43 +197,44 @@ export default function GraphCanvas({
 
   const [hoverId, setHoverId] = useState<string | null>(null);
 
-  // 优化 5：节点拖拽绑定防重复 (使用 Set 记住已绑定的节点 ID)
-  const dragBoundMapRef = useRef<Set<string>>(new Set());
+  const boundNodes = useRef(new WeakSet<SVGGElement>());
+  const activeDrags = useRef(new Set<number | string>());
+  const refreshAfterDrag = useRef<(() => void) | null>(null);
+  const laidOutNodes = useRef<GraphNode[] | null>(null);
 
-  // 优化 3：小地图刷新节流时间戳
-  const lastMinimapUpdateRef = useRef<number>(0);
+  const { nodes, links, bookNodesById } = useMemo(() => {
+    const nodes: GraphNode[] = characters.map(char => ({ id: char.id, char, links: [], washes: new Map() }));
+    const nodeById = new Map(nodes.map(node => [node.id, node]));
+    const bookNodesById = new Map(BOOKS.map(book => [book.id, [] as GraphNode[]]));
+    for (const node of nodes) {
+      for (const id of node.char.books) bookNodesById.get(id)?.push(node);
+    }
 
-  const { nodes, links } = useMemo(() => {
-    const nodes: GraphNode[] = characters.map((c) => ({ id: c.id, char: c }));
-    const nodeIds = new Set(nodes.map((n) => n.id));
-    const links: GraphLink[] = relations
-      .filter((r) => nodeIds.has(r.source) && nodeIds.has(r.target))
-      .map((r) => ({ source: r.source, target: r.target, rel: r }));
-    return { nodes, links };
+    const links: GraphLink[] = [];
+    for (const rel of relations) {
+      const source = nodeById.get(rel.source);
+      const target = nodeById.get(rel.target);
+      if (!source || !target) continue;
+      const link = { source, target, rel, bend: 14 + jitter(rel.source + rel.target, links.length) * 6 };
+      links.push(link);
+      source.links.push(link);
+      if (target !== source) target.links.push(link);
+    }
+    return { nodes, links, bookNodesById };
   }, [characters, relations]);
 
   const adjacency = useMemo(() => {
-    const map = new Map<string, Set<string>>();
-    for (const l of links) {
-      const s = typeof l.source === "string" ? l.source : l.source.id;
-      const t = typeof l.target === "string" ? l.target : l.target.id;
-      if (!map.has(s)) map.set(s, new Set());
-      if (!map.has(t)) map.set(t, new Set());
-      map.get(s)!.add(t);
-      map.get(t)!.add(s);
+    const map = new Map<string, Set<string>>(nodes.map(node => [node.id, new Set<string>()]));
+    for (const { source, target } of links) {
+      map.get(source.id)!.add(target.id);
+      map.get(target.id)!.add(source.id);
     }
     return map;
-  }, [links]);
-
-  const jitter = useCallback((id: string, salt: number) => {
-    let h = salt;
-    for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) % 997;
-    return (h / 997 - 0.5) * 2;
-  }, []);
+  }, [nodes, links]);
 
   const boundsRef = useRef({ x: -200, y: -200, width: 400, height: 400 });
 
-  // 优化 3：直接操作 DOM 更新小地图（节流 150ms 调用或物理运动结束调用）
+  // 布局完成或放下节点后，再重算舆图范围。
   const updateMinimapDOM = useCallback(() => {
     if (nodes.length === 0) return;
     let minX = Infinity, maxX = -Infinity;
@@ -191,24 +260,12 @@ export default function GraphCanvas({
     const mSvg = minimapSvgRef.current;
     if (mSvg) {
       mSvg.setAttribute("viewBox", `${minX} ${minY} ${width} ${height}`);
-      select(mSvg).selectAll<SVGLineElement, GraphLink>(".mini-link").each(function(l) {
-        const s = l.source as GraphNode;
-        const t = l.target as GraphNode;
-        if (s && t && s.x != null && t.x != null) {
-          this.setAttribute("x1", String(s.x));
-          this.setAttribute("y1", String(s.y));
-          this.setAttribute("x2", String(t.x));
-          this.setAttribute("y2", String(t.y));
-          this.setAttribute("stroke-width", String(width / 320));
-        }
-      });
-      select(mSvg).selectAll<SVGCircleElement, GraphNode>(".mini-node").each(function(n) {
-        if (n.x != null && n.y != null) {
-          this.setAttribute("cx", String(n.x));
-          this.setAttribute("cy", String(n.y));
-          this.setAttribute("stroke-width", String(width / 500));
-        }
-      });
+      for (const link of links) {
+        link.miniElement?.setAttribute("stroke-width", String(width / 320));
+      }
+      for (const node of nodes) {
+        node.miniElement?.setAttribute("stroke-width", String(width / 500));
+      }
     }
 
     const rect = viewfinderRef.current;
@@ -235,129 +292,91 @@ export default function GraphCanvas({
         // Uninitialized zoom
       }
     }
-  }, [nodes]);
+  }, [nodes, links]);
 
-  const focusId = hoverId ?? selectedId;
+  const focusId = hoverId && adjacency.has(hoverId) ? hoverId : selectedId;
 
-  // 优化 1 & 优化 4：核心 Tick 处理机制，无 React setState，直接修改 SVG 元素属性，且运动中关闭复杂滤镜
-  useEffect(() => {
+  // 只有图谱数据变化时才重新布局。拖拽直接更新当前节点的坐标。
+  useLayoutEffect(() => {
     const svg = svgRef.current;
     const g = gRef.current;
     if (!svg || !g) return;
-    const { width, height } = svg.getBoundingClientRect();
+    // React StrictMode 会重放 effect。同一批节点复用已经算好的坐标。
+    if (laidOutNodes.current !== nodes) {
+      const { width, height } = svg.getBoundingClientRect();
+      const simulation = forceSimulation<GraphNode>(nodes)
+        .stop()
+        .force("link", forceLink<GraphNode, GraphLink>(links)
+          .id(node => node.id)
+          .distance(({ rel }) => rel.type === "family" || rel.type === "lover" ? 92 : 132)
+          .strength(0.35))
+        .force("charge", forceManyBody().strength(-390))
+        .force("center", forceCenter(width / 2, height / 2))
+        .force("collide", forceCollide<GraphNode>().radius(node => nodeRadius(node.char) + 26))
+        .force("x", forceX(width / 2).strength(0.045))
+        .force("y", forceY(height / 2).strength(0.06));
+      const settlingTicks = Math.ceil(Math.log(simulation.alphaMin()) / Math.log1p(-simulation.alphaDecay()));
+      simulation.tick(settlingTicks);
+      laidOutNodes.current = nodes;
+    }
 
-    // 优化 4：模拟运动开始，加上 CSS 类（关闭滤镜）
-    g.classList.add("is-simulating");
-
-    const sim = forceSimulation<GraphNode>(nodes)
-      .force(
-        "link",
-        forceLink<GraphNode, GraphLink & { source: GraphNode; target: GraphNode }>(
-          links as (GraphLink & { source: GraphNode; target: GraphNode })[],
-        )
-          .id((d) => d.id)
-          .distance((l) => {
-            const rel = (l as unknown as GraphLink).rel;
-            return rel.type === "family" || rel.type === "lover" ? 92 : 132;
-          })
-          .strength(0.35),
-      )
-      .force("charge", forceManyBody().strength(-390))
-      .force("center", forceCenter(width / 2, height / 2))
-      .force(
-        "collide",
-        forceCollide<GraphNode>().radius((d) => nodeRadius(d.char) + 26),
-      )
-      .force("x", forceX(width / 2).strength(0.045))
-      .force("y", forceY(height / 2).strength(0.06))
-      .on("tick", () => {
-        // 优化 1：无 React setState，直接修改 DOM!
-        const gEl = gRef.current;
-        if (!gEl) return;
-
-        // 1. 更新节点位置
-        select(gEl).selectAll<SVGGElement, GraphNode>(".graph-node").each(function(n) {
-          if (n.x != null && n.y != null) {
-            this.setAttribute("transform", `translate(${n.x},${n.y})`);
-          }
-        });
-
-        // 2. 更新背景云圈
-        select(gEl).selectAll<SVGCircleElement, GraphNode>(".bg-circle").each(function(n) {
-          if (n.x != null && n.y != null) {
-            this.setAttribute("cx", String(n.x));
-            this.setAttribute("cy", String(n.y));
-          }
-        });
-
-        // 3. 更新背景小说书名重合重心位置
-        BOOKS.forEach((book) => {
-          const textEl = gEl.querySelector(`.bg-text-${book.id}`) as SVGTextElement | null;
-          if (textEl) {
-            const bookNodes = nodes.filter((n) => n.char.books.includes(book.id));
-            if (bookNodes.length > 0) {
-              const avgX = bookNodes.reduce((sum, n) => sum + (n.x ?? 0), 0) / bookNodes.length;
-              const avgY = bookNodes.reduce((sum, n) => sum + (n.y ?? 0), 0) / bookNodes.length;
-              const offsetY = bookNodes.length <= 2 ? 65 : 0;
-              textEl.setAttribute("x", String(avgX));
-              textEl.setAttribute("y", String(avgY + offsetY));
-            }
-          }
-        });
-
-        // 4. 更新关系连线及字样
-        select(gEl).selectAll<SVGGElement, GraphLink>(".graph-link").each(function(l, i) {
-          const s = l.source as GraphNode;
-          const t = l.target as GraphNode;
-          if (!s || !t || s.x == null || s.y == null || t.x == null || t.y == null) return;
-          const dx = t.x - s.x;
-          const dy = t.y - s.y;
-          const dist = Math.sqrt(dx * dx + dy * dy) || 1;
-          const bend = 14 + jitter(l.rel.source + l.rel.target, i) * 6;
-          const mx = (s.x + t.x) / 2 - (dy / dist) * bend;
-          const my = (s.y + t.y) / 2 + (dx / dist) * bend;
-          const d = `M ${s.x} ${s.y} Q ${mx} ${my} ${t.x} ${t.y}`;
-
-          const paths = this.querySelectorAll("path");
-          paths.forEach((p) => p.setAttribute("d", d));
-
-          const label = this.querySelector(".link-label");
-          if (label) {
-            const midX = (s.x + t.x) / 2 - (dy / dist) * (bend * 0.55);
-            const midY = (s.y + t.y) / 2 + (dx / dist) * (bend * 0.55);
-            label.setAttribute("x", String(midX));
-            label.setAttribute("y", String(midY));
-          }
-        });
-
-        // 优化 3：小地图每 150ms 节流更新一次
-        const now = performance.now();
-        if (now - lastMinimapUpdateRef.current > 150) {
-          lastMinimapUpdateRef.current = now;
-          updateMinimapDOM();
-        }
-      })
-      .on("end", () => {
-        // 优化 4：模拟结束，移除 is-simulating 类（开启水墨/印章滤镜）
-        gRef.current?.classList.remove("is-simulating");
-        updateMinimapDOM();
-      });
-
-    simRef.current = sim;
-    return () => {
-      sim.stop();
-      g.classList.remove("is-simulating");
+    const updateBookTitles = () => {
+      for (const [id, members] of bookNodesById) {
+        if (!members.length) continue;
+        const title = g.querySelector(`.bg-text-${id}`);
+        const x = members.reduce((sum, node) => sum + (node.x ?? 0), 0) / members.length;
+        const y = members.reduce((sum, node) => sum + (node.y ?? 0), 0) / members.length;
+        title?.setAttribute("x", String(x));
+        title?.setAttribute("y", String(y + (members.length <= 2 ? 65 : 0)));
+      }
     };
-  }, [nodes, links, jitter, updateMinimapDOM]);
 
-  useEffect(() => {
+    refreshAfterDrag.current = () => {
+      updateBookTitles();
+      updateMinimapDOM();
+    };
+    nodes.forEach(placeNode);
+    links.forEach(placeLink);
+    refreshAfterDrag.current();
+
+    return () => {
+      refreshAfterDrag.current = null;
+      activeDrags.current.clear();
+      g.classList.remove("is-node-dragging");
+    };
+  }, [nodes, links, bookNodesById, updateMinimapDOM]);
+
+  useLayoutEffect(() => {
     const svg = svgRef.current;
     const g = gRef.current;
     if (!svg || !g) return;
     const zoomBehavior = zoom<SVGSVGElement, unknown>()
       .scaleExtent([0.25, 3])
       .filter((event) => !event.button)
+      .on("start", (event) => {
+        const pointer = event.sourceEvent;
+        if (!pointer) return;
+        if (pointer instanceof WheelEvent) {
+          // 滚轮缩放以指针为中心，保留当前悬停人物。
+          cameraGesture.current = { kind: "wheel", pointer };
+          if (!activeDrags.current.size) setHoverId(personAtPointer(svg, pointer));
+        } else {
+          cameraGesture.current = { kind: "pan" };
+          if (!activeDrags.current.size) setHoverId(null);
+        }
+      })
+      .on("end", () => {
+        const gesture = cameraGesture.current;
+        cameraGesture.current = null;
+        if (gesture?.kind === "wheel" && !activeDrags.current.size) {
+          setHoverId(personAtPointer(svg, gesture.pointer));
+        }
+      })
       .on("zoom", (event) => {
+        const gesture = cameraGesture.current;
+        if (gesture?.kind === "wheel" && event.sourceEvent instanceof WheelEvent) {
+          gesture.pointer = event.sourceEvent;
+        }
         g.setAttribute("transform", event.transform.toString());
 
         const rect = viewfinderRef.current;
@@ -388,7 +407,7 @@ export default function GraphCanvas({
     };
   }, []);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const svg = svgRef.current;
     if (!svg || !zoomRef.current) return;
     select(svg).call(zoomRef.current.transform, zoomIdentity);
@@ -427,40 +446,36 @@ export default function GraphCanvas({
     select(mainSvg).call(zoomRef.current.transform, newTransform);
   }, []);
 
-  // 优化 5：节点拖拽 handler 绑定防重复，保存节点 refs 到 Set / Map
-  const attachDragAndDatum = useCallback((el: SVGGElement | null, node: GraphNode) => {
-    if (!el) {
-      dragBoundMapRef.current.delete(node.id);
-      return;
-    }
-    // 把 node datum 挂载到 DOM 元素，方便 D3 selectAll 数据读取
-    (el as any).__data__ = node;
+  // 监听器绑定到 SVG 元素，书目切换时更新元素关联的人物数据。
+  const attachDrag = useCallback((element: SVGGElement | null, node: GraphNode) => {
+    node.element = element;
+    if (!element) return;
+    const selection = select(element).datum(node);
+    if (boundNodes.current.has(element)) return;
+    boundNodes.current.add(element);
 
-    if (dragBoundMapRef.current.has(node.id)) return;
-    dragBoundMapRef.current.add(node.id);
-
-    const dragBehavior = drag<SVGGElement, unknown>()
-      .on("start", (event) => {
-        if (!event.active) {
-          gRef.current?.classList.add("is-simulating");
-          simRef.current?.alphaTarget(0.25).restart();
+    selection.call(drag<SVGGElement, GraphNode>()
+      .clickDistance(3)
+      .on("drag", (event, current) => {
+        const gesture = event.identifier;
+        if (!activeDrags.current.has(gesture)) {
+          const distance = Math.hypot(event.x - (current.x ?? event.x), event.y - (current.y ?? event.y));
+          if (distance < 2) return;
+          activeDrags.current.add(gesture);
+          gRef.current?.classList.add("is-node-dragging");
         }
-        node.fx = node.x;
-        node.fy = node.y;
+        current.x = event.x;
+        current.y = event.y;
+        placeNode(current);
+        current.links.forEach(placeLink);
       })
-      .on("drag", (event) => {
-        node.fx = event.x;
-        node.fy = event.y;
-      })
-      .on("end", (event) => {
-        if (!event.active) {
-          simRef.current?.alphaTarget(0);
-        }
-        node.fx = null;
-        node.fy = null;
-      });
-
-    select(el).call(dragBehavior);
+      .on("end", event => {
+        if (!activeDrags.current.delete(event.identifier) || activeDrags.current.size) return;
+        gRef.current?.classList.remove("is-node-dragging");
+        refreshAfterDrag.current?.();
+        const pointer = event.sourceEvent;
+        setHoverId(personAtPointer(svgRef.current, pointer instanceof MouseEvent ? pointer : null));
+      }));
   }, []);
 
   const isDimmed = useCallback(
@@ -475,9 +490,7 @@ export default function GraphCanvas({
   const linkActive = useCallback(
     (l: GraphLink) => {
       if (!focusId) return true;
-      const s = typeof l.source === "string" ? l.source : l.source.id;
-      const t = typeof l.target === "string" ? l.target : l.target.id;
-      return s === focusId || t === focusId;
+      return l.source.id === focusId || l.target.id === focusId;
     },
     [focusId],
   );
@@ -487,6 +500,16 @@ export default function GraphCanvas({
       <svg
         ref={svgRef}
         className="h-full w-full touch-none select-none"
+        onPointerMove={({ clientX, clientY }) => {
+          const gesture = cameraGesture.current;
+          if (gesture?.kind === "wheel") gesture.pointer = { clientX, clientY };
+        }}
+        onPointerLeave={() => {
+          const gesture = cameraGesture.current;
+          if (gesture?.kind !== "wheel") return;
+          gesture.pointer = null;
+          if (!activeDrags.current.size) setHoverId(null);
+        }}
         onClick={(e) => {
           if (e.target === svgRef.current) onSelect(null);
         }}
@@ -509,28 +532,20 @@ export default function GraphCanvas({
             <stop offset="70%" stopColor={CINNABAR} />
             <stop offset="100%" stopColor="#8f3226" />
           </radialGradient>
-          <filter id="ink-rough" x="-30%" y="-30%" width="160%" height="160%">
-            <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="2" seed="7" result="noise" />
-            <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.5" />
-          </filter>
-          <filter id="seal-rough" x="-30%" y="-30%" width="160%" height="160%">
-            <feTurbulence type="fractalNoise" baseFrequency="0.14" numOctaves="2" seed="3" result="noise" />
-            <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.6" />
-          </filter>
-          <filter id="brush-soft" x="-20%" y="-20%" width="140%" height="140%">
-            <feTurbulence type="fractalNoise" baseFrequency="0.35" numOctaves="1" seed="11" result="n" />
-            <feDisplacementMap in="SourceGraphic" in2="n" scale="1.6" />
-          </filter>
-          <filter id="bg-blur" x="-50%" y="-50%" width="200%" height="200%">
-            <feGaussianBlur stdDeviation="38" />
-          </filter>
+          {Object.entries(BOOK_BG_COLORS).map(([id, { color }]) => (
+            <radialGradient key={id} id={`book-wash-${id}`}>
+              {WASH_STOPS.map(([offset, opacity]) => (
+                <stop key={offset} offset={`${offset}%`} stopColor={color} stopOpacity={opacity} />
+              ))}
+            </radialGradient>
+          ))}
         </defs>
         <g ref={gRef}>
           {/* ===== 最底层：小说水墨烟云背景 ===== */}
-          <g filter="url(#bg-blur)" style={{ pointerEvents: "none" }}>
+          <g className="original-book-wash" pointerEvents="none">
             {BOOKS.map((book) => {
-              const bookNodes = nodes.filter((n) => n.char.books.includes(book.id));
-              if (bookNodes.length === 0) return null;
+              const bookNodes = bookNodesById.get(book.id);
+              if (!bookNodes?.length) return null;
 
               const config = BOOK_BG_COLORS[book.id];
               if (!config) return null;
@@ -542,13 +557,13 @@ export default function GraphCanvas({
                       key={`bg-circle-${book.id}-${n.id}`}
                       className="bg-circle"
                       ref={(el) => {
-                        if (el) (el as any).__data__ = n;
+                        if (el) n.washes.set(book.id, el);
+                        else n.washes.delete(book.id);
                       }}
                       cx={n.x ?? 0}
                       cy={n.y ?? 0}
-                      r={105}
-                      fill={config.color}
-                      opacity={0.52}
+                      r={WASH_RADIUS}
+                      fill={`url(#book-wash-${book.id})`}
                     />
                   ))}
                 </g>
@@ -559,8 +574,8 @@ export default function GraphCanvas({
           {/* ===== 中层：书名宣纸大字题字（大字、极淡） ===== */}
           <g style={{ pointerEvents: "none" }}>
             {BOOKS.map((book) => {
-              const bookNodes = nodes.filter((n) => n.char.books.includes(book.id));
-              if (bookNodes.length === 0) return null;
+              const bookNodes = bookNodesById.get(book.id);
+              if (!bookNodes?.length) return null;
 
               const config = BOOK_BG_COLORS[book.id];
               if (!config) return null;
@@ -593,35 +608,18 @@ export default function GraphCanvas({
           </g>
 
           {/* ===== 连线层：毛笔行线（两层叠加模拟提按） ===== */}
-          <g filter="url(#brush-soft)">
+          <g className="original-link-layer" pointerEvents="none">
             {links.map((l, i) => {
-              const s = l.source as GraphNode;
-              const t = l.target as GraphNode;
-              if (typeof s === "string" || typeof t === "string") return null;
               const style = RELATION_STYLES[l.rel.type];
               const active = linkActive(l);
-              const sx = s.x ?? 0;
-              const sy = s.y ?? 0;
-              const tx = t.x ?? 0;
-              const ty = t.y ?? 0;
-              const dx = tx - sx;
-              const dy = ty - sy;
-              const dist = Math.sqrt(dx * dx + dy * dy) || 1;
-              const bend = 14 + jitter(l.rel.source + l.rel.target, i) * 6;
-              const mx = (sx + tx) / 2 - (dy / dist) * bend;
-              const my = (sy + ty) / 2 + (dx / dist) * bend;
-              const midX = (sx + tx) / 2 - (dy / dist) * (bend * 0.55);
-              const midY = (sy + ty) / 2 + (dx / dist) * (bend * 0.55);
-              const d = `M ${sx} ${sy} Q ${mx} ${my} ${tx} ${ty}`;
+              const { d, labelX, labelY } = linkGeometry(l);
               const baseW = active && focusId ? 2.4 : 1.4;
 
               return (
                 <g
                   key={`${l.rel.source}-${l.rel.target}-${i}`}
                   className="graph-link"
-                  ref={(el) => {
-                    if (el) (el as any).__data__ = l;
-                  }}
+                  ref={el => { l.element = el; }}
                   opacity={active ? (focusId ? 0.92 : 0.5) : 0.07}
                   style={{ transition: "opacity 200ms" }}
                 >
@@ -647,8 +645,8 @@ export default function GraphCanvas({
                   {focusId && active && (
                     <text
                       className="link-label"
-                      x={midX}
-                      y={midY}
+                      x={labelX}
+                      y={labelY}
                       textAnchor="middle"
                       fontSize={11.5}
                       fill={style.color}
@@ -679,7 +677,8 @@ export default function GraphCanvas({
                 <g
                   key={n.id}
                   className="graph-node"
-                  ref={(el) => attachDragAndDatum(el, n)}
+                  data-person={n.id}
+                  ref={(el) => attachDrag(el, n)}
                   transform={`translate(${n.x ?? 0},${n.y ?? 0})`}
                   opacity={dimmed ? 0.15 : 1}
                   style={{ transition: "opacity 200ms", cursor: "pointer" }}
@@ -687,8 +686,12 @@ export default function GraphCanvas({
                     e.stopPropagation();
                     onSelect(n.id);
                   }}
-                  onMouseEnter={() => setHoverId(n.id)}
-                  onMouseLeave={() => setHoverId(null)}
+                  onMouseEnter={() => {
+                    if (!cameraGesture.current && !activeDrags.current.size) setHoverId(n.id);
+                  }}
+                  onMouseLeave={() => {
+                    if (!cameraGesture.current && !activeDrags.current.size) setHoverId(null);
+                  }}
                 >
                   {/* 聚焦墨晕圈 */}
                   {isFocus && (
@@ -706,15 +709,7 @@ export default function GraphCanvas({
                   {isProtagonist ? (
                     /* ===== 主角：朱砂方印 ===== */
                     <g transform={`rotate(${rot})`}>
-                      <rect
-                        x={-r}
-                        y={-r}
-                        width={r * 2}
-                        height={r * 2}
-                        rx={3}
-                        fill="url(#seal-red)"
-                        filter="url(#seal-rough)"
-                      />
+                      <path className="graph-node-mark" d={MAIN_SEAL_PATH} fill="url(#seal-red)" />
                       <rect
                         x={-r + 4}
                         y={-r + 4}
@@ -759,8 +754,9 @@ export default function GraphCanvas({
                   ) : (
                     /* ===== 要角/配角：墨点 ===== */
                     <g>
-                      <circle
-                        r={r}
+                      <path
+                        className="graph-node-mark"
+                        d={n.char.importance === "major" ? MAJOR_INK_PATH : SECONDARY_INK_PATH}
                         fill={
                           isSelected
                             ? "url(#seal-red)"
@@ -768,7 +764,6 @@ export default function GraphCanvas({
                               ? "url(#ink-major)"
                               : "url(#ink-secondary)"
                         }
-                        filter="url(#ink-rough)"
                         opacity={n.char.importance === "secondary" ? 0.88 : 0.96}
                       />
                       <circle
@@ -825,16 +820,7 @@ export default function GraphCanvas({
                   {/* 跨书朱批小印 */}
                   {bookFilter === "all" && n.char.books.length > 1 && (
                     <g transform={`translate(${r * 0.78},${-r * 0.78}) rotate(${jitter(n.id, 29) * 10})`}>
-                      <rect
-                        x={-7}
-                        y={-7}
-                        width={14}
-                        height={14}
-                        rx={1.5}
-                        fill={CINNABAR}
-                        opacity={0.92}
-                        filter="url(#seal-rough)"
-                      />
+                      <path d={CROSS_BOOK_SEAL_PATH} fill={CINNABAR} opacity={0.92} />
                       <text
                         textAnchor="middle"
                         dominantBaseline="central"
@@ -894,6 +880,7 @@ export default function GraphCanvas({
             <svg
               ref={minimapSvgRef}
               className="h-full w-full select-none touch-none animate-fade-in"
+              aria-label="人物图谱缩略舆图"
               style={{ cursor: isDraggingMinimap ? "grabbing" : "grab" }}
               viewBox={`${boundsRef.current.x} ${boundsRef.current.y} ${boundsRef.current.width} ${boundsRef.current.height}`}
               onPointerDown={(e) => {
@@ -934,13 +921,11 @@ export default function GraphCanvas({
                   <line
                     key={`mini-link-${i}`}
                     className="mini-link"
-                    ref={(el) => {
-                      if (el) (el as any).__data__ = l;
-                    }}
-                    x1={(l.source as GraphNode).x ?? 0}
-                    y1={(l.source as GraphNode).y ?? 0}
-                    x2={(l.target as GraphNode).x ?? 0}
-                    y2={(l.target as GraphNode).y ?? 0}
+                    ref={el => { l.miniElement = el; }}
+                    x1={l.source.x ?? 0}
+                    y1={l.source.y ?? 0}
+                    x2={l.target.x ?? 0}
+                    y2={l.target.y ?? 0}
                     stroke={INK_DARK}
                     strokeWidth={boundsRef.current.width / 320}
                     opacity={0.12}
@@ -961,9 +946,7 @@ export default function GraphCanvas({
                     <circle
                       key={`mini-node-${n.id}`}
                       className="mini-node"
-                      ref={(el) => {
-                        if (el) (el as any).__data__ = n;
-                      }}
+                      ref={el => { n.miniElement = el; }}
                       cx={n.x ?? 0}
                       cy={n.y ?? 0}
                       r={r * 0.7}
